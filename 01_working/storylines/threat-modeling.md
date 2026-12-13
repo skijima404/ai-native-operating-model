@@ -19,4 +19,6 @@ If nobody can identify the risk owner, take a recent release and trace who could
 
 Weeks later, present a different change and ask the designer to identify an assumption independently. Compare the reasoning with that of a team that reviewed an AI draft first. Look for recognition of changed conditions and a defensible decision. If another exercise develops the same judgment, reconsider the need for a human first draft.
 
-This test is proposed. Its outcome is unknown. See the [original question](../raw-notes/03-judgment.md) and [design principles](principles.md).
+This test is proposed. Its outcome is unknown. See the [original question](../raw-notes/03-judgment.md) and [design principles](../../03_artifacts/operating-model/principles.md).
+
+[Compare two reasons for retaining a manual step](../../02_analysis/delegation-gaps.md) · [Return to the lifecycle](../../README.md)

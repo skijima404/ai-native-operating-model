@@ -4,7 +4,7 @@ A team may have the tools to produce a complete assessment and still have good r
 
 | Question | What to examine |
 | --- | --- |
-| What could AI do under favorable conditions? | Describe the task, assumptions and evidence. Keep speculative possibilities in [working notes](../raw-notes/06-delegation.md). |
+| What could AI do under favorable conditions? | Describe the task, assumptions and evidence. Keep speculative possibilities in [working notes](../../01_working/raw-notes/06-delegation.md). |
 | What can this organization support today? | Check data quality, ownership, process, access and skills against a recent case. |
 | What should the team delegate? | Weigh the value gained against the consequences of error and the practice future decision makers need. Name the accountable person. |
 
@@ -22,4 +22,8 @@ For each consequential decision, show who forms a hypothesis, what AI contribute
 
 Show readers a reachable change with explicit prerequisites. Revisit the division of work when tools, evidence or learning opportunities change. A useful practice can change while the reason for it endures.
 
-[Walk through a threat modeling example](threat-modeling.md)
+[Walk through a threat modeling example](../../01_working/storylines/threat-modeling.md)
+
+## Basis
+
+This direction draws on [what people still need to practice](../../01_working/raw-notes/03-judgment.md) and the [delegation thought experiment](../../01_working/raw-notes/06-delegation.md). The [two-team comparison](../../02_analysis/delegation-gaps.md) illustrates the distinction.

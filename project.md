@@ -1,19 +1,20 @@
 # Project status
 
-Baseline from the design discussion on 13 December 2026 (Japan time).
+13 December 2026 · [Purpose](intent.md) · [Current selections](03_artifacts/README.md)
 
-## Agreed direction
+## Decisions
 
-- Share a personal target architecture for the whole SDLC. Help readers understand it, see a reason to act and identify their own first move.
-- Preserve ambitious possibilities in raw notes. Show readers reachable situations that expose actual organizational constraints. A technical possibility need never become a slide.
-- Explain why some work remains human, who owns the decision and how the next generation learns. Revisit practices as conditions change.
+- Share a personal target architecture. Keep ambitious possibilities in notes and present reachable changes with local prerequisites. Revisit practices when conditions change.
+- [Delegation principles](03_artifacts/operating-model/principles.md) capture the current direction. People need opportunities to develop the judgment their responsibilities demand.
+- Use a [lightweight PEK workflow](00_meta/workflow.md) because most work is developing ideas and stories together. The earlier talk’s authorship audit is outside this project. Reconsider development traceability if presentation software becomes a substantial product.
+- Let readers move from an overview to a concrete scene and then to their own organizational constraints. Slides with simple motion are sufficient. Browser delivery and generated clips remain options.
 
-## Working hypotheses
+## Current drafts
 
-The [human-first draft](model/threat-modeling.md) may improve independent judgment. The connections among discovery, architecture, delivery and operations still need testing. The integrated model remains under development.
+[Two test slots](01_working/storylines/exploring-options.md) demonstrates navigation in Markdown. [The first draft](01_working/storylines/threat-modeling.md) explores a learning hypothesis. Neither is a final presentation. The [three motion studies](03_artifacts/slides/README.md) are references only.
 
-## Open work
+## Next questions
 
-- Trace one decision from discovery through operations and back. Where do information, authority and opportunities to learn change hands?
-- Test the [reader outcome](intent.md) with one practitioner. No reader results have been recorded yet.
-- Choose a medium after discovering where readers lose the thread. Keep presentation experiments in [representation notes](raw-notes/05-representation.md).
+1. Which decision can we follow from discovery through architecture and delivery to operations and back? Start with the [map](README.md).
+2. Can one practitioner identify a constraint and suggest a first move without narration? Try the [reader test](intent.md). No results recorded yet.
+3. Which transition needs motion, and where would a link suffice? Choose the medium after observing the reader.

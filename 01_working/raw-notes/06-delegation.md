@@ -8,4 +8,4 @@ Assume reliable records, accessible evidence and a capable model. Imagine AI pre
 
 The author used 90% technically possible and 70% deliberately delegated to illustrate the question. No unit of work or measurement method was defined. These figures carry no target, benchmark or maturity ranking.
 
-Challenge the hypothesis by testing whether people who practice judgment elsewhere can independently recognize a changed risk. See the [reachable scenario](../model/threat-modeling.md).
+Challenge the hypothesis by testing whether people who practice judgment elsewhere can independently recognize a changed risk. See the [reachable scenario](../storylines/threat-modeling.md).
