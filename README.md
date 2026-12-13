@@ -1,19 +1,23 @@
 # AI Native SDLC Operating Model
 
-**You can try 30 ideas. Real users have time for two. Which two do you show them?**
+This is Sachiko Kijima’s personal, evolving view of how teams can develop and operate software with AI. Start with the [proposed connected operating model](01_working/storylines/connected-operating-model.md): from Value Stream opportunity through agreement, delivery and operations to learning.
 
-[Follow one rejected idea](01_working/storylines/exploring-options.md) or [look at what your team would need](01_working/storylines/discovery-conditions.md).
+The first pass of the whole model is complete: six domain Analyses, six cross-domain Analyses and the integrated storyline are proposed following author review. Effects remain untested where stated; no publication Artifact has been selected for the whole model. The [Analysis index](02_analysis/README.md) preserves sources and limits.
 
-This is Sachiko Kijima’s personal, evolving view of how teams can develop and operate software with AI. The guiding question is [what we can delegate and what we should delegate](03_artifacts/operating-model/principles.md). The aim is to help you recognize a decision in your own organization and find a first step worth trying.
+The model describes how work proceeds, what AI changes and the possible next bottleneck. Concrete organizational processes, metrics, thresholds and responses remain local design choices. See [project status](docs/project/status.md) for the current boundary and deferred topics.
 
 ## Explore the lifecycle
 
-| Where you work | A question to take back to your team | Stage |
+| Domain | Entry question | Stage |
 | --- | --- | --- |
-| Product discovery | [How would we find out which good ideas we rejected?](01_working/storylines/exploring-options.md) | Draft scene |
-| Architecture | [When does a repeated finding become a platform default?](01_working/raw-notes/RN-20261213-114954-architecture.md) | Working note |
-| Design and delivery | [Who will learn to recognize risk if AI always writes the first draft?](01_working/storylines/threat-modeling.md) | Draft scene |
-| Operations | [Can we reconstruct the system as it was during an incident?](01_working/raw-notes/RN-20261213-114954-day-two.md) | Working note |
+| PO | [How does discovery become concrete agreement and business learning?](02_analysis/observations/OBS-20261213-145610-po-connected-flow.md) | Proposed Analysis |
+| EA | [How does architectural intent guide improvement and platform design?](02_analysis/hypothesis-episodes/HYP-20261213-150646-ea-alongside-po.md) | Proposed Analysis |
+| PE | [How does intent become usable capabilities and AI guardrails?](02_analysis/hypothesis-episodes/HYP-20261213-155429-pe-intent-to-platform-flow.md) | Proposed Analysis |
+| Security | [How do risk knowledge and human judgment support the flow?](02_analysis/hypothesis-episodes/HYP-20261213-161527-security-risk-and-judgment-flow.md) | Proposed Analysis |
+| Development / QA / CI/CD | [How do agreement and readiness govern delivery?](02_analysis/hypothesis-episodes/HYP-20261213-163624-development-delivery-flow.md) | Proposed Analysis |
+| Ops / Day 2 | [How does operational evidence return to design and discovery?](02_analysis/hypothesis-episodes/HYP-20261213-163624-ops-day2-learning-flow.md) | Proposed Analysis |
+
+For a concrete scene, [follow one rejected idea](01_working/storylines/exploring-options.md), explore [what your team would need](01_working/storylines/discovery-conditions.md), or ask [who learns when drafting a threat model](01_working/storylines/threat-modeling.md). These remain draft scenes. The [delegation principles](03_artifacts/operating-model/principles.md) distinguish what we can delegate from what we should delegate.
 
 ## Follow the work
 
