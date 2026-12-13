@@ -4,6 +4,7 @@ import sys
 from graphlib import TopologicalSorter
 from notes import ROOT, RAW, TOKEN, index, read
 import re
+from record_rules import validate_record, validate_replacements
 
 def require(ok, message):
     if not ok:
@@ -44,6 +45,10 @@ for folder in ('01_working','02_analysis','03_artifacts','04_representation'):
         if prefix == 'REP':
             entry = (p.parent/m['entry']).resolve()
             require(ROOT/folder in entry.parents and entry.is_file(), k)
+        try:
+            validate_record(m)
+        except ValueError as error:
+            raise SystemExit(f"{k}: {error}") from error
         nodes[k] = m
 
 graph = TopologicalSorter()
@@ -58,7 +63,7 @@ for k,m in nodes.items():
         require(r in 'derived_from adopted_from renders corrects supersedes superseded_by references supports challenges'.split(), k)
         if r in ('renders','adopted_from'):
             require(role == r, k)
-        if r in ('derived_from','adopted_from','renders'):
+        if r in ('derived_from','adopted_from','renders','supersedes'):
             graph.add(k,t)
         if r == role:
             sources.add(t)
@@ -73,6 +78,7 @@ for k,m in nodes.items():
         require(types <= {'observation','hypothesis_episode','pattern'}, k)
     if kind == 'representation':
         require(all(nodes[t]['type']=='artifact' and nodes[t]['status']=='accepted' for t in sources), k)
+validate_replacements(nodes)
 graph.prepare()
 require((RAW/'README.md').read_text()==index(), 'Refresh the note index with python3 scripts/notes.py')
 subprocess.run([sys.executable,str(ROOT/'scripts/check_links.py')],check=True)

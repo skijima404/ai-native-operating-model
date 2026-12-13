@@ -17,7 +17,7 @@ This is Sachiko Kijima’s personal, evolving view of how teams can develop and 
 
 ## Follow the work
 
-[Purpose](intent.md) · [Project status](project.md) · [Current selections](03_artifacts/README.md)
+[Purpose](docs/project/intent.md) · [Project status](docs/project/status.md) · [Current selections](03_artifacts/README.md)
 
 [Source notes](01_working/raw-notes/README.md) · [Analysis](02_analysis/README.md) · [Story candidates](01_working/storylines/README.md) · [Motion studies](04_representation/references.md)
 
