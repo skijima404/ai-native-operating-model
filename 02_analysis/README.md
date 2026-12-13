@@ -1,5 +1,5 @@
-# Connections worth exploring
+# How the ideas connect
 
-Start with the [two kinds of gap](delegation-gaps.md). A second thread could connect [incident evidence](../01_working/raw-notes/04-day-two.md) to [architecture guidance](../01_working/raw-notes/02-architecture.md). When does a local fix warrant changing a platform default?
+Follow the question about learning through [an observation](observations/OBS-20261213-114954-first-draft.md), [a proposed test](hypothesis-episodes/HYP-20261213-114954-independent-judgment.md) and [a tentative pattern](patterns/PAT-20261213-114954-preserve-practice.md). The test is pending.
 
-Use this space when connecting ideas adds value. A single source can also lead directly to a [story candidate](../01_working/storylines/README.md).
+A separate [comparison of two gaps](observations/OBS-20261213-114954-delegation-gaps.md) explains the [selected design principle](../03_artifacts/operating-model/principles.md). The author can choose to preserve judgment even while the best way to practice it remains open.

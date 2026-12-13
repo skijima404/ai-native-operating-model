@@ -1,3 +1,15 @@
+---
+id: ST-conditions
+type: storyline
+status: draft
+tags:
+- conditions
+relations:
+- type: derived_from
+  target: ST-discovery
+- type: references
+  target: ART-delegation
+---
 # Could we learn from a rejected idea?
 
 Try these questions against the last idea your team declined. Pick the first one you cannot answer.

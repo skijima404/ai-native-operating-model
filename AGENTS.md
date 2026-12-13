@@ -14,3 +14,9 @@ Distinguish the choice to publish a design from evidence about its effects. Neve
 - Keep technical possibilities in working notes. Show a reachable change, decision owner, learning opportunity and organizational prerequisites where relevant.
 - Update [project status](project.md) when a decision, current version or next question changes. Keep story candidates separate from selected versions.
 - Check links with `python3 scripts/check_links.py` after edits. Review the diff for sensitive information before committing. Publishing outside the repository requires a separate instruction.
+
+## Capture and promotion
+
+For a new thought, use `python3 scripts/notes.py` with the arguments in [the workflow](00_meta/workflow.md). Reuse relevant tags and create a separate note even for a familiar topic. Do not turn the note into a topic summary by default. Keep original language where useful. Do not require a hypothesis or test at capture time.
+
+Follow [the promotion rules](00_meta/workflow.md) when creating analysis and selected artifacts. Never silently promote a draft. Keep playback in 04_representation and link it to an accepted artifact. After changes run `python3 scripts/check.py` (includes the link check).

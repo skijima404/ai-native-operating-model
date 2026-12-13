@@ -8,4 +8,4 @@ No final slides or animations have been selected. These three 36-second studies 
 | ConnectingEvidence.mp4 | Keep the question visible while related evidence appears. Let conflicting answers prompt a conversation between people. |
 | StressTesting.mp4 | Keep four assumptions visible. Highlight the tension between two of them, then show what the team changes. |
 
-The author singled out the first study for clarity. See [early observations](../../01_working/raw-notes/05-representation.md), [reader intent](../../01_working/raw-notes/07-reader-experience.md) and the [draft sequence](../../01_working/storylines/exploring-options.md).
+The author singled out the first study for clarity. See [early observations](../01_working/raw-notes/RN-20261213-114954-representation.md), [reader intent](../01_working/raw-notes/RN-20261213-114954-reader-experience.md) and the [draft sequence](../01_working/storylines/exploring-options.md).

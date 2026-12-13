@@ -1,6 +1,18 @@
+---
+id: ST-discovery
+type: storyline
+status: draft
+tags:
+- discovery
+relations:
+- type: derived_from
+  target: RN-20261213-114954-discovery
+- type: references
+  target: RN-20261213-114954-representation
+---
 # What if the best idea was in the rejected pile?
 
-Draft scene · fictional numbers · [motion reference](../../03_artifacts/slides/README.md)
+Draft scene · fictional numbers · [motion reference](../../04_representation/references.md)
 
 A discovery team has two chances this week to put an idea in front of a user. Keep two empty chairs in view as the team works.
 
@@ -17,4 +29,4 @@ One surprise gives the team a reason to investigate. It cannot tell them how oft
 
 **Could your team recover the original reason for rejecting that idea?**
 
-[Explore the conditions](discovery-conditions.md) · [Return to the lifecycle](../../README.md) · [Original note](../raw-notes/01-discovery.md)
+[Explore the conditions](discovery-conditions.md) · [Return to the lifecycle](../../README.md) · [Original note](../raw-notes/RN-20261213-114954-discovery.md)

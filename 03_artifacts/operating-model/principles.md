@@ -1,10 +1,31 @@
+---
+id: ART-delegation
+type: artifact
+status: accepted
+tags:
+- delegation
+- judgment
+relations:
+- type: adopted_from
+  target: OBS-20261213-114954-delegation-gaps
+- type: references
+  target: PAT-20261213-114954-preserve-practice
+scope: Operating model design principles
+decision: 2026-12-13 project direction retained during migration. Preserve judgment
+  when choosing what to delegate.
+limits: The principle is a design choice. Effects of particular learning practices
+  remain open.
+revisit: Reconsider the division of work when learning opportunities or tools change.
+skip_reason: A normative choice needs no claim of measured outcomes. The proposed
+  practice remains separate.
+---
 # What can we delegate, and what should we delegate?
 
 A team may have the tools to produce a complete assessment and still have good reasons to ask a person to start it. Separate three questions for each decision.
 
 | Question | What to examine |
 | --- | --- |
-| What could AI do under favorable conditions? | Describe the task, assumptions and evidence. Keep speculative possibilities in [working notes](../../01_working/raw-notes/06-delegation.md). |
+| What could AI do under favorable conditions? | Describe the task, assumptions and evidence. Keep speculative possibilities in [working notes](../../01_working/raw-notes/RN-20261213-114954-delegation.md). |
 | What can this organization support today? | Check data quality, ownership, process, access and skills against a recent case. |
 | What should the team delegate? | Weigh the value gained against the consequences of error and the practice future decision makers need. Name the accountable person. |
 
@@ -26,4 +47,4 @@ Show readers a reachable change with explicit prerequisites. Revisit the divisio
 
 ## Basis
 
-This direction draws on [what people still need to practice](../../01_working/raw-notes/03-judgment.md) and the [delegation thought experiment](../../01_working/raw-notes/06-delegation.md). The [two-team comparison](../../02_analysis/delegation-gaps.md) illustrates the distinction.
+This direction draws on [what people still need to practice](../../01_working/raw-notes/RN-20261213-114954-judgment.md) and the [delegation thought experiment](../../01_working/raw-notes/RN-20261213-114954-delegation.md). The [two-team comparison](../../02_analysis/observations/OBS-20261213-114954-delegation-gaps.md) illustrates the distinction.

@@ -1,3 +1,13 @@
+---
+id: RN-20261213-114954-reader-experience
+type: raw_note
+created_at: '2026-12-13T11:49:54+09:00'
+origin: import-07-reader-experience.md
+tags:
+- reader-experience
+- representation
+relations: []
+---
 # When does the reader start talking about their own organization?
 
 13 December 2026 · conversation summary

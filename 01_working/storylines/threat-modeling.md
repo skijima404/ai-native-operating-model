@@ -1,3 +1,15 @@
+---
+id: ST-risk
+type: storyline
+status: draft
+tags:
+- risk
+relations:
+- type: derived_from
+  target: RN-20261213-114954-judgment
+- type: references
+  target: HYP-20261213-114954-independent-judgment
+---
 # Who drafts the threat model?
 
 **Working hypothesis · fictional case**
@@ -19,6 +31,6 @@ If nobody can identify the risk owner, take a recent release and trace who could
 
 Weeks later, present a different change and ask the designer to identify an assumption independently. Compare the reasoning with that of a team that reviewed an AI draft first. Look for recognition of changed conditions and a defensible decision. If another exercise develops the same judgment, reconsider the need for a human first draft.
 
-This test is proposed. Its outcome is unknown. See the [original question](../raw-notes/03-judgment.md) and [design principles](../../03_artifacts/operating-model/principles.md).
+This test is proposed. Its outcome is unknown. See the [original question](../raw-notes/RN-20261213-114954-judgment.md) and [design principles](../../03_artifacts/operating-model/principles.md).
 
-[Compare two reasons for retaining a manual step](../../02_analysis/delegation-gaps.md) · [Return to the lifecycle](../../README.md)
+[Compare two reasons for retaining a manual step](../../02_analysis/observations/OBS-20261213-114954-delegation-gaps.md) · [Return to the lifecycle](../../README.md)

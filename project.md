@@ -11,10 +11,14 @@
 
 ## Current drafts
 
-[Two test slots](01_working/storylines/exploring-options.md) demonstrates navigation in Markdown. [The first draft](01_working/storylines/threat-modeling.md) explores a learning hypothesis. Neither is a final presentation. The [three motion studies](03_artifacts/slides/README.md) are references only.
+[Two test slots](01_working/storylines/exploring-options.md) demonstrates navigation in Markdown. [The first draft](01_working/storylines/threat-modeling.md) explores a learning hypothesis. Neither is a final presentation. The [three motion studies](04_representation/references.md) are references only.
 
 ## Next questions
 
 1. Which decision can we follow from discovery through architecture and delivery to operations and back? Start with the [map](README.md).
 2. Can one practitioner identify a constraint and suggest a first move without narration? Try the [reader test](intent.md). No results recorded yet.
 3. Which transition needs motion, and where would a link suffice? Choose the medium after observing the reader.
+
+## 13 December 2026 · repository revision
+
+The topic-based filenames made it hard to capture multiple thoughts on the same subject. [Timestamped notes with tags](01_working/raw-notes/README.md) now feed the [PEK promotion path](00_meta/workflow.md). [Playback](04_representation/README.md) has a separate lifecycle. The initial browser example draws on the delegation principle. Storyline selection remains open.
