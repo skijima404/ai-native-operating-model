@@ -34,3 +34,9 @@ For a concrete scene, [follow one rejected idea](01_working/storylines/exploring
 [Browse the working catalog](04_representation/catalog/README.md) for sources, intended goals and handoffs.
 
 Pick a tag in the [note index](01_working/raw-notes/README.md), follow the [reasoning](02_analysis/README.md), or try the [browser example](04_representation/README.md) based on the current delegation principle. See [how to capture another thought](00_meta/workflow.md).
+
+## Reuse and feedback
+
+The original text and diagrams of *AI Native SDLC Operating Model* by Sachiko Kijima are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Please credit the author, link to the source and license, and indicate any changes. This notice excludes software and third-party material.
+
+What worked, what didn’t, and what did you learn? [Share your experience on GitHub Discussions](https://github.com/skijima404/ai-native-operating-model/discussions). Feedback is optional. Please omit confidential details.

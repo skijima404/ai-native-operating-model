@@ -4,6 +4,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## By capture date
 
+- 2026-12-14 · [Invite readers to adapt the exploration and voluntarily share what worked, what did not a…](RN-20261214-184347-exploration-feedback.md)
 - 2026-12-14 · [Publish the current exploration to Sites. The first deployment on 14 December 2026 was ve…](RN-20261214-183826-sites-private-preview.md)
 - 2026-12-14 · [The author clarified that graying out bulbs was meant to show selection through Ideas, Re…](RN-20261214-175143-discovery-nested-funnel.md)
 - 2026-12-14 · [The author requested visibly graying out ideas set aside during Discovery. Keep the exper…](RN-20261214-174723-discovery-dim-set-aside-ideas.md)
@@ -575,6 +576,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## representation
 
+- [Invite readers to adapt the exploration and voluntarily share what worked, what did not a…](RN-20261214-184347-exploration-feedback.md)
 - [Publish the current exploration to Sites. The first deployment on 14 December 2026 was ve…](RN-20261214-183826-sites-private-preview.md)
 - [The author clarified that graying out bulbs was meant to show selection through Ideas, Re…](RN-20261214-175143-discovery-nested-funnel.md)
 - [The author requested visibly graying out ideas set aside during Discovery. Keep the exper…](RN-20261214-174723-discovery-dim-set-aside-ideas.md)
