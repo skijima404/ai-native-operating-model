@@ -437,3 +437,7 @@ The [interaction revision](../../04_representation/working-with-ai/README.md) ad
 The [owner-only release](../../01_working/raw-notes/RN-20261214-183826-sites-private-preview.md) includes the [Discovery funnel](../../04_representation/discovery/README.md). The author found the sequence clearer. Independent reader review remains open. Can readers distinguish broader exploration, persona screening and the human decision about what to test?
 
 The deployed copy is a snapshot. For a refresh, package production pages and assets from 04_representation, preserve relative paths and check linked repository material. The first package rendered linked notes and specifications as HTML references. Review those references and access settings before widening the audience.
+
+## 14 December 2026 · public exploration
+
+The repository and [Site](https://ai-native-sdlc-exploration.icypretzel128.chatgpt.site/) are now public. The [reuse and feedback decision](../../01_working/raw-notes/RN-20261214-184347-exploration-feedback.md) invites voluntary field reports through GitHub Discussions. Keep confidential details out of public examples.

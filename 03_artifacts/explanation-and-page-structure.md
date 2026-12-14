@@ -258,3 +258,7 @@ Role wording is editorial synthesis of the reviewed [benefit inventory](../02_an
 The [Discovery story](../04_representation/discovery/README.md) shows two changes. Across frames, AI broadens exploration from 50 → 15 → 5 to 100 → 50 → 30. Within each frame, the [nested funnel](../01_working/raw-notes/RN-20261214-175143-discovery-nested-funnel.md) shows Ideas → Research → Experiments as successive subsets. Count bulbs to read volume. Tier widths show sequence only.
 
 From frame five, [persona screening](../01_working/raw-notes/RN-20261214-174723-discovery-dim-set-aside-ideas.md) leaves 15 of the 30 experiment bulbs colored and dims the other 15 in place. Show two human test slots separately. All counts are fictional. The optional branch explores one rejected idea.
+
+## 14 December 2026 · reuse and feedback (TOP-03)
+
+End About this exploration with the [invitation to adapt and share](../01_working/raw-notes/RN-20261214-184347-exploration-feedback.md). Link to GitHub Discussions for voluntary feedback. Credit Sachiko Kijima and link CC BY 4.0 in the landing footer for original text and diagrams. See the [reuse notice](../README.md) for scope.
