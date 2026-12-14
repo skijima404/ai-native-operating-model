@@ -7,9 +7,11 @@
 - Share a personal target architecture. Keep ambitious possibilities in notes and present reachable changes with local prerequisites. Revisit practices when conditions change.
 - [Delegation principles](../../03_artifacts/operating-model/principles.md) capture the current direction. People need opportunities to develop the judgment their responsibilities demand.
 - Use a [lightweight PEK workflow](../../00_meta/workflow.md) because most work is developing ideas and stories together. The earlier talk’s authorship audit is outside this project. Reconsider development traceability if presentation software becomes a substantial product.
-- Let readers move from an overview to a concrete scene and then to their own organizational constraints. Slides with simple motion are sufficient. Browser delivery and generated clips remain options.
+- Let readers move from an overview map into short, reader-paced picture stories and return to the map. [Personal exploration](../../03_artifacts/personal-exploration.md) selects the entry wording and browser delivery direction, with Sites as the intended hosting option. Motion studies remain references rather than detailed specifications.
 
 ## Current state
+
+The [explanation and page-structure specification](../../03_artifacts/explanation-and-page-structure.md) is accepted as current presentation guidance. Structural alignment is now implemented: role pages use three sections, the map links only role names, the full catalog stays in repository assets, and Change Agent is the reader-facing label. All ten roles now have Working with AI entries and dedicated role-flow stories. Thirteen interaction stories use a common navigation and viewpoint format: ten paired-role stories, one three-role capability story, plus PO-only Discovery and Stress Testing. The PO role-flow story is now implemented.
 
 The first pass of the operating-model account is complete. The [integrated storyline](../../01_working/storylines/connected-operating-model.md), six domain flows and six cross-domain records are all proposed following author review; see the [Analysis index](../../02_analysis/README.md). This is a review milestone, not validation of effects or adoption of a whole-model publication Artifact.
 
@@ -20,7 +22,7 @@ The storyline includes goal-attainment lead time and effective-experiment propor
 - Do not expand unresolved local implementation choices into a complete process design. Preserve the [scope boundary](../../01_working/raw-notes/RN-20261213-182621-common-model-and-local-process-boundary.md).
 - AI coding evolution remains [Raw](../../01_working/raw-notes/RN-20261213-174705-ai-coding-evolution-alongside-po-intent.md); SDD comparison remains [deferred](../../01_working/raw-notes/RN-20261213-173926-defer-sdd-integration-question.md). Other AI-chat review suggestions are working questions unless explicitly incorporated.
 - The [two-slots](../../01_working/storylines/exploring-options.md) and [threat-model](../../01_working/storylines/threat-modeling.md) scenes remain drafts. The whole-model storyline is proposed, not a selected presentation.
-- A later task may select communication material or try the [reader test](intent.md). No audience-test result is recorded, and the next medium or publication is not selected by this milestone.
+- Browser framing is selected separately from the proposed whole-model storyline. Ten role views, 26 catalog cases and twenty-three picture stories are available in [Representation](../../04_representation/index.html). No audience-test result or external publication is established.
 
 The dated entries below preserve the development history; earlier draft labels describe their historical state.
 
@@ -259,3 +261,169 @@ The author confirmed [visibility through metrics, reviews and exception reports]
 ## 13 December 2026 · scoped supplements integrated into the storyline
 
 At the author’s request, supplemented the [proposed connected storyline](../../01_working/storylines/connected-operating-model.md) with the capability-development role of EA reviews, visibility of critical conditions through metrics/reviews/exception reporting, and joint interpretation of the candidate KGIs. Explicitly leave concrete indicators, thresholds, responses and organizational processes to local design. These additions link to the author-confirmed Raw Notes; other AI-chat review suggestions are not automatically adopted. The twelve Analyses are unchanged, AI coding evolution remains Raw and SDD comparison remains deferred.
+
+## 13 December 2026 · personal exploration framing
+
+The author selected “What if we worked like this?” and “A personal exploration of AI-native software delivery—from the first idea to learning in production.” The [representation brief](../../04_representation/personal-exploration/README.md) preserves the overview-map and short-picture-story direction. This is adoption of framing and format, not validation of effects or selection of all storylines. Next shape the overview map and select a first scene. No new site has been implemented or published.
+
+## 13 December 2026 · PO agreement prototype
+
+The [PO picture story](../../04_representation/po-agreement/README.md) renders the selected personal-exploration framing with a draft fictional shared-equipment scene. It follows a proposed notification through a night-shift exception, a revised confirmation process, durable agreement and organization-specific questions. The [request](../../01_working/raw-notes/RN-20261213-190804-po-agreement-prototype.md) clarifies that process change and human handovers are central. The detailed storyline is not adopted; no reader outcome or production behavior is established. Next review whether the prototype makes the change in agreement and handover concrete. Sites deployment remains pending.
+
+## 13 December 2026 · PO flipbook revision
+
+The author found the first PO prototype too text-heavy and requested a flipbook-like presentation. The [revised prototype](../../04_representation/po-agreement/README.md) uses nine visual frames, brief dialogue and optional playback; explanatory prose is secondary. The prior version is retained for comparison. The next review is whether the process change can be understood from the visual sequence without reading a long explanation.
+
+## 13 December 2026 · AI involvement made visible
+
+The author retained the flipbook direction and asked to make AI participation clearer. The [PO prototype](../../04_representation/po-agreement/README.md) now shows a recurring AI character building, revising and recording, alongside people surfacing exceptions, agreeing and checking. The nine-frame structure remains. This does not establish tool capability measurements or reader outcomes.
+
+## 13 December 2026 · Discovery light-bulb prototype
+
+The [Discovery flipbook](../../04_representation/discovery/README.md) adds repository retrieval, AI-assisted candidate expansion and experiments, simulated persona filtering, scarce human tests and persona revision. It keeps two test slots fixed and connects to the PO agreement prototype. All figures and the backup-colleague scenario are fictional. The author requested this additional AI-use illustration; the detailed storyline remains a prototype. Next review whether the expansion, filtering and feedback are understandable visually. No external deployment or reader test is established.
+
+## 13 December 2026 · Discovery main story narrowed
+
+The author clarified that rejected-option sampling should be a side story. The [Discovery prototype](../../04_representation/discovery/README.md) now focuses its seven-frame main path on expanded exploration, experiments, AI persona filtering and the intended stronger shortlist for human tests. The three-frame rejection and revision branch is optional. Selection improvement remains an intended effect, not an observed result.
+
+## 13 December 2026 · Connecting evidence prototype
+
+The [new seven-frame scene](../../04_representation/connecting-evidence/README.md) follows a goal through record matching, an unexplained discrepancy, AI-suggested contacts and a PO-led conversation. Night staff reveal the phone-reservation path; AI helps update the picture of the work. Maps now connect Discovery, Connecting Evidence and PO agreement. The scenario is fictional and the detailed sequence remains a prototype. Next review whether the link from records to relevant people is visible without extensive reading.
+
+## 13 December 2026 · Stress-testing prototype
+
+The [seven-frame stress-testing scene](../../04_representation/stress-testing/README.md) keeps four plan fields visible while AI flags a scope contradiction and an operational concern. People discuss changes and propose a one-shift trial with pause conditions. All four scene maps are connected. The exact plan and decision are fictional prototype content; no trial or outcome is established. Next review whether the transition from AI findings to human decision is clear visually.
+
+## 13 December 2026 · shared visual entry
+
+The [shared entry map](../../04_representation/entry-map.md) now introduces the selected personal exploration through four illustrated scene links. Current scenes cover discovery and agreement; delivery and operations remain future material. Each story’s Map control returns to the shared entry. The map invites independent exploration rather than prescribing a process sequence. No external deployment or audience validation has occurred.
+
+## 13 December 2026 · role-first entry and PO overview
+
+The author selected role-based entry. The [top page](../../04_representation/entry-map.md) now leads to a [PO overview](../../04_representation/roles/po.md) covering role purpose, intended goals, AI capabilities and collaborating people. The four existing use cases are linked with phase labels, and each returns to the PO overview. Other roles are marked unavailable rather than given placeholder pages. This is a presentation/navigation decision, not evidence of achieved outcomes or a complete role model.
+
+## 13 December 2026 · role-based catalog before further composition
+
+The author requested an inventory of repository material before further presentation refinement. The [working catalog](../../04_representation/catalog/README.md) groups 26 shared cases into 10 role views, including the four main picture stories. Each case has stable identity, intended goal, AI support, human judgment, handoff, local organizational question and direct sources. Four cases have visual prototypes, 20 are working concepts and two are unexecuted validation proposals. Explicitly speculative Target Architecture generation and personalized interfaces remain outside the main inventory. Rejected-option sampling remains a Discovery side story.
+
+The [extraction record](../../02_analysis/observations/OBS-20261213-210145-role-use-case-inventory.md) distinguishes source proposals from editorial grouping and inferred AI applications. This is planning material, not adoption of an operating model, new role allocation or evidence of effects. Existing HTML navigation is unchanged. Next choose the cross-role transitions to explain visually: who decides, what passes to the next person, and what returns from use.
+
+## 13 December 2026 · all roles accessible from the browser entry
+
+The author requested extending top-page access beyond PO using the catalog. [Catalog role navigation](../../04_representation/roles/catalog-navigation.md) now provides ten role entries and 26 shared case details. Role pages separate lead-view and collaboration cases; case pages connect back to participating roles and existing picture stories where available. PO retains its four illustrated cards and gains the full catalog. The catalog JSON drives static generation through `scripts/build_catalog_pages.py`. This is prototype navigation, not adoption of the proposed operating model or external publication. Browser inspection was blocked by the local-file URL policy; static checks cover navigation, generation and repository structure.
+
+## 13 December 2026 · phase and role overview
+
+The author requested a map above the role cards. The [landing page](../../04_representation/index.html) now includes a ten-role matrix across seven lifecycle groupings plus an Across phases column. Markers open source-catalog case links; filled and outlined markers distinguish role-focus views from collaboration-only views. A learning-return cue avoids implying one-way delivery. The mapping is generated from existing catalog stages and memberships, with documented editorial phase grouping in the [navigation descriptor](../../04_representation/roles/catalog-navigation.md). It does not select staffing or sequencing policy. Static navigation and repository checks cover the update; visual browser inspection remains unavailable under the local-file URL restriction.
+
+## 13 December 2026 · compact landing page
+
+The author liked the phase/role map but found the page too long. The landing page retains the map and replaces ten large role cards with compact role links, reduces hero and matrix spacing, and puts the longer map explanation behind a disclosure. Role descriptions remain on their role pages. This changes presentation only; all ten roles and 26 case mappings remain accessible.
+
+## 13 December 2026 · presentation work integrated into canonical checkout
+
+Transferred the staging presentation, catalog, generator and supporting records into `~/Developer/GitHub/ai-native-operating-model` at the author’s request. Preserved canonical-only domain and cross-domain work, the connected storyline and local working agreement. Merged navigation and status additions instead of replacing the current model account. The catalog retains its original extraction scope; it has not yet been reconciled with all canonical-only analyses. Durable edits and validation now use this checkout. The Documents copy remains staging and was not deleted.
+
+## 13 December 2026 · separate visual Overview
+
+The author requested one Overview from the top page rather than comparisons on every use case. The [Overview](../../04_representation/overview/README.md) compares an illustrative familiar workflow with a possible connected flow in two visual rows, then clarifies three misunderstandings. It links back to the existing role/phase map. The generator preserves the compact top-page link. The comparison is an editorial prototype within the personal-exploration framing, not a diagnosis of today's organizations, adoption of the full storyline or evidence of benefits.
+
+## 13 December 2026 · outcome focus in the Overview
+
+The author selected “Stay focused on outcomes.” for the [Overview](../../04_representation/overview/index.html). A short callout before the comparison asks whether work improved for those it serves, with not building, changing operations and stopping retained as possible decisions. No outcome measurement or model-wide adoption is implied.
+
+## 13 December 2026 · picture stories beyond PO
+
+The author retained green and requested PO-like picture stories for other roles. [Nine six-frame stories](../../04_representation/role-stories/README.md) now cover Business Owner, Value Architect, field staff, EA, solution architecture, Security, Platform, Development/QA and Ops/SRE. Each role page features its story; corresponding catalog pages link it, preserving the original PO perspective where applicable. The stories illustrate outcome focus, AI support, human judgment and handoffs in fictional shared-equipment scenes. Canonical domain analyses informed the new specialist stories. Thirteen stories now cover eleven catalog cases; thirteen cases remain working concepts and two remain validation proposals. No outcomes, trials, organizational policy or publication are established. Shared navigation was checked across all 54 new frames; browser layout remains unverified.
+
+## 13 December 2026 · three missions per role
+
+The author requested approximately three role missions and clarified that PO feature definition serves choosing what will produce business change. All ten role pages now present [three outcome-oriented missions](../../04_representation/roles/missions.md) before their stories. PO focuses on choosing worthwhile change, choosing what to build or try, and following through to outcomes. Other missions condense the existing role proposals with source links; grouped roles preserve authority distinctions. This is presentation drafting, not a universal job definition or staffing decision. The green theme and existing navigation remain.
+
+## 13 December 2026 · explanation and structure specification adopted
+
+At the author's explicit request, captured previously unrecorded reader-layer, top-page, role-benefit and naming agreements as separate Raw Notes, extracted them in [Analysis](../../02_analysis/observations/OBS-20261213-225236-presentation-structure-agreements.md), and adopted the [explanation and page-structure specification](../../03_artifacts/explanation-and-page-structure.md). It complements the accepted personal-exploration framing. The top explanation is Overall Idea, role/phase map and About this exploration; role pages are Your mission, Your role in the flow and Working with AI. Only role names should be clickable in the map. Full catalog material remains for repository readers. Change Agent is the selected reader-facing label. Specific benefits must be framed from the current role's viewpoint.
+
+Adoption is separate from implementation: all Representation assets and generators remain unchanged in this task. Map-symbol treatment, duplicate shortcuts, repository-link details, exact story selection and naming migration remain implementation/editorial decisions. No automatic addition of missing stories, publication or whole-model effectiveness claim follows. Next organize existing content against the specification before implementing changes.
+
+## 13 December 2026 · adopted presentation structure implemented
+
+The author authorized implementation of the adopted specification. [Current navigation coverage](../../04_representation/roles/catalog-navigation.md) records the new top-page structure, noninteractive table marks, three-section role pages, preserved PO interaction illustrations, repository-oriented catalog and Change Agent display wording. The existing VA paths/IDs remain valid. All 26 catalog case pages remain; the full catalog lists are removed from role pages. Dedicated missing stories are clearly pending rather than conflated with role-flow content. Green styling remains. Static structure, navigation and generation checks passed; no publication or browser-layout claim is made.
+
+## 13 December 2026 · AI-interaction benefits consolidated before story production
+
+The author reviewed the twenty interaction candidates favorably after refining architecture self-service, reasoning validity and the role of a prototype in making an unfamiliar AI tool concrete. The [reviewed benefit inventory](../../02_analysis/observations/OBS-20261213-231349-ai-interaction-benefit-inventory.md) assigns WAI-01–WAI-20 and links them to existing catalog proposals. WAI-06 now questions whether the means are justified by the desired outcome; WAI-07 includes the Business Owner's ability to understand an AI tool they may never have seen or heard of. Its exact public wording remains open.
+
+The author raised the workload of covering many interactions and roles. The inventory is not a commitment to write every combination. Reusing anchor scenes with meaningful role-specific viewpoints is recorded as an editorial proposal; priorities and production scope remain undecided. No new non-PO AI-interaction page has been built during this review, and existing pages, stories and catalog data remain unchanged. Next select representative scenes before resuming implementation.
+
+## 13 December 2026 · shared EA / System Architect interaction stories
+
+The author selected WAI-01 and WAI-02 for shared-page prototypes with parallel role benefits. [Two seven-frame stories](../../04_representation/working-with-ai/README.md) now depict on-demand Intent and self-service architecture review using the same fictional equipment-service context. Each frame pairs the common exchange with EA and System Architect viewpoints; each role's entry cards emphasize its own benefit. Intent knowledge and review knowledge remain distinct. Unknowns are routed to people, review findings require examination, and consultation focuses on unresolved consequential issues without becoming a mandatory AI gate. Four role-to-story routes lead to two shared pages. Remaining interactions are not implicitly commissioned. Checks cover 14 frames, parallel views, routes and repository traceability; browser visual inspection and audience outcomes remain unverified. No publication occurred.
+
+## 13 December 2026 · shared-story control placement
+
+At the author’s request, moved Previous/Next and frame selection directly after the common scene and before the parallel viewpoint panels on both shared architecture interaction pages. Frame content and viewpoint behavior are unchanged. Navigation and repository checks passed.
+
+## 13 December 2026 · three more shared AI-interaction stories
+
+The author selected WAI-12, WAI-17 and WAI-18. [Shared Working with AI pages](../../04_representation/working-with-ai/README.md) now add cumulative intent/risk drift (System Architect and Security), bounded incident evidence (Ops and Development), and outcomes with side effects (PO and Business Owner). Six new role-to-story routes join the four existing architecture routes. Each story has seven frames with parallel intended benefits and human decisions. The controller and generator support role pairs from data; the original PO cards remain. Checks cover all 35 shared-story frames, navigation bounds, embedded data and local routes. Browser layout and reader understanding remain unverified; no publication occurred. Next review whether the visible differences between role viewpoints and the move from AI findings to human action are clear.
+
+## 13 December 2026 · all roles have AI-interaction entries
+
+The author selected PO/Change Agent evidence linking, PO/Field staff prototype agreement, and Platform/Development self-service, plus alignment of the existing PO flipbooks. [Current shared composition](../../04_representation/working-with-ai/README.md) preserves the four original PO URLs and their purposes while generating all ten interaction stories from one registry. Change Agent and Field staff viewpoints are added to existing scenes; Platform self-service is new. Discovery retains bulbs, fixed human-test capacity and its optional branch. Stress Testing now includes the approved goal–means reasoning question. Ten roles have relevant interaction entries, with role-specific benefits. Seventy-two main frames and three optional frames are covered by controller checks; local route and repository checks also run. Prior PO visual prototypes remain explicitly historical. Browser appearance and reader comprehension remain unverified; no external publication occurred. Next review whether the common format preserves enough visual storytelling while making each role's benefit clear.
+
+## 13 December 2026 · Threat Modeling picture story
+
+The author selected a visually distinct WAI-11 story. [Threat Modeling](../../04_representation/working-with-ai/broaden-the-threat-model.html) now places initial human concerns, AI-expanded candidates, a possible business consequence chain, human triage, proposed safeguards and remaining risk around one persistent handover diagram. Security and System Architect entry cards emphasize their respective benefits. The six frames distinguish candidates from verified findings and proposed controls from demonstrated protection. Source notes and [composition limits](../../04_representation/working-with-ai/README.md) preserve the traceability and the intended-benefit boundary. Eleven interaction stories now contain 78 main frames, plus the existing optional Discovery branch. Controller, map-state, route and repository checks passed; visual browser review and reader evaluation remain open. No external publication occurred.
+
+## 13 December 2026 · Threat Modeling technical focus correction
+
+The author requested MITM and authentication-strength examples because the first WAI-11 story overemphasized business-process risks. The current [Threat Modeling page](../../04_representation/working-with-ai/broaden-the-threat-model.html) now expands technical threats around client/API/service boundaries, linking one possible attack path to business consequences. Role benefits, human verification and open risk decisions remain. The [correction note](../../01_working/raw-notes/RN-20261213-235152-threat-model-technical-risk-emphasis.md) and composition descriptor distinguish these fictional candidates from detected vulnerabilities or verified controls.
+
+## 13 December 2026 · composition and timeline visuals
+
+The selected [WAI-08 story](../../04_representation/working-with-ai/compose-existing-capabilities.html) now shows candidate capabilities found, checked and assembled, with an unsuitable template set aside and local business work left visible. PO, EA and System Architect have distinct benefits on the shared page. [WAI-17](../../04_representation/working-with-ai/reconstruct-one-incident.html) now moves scattered records into a timeline, preserving unknown times and the distinction between platform and business durations. The [composition record](../../04_representation/working-with-ai/README.md) links sources and fictional adaptations. Controller checks cover 85 main frames and the optional branch; local routes and repository checks passed. Browser appearance and audience understanding remain open. No external publication occurred.
+
+## 13 December 2026 · change-impact picture story
+
+The selected [dependency-map story](../../04_representation/working-with-ai/trace-change-impact.html) now expands a proposed change through direct and indirect consumers, narrows a checked compatible path and exposes owner questions and verification scope. System Architect and Development link to the same seven-frame story with distinct benefits. It renders WAI-15's change-impact portion; release permission is not implied. Fictional graph data and compatibility checks are documented in the [composition record](../../04_representation/working-with-ai/README.md). Thirteen interaction stories now contain 92 main frames plus the optional Discovery branch. Automated navigation/state, route and repository checks passed. Browser layout and audience comprehension remain unverified; no external publication occurred.
+
+## 14 December 2026 · enabling-assets map
+
+The author selected [What makes this possible](../../04_representation/enablers/index.html), now linked from Overview. Six enabling layers are mapped across six phase groups with use/update marks and maintenance explanations. The concrete starting example follows an actual Raw Note → Analysis → Artifact → PO page chain in this repository, with a link to the repository origin. No completed enterprise Knowledge Graph, deployment or measured feasibility is claimed. Local navigation and repository checks passed; browser layout and reader understanding remain unverified. No publication occurred.
+
+## 14 December 2026 · enabling-assets specification adopted
+
+At the author's explicit request, amended the accepted [explanation and page-structure specification](../../03_artifacts/explanation-and-page-structure.md) with ENABLE-01–06: Overview child-page navigation, phase-spanning use/update mapping, six supporting layers, practical prerequisites, an actual repository chain and clear limits on feasibility/publication claims. The amendment links the original selection and the specification-update request. Existing page implementation remains unchanged.
+
+## 14 December 2026 · Skills band and separate Failure Models
+
+The supporting-assets page now separates EA Failure Model from Security Failure Model and places Skills & review workflows below the seven-row phase map as a cross-layer band. Existing plan stress-test, Threat Modeling and change-impact stories illustrate procedures; no executable Skills were created. ENABLE-03 and ENABLE-07 in the accepted specification capture the scope, human judgment and distinction from reference knowledge and enforced controls. Repository and local structure/link checks passed; browser layout remains unverified.
+
+## 14 December 2026 · Threat Modeling Assistant composition
+
+The enabling-assets page and ENABLE-07 now describe Threat Modeling Assistant as combining review Skills and an Attack Case Catalog with target-system context. The catalog is a distinct maintained knowledge asset; Skills guide its use in examining a human draft. Applicability, safeguard selection and risk decisions remain with people. This records the author's selected composition, not a deployed Assistant, created catalog or accuracy measurement. Page/specification links and repository checks passed.
+
+## 14 December 2026 · catalog matching in Threat Modeling
+
+The Threat Modeling story now makes the selected Assistant composition visible: reference the attack catalog, match conditions against the target design, distinguish relevant candidates from missing evidence, and return findings to people. WAI-11 expands from six to eight frames with a persistent reference/condition/result panel. Catalog entries and retry/transport details are fictional; no actual retrieval or validated finding is claimed. Automated checks cover all 94 main frames, Assistant icons and matching-panel states. Browser appearance remains unverified.
+
+## 14 December 2026 · implementation/specification reconciliation
+
+The [final reconciliation](implementation-spec-review-2026-12-14.md) compared 61 current pages and their generators with accepted presentation guidance. The specification now records selected shared-story formats and controls, dedicated visual forms, Assistant/catalog matching, compatibility choices and the current 13-story/94-frame inventory. Stale present-tense pending decisions were corrected while dated history was retained. The PO role-flow story remains an explicit unmet requirement; hosting and visual/audience verification are also outstanding. Current local links, role routes, controller tests, isolated regeneration and repository checks passed. Page implementation was unchanged by the audit.
+
+## 14 December 2026 · PO role-flow story completed
+
+The requested [PO role-flow story](../../04_representation/role-stories/po.html) closes the content gap identified in the preceding audit. Six frames connect outcome framing, field understanding, options, concrete agreement, delivery handoff and learning in use. The PO page now links it under Your role in the flow; AI interaction pages remain distinct. Ten role-flow stories contain 60 frames, alongside 13 interaction stories. Controller and repository checks passed; visual/reader validation and publication remain open.
+
+## 14 December 2026 · explain the shift in everyday work
+
+The author requested making the model's intended change clearer beyond familiar good practice. Overview now frames how preparation-effort and specialist-time constraints may change; all ten Working with AI sections introduce the role-specific constraint, possible AI support and next human responsibility. Nine interaction openings were refined while four already-concrete openings were retained. EXPL-06 and AI-08–09 capture this in the accepted specification. The three-section role structure, all story routes and 94 main frames remain. Source/structure/controller and repository checks passed; browser appearance and reader understanding remain unverified.
+
+## 14 December 2026 · standalone lifecycle experiment
+
+[Follow one change](../../04_representation/one-change-prototype/README.md) explores handoffs and two learning paths in isolation. Integration remains open. Existing site navigation is unchanged.
+
+## 14 December 2026 · Follow one change integrated
+
+The [lifecycle story](../../04_representation/one-change-prototype/index.html) now opens from Overview. FLOW-01–03 cover navigation, handoffs, learning paths and shared styling. It retains its original URL. The story is separate from the ten role and thirteen interaction entries.

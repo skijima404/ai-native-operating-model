@@ -1,0 +1,2811 @@
+[
+  {
+    "id": "WAI-01",
+    "slug": "intent-on-demand",
+    "title": "Find the intent. Keep design moving.",
+    "subtitle": "One shared knowledge capability. Two different benefits.",
+    "kind": "Intent",
+    "source_label": "Architecture Knowledge Graph",
+    "roles": [
+      "EA",
+      "SA"
+    ],
+    "benefits": {
+      "EA": "Make routine guidance self-service; focus human effort on intent and consequential questions.",
+      "SA": "Check Intent when you need it, and keep exploring the design."
+    },
+    "cards": {
+      "EA": "Make architectural guidance self-service",
+      "SA": "Find architectural Intent when you need it"
+    },
+    "question": "Which guidance can people use on demand, and which questions need an EA conversation?",
+    "sources": [
+      "RN-20261213-225938-ea-self-service-benefit",
+      "RN-20261213-225938-architect-on-demand-intent-benefit",
+      "RN-20261213-152727-ea-knowledge-purposes-and-implementation-experience",
+      "RN-20261213-152911-ai-ea-routine-guidance-human-focus"
+    ],
+    "frames": [
+      {
+        "title": "A routine question holds up the design.",
+        "speaker": "System Architect",
+        "speech": "I need the reason behind this decision ID. Does design have to wait for another EA conversation?",
+        "nodes": [
+          [
+            "Notification design",
+            "Decision ID?"
+          ],
+          [
+            "Intent exists",
+            "EA is busy"
+          ],
+          [
+            "Answer pending",
+            "Design question"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "ea": "Routine explanations compete with deeper support.",
+        "sa": "I need the reason while making this design choice.",
+        "move": "In this fictional scene, the architect needs routine intent guidance before progressing. Human EA access remains available for urgent or unclear concerns."
+      },
+      {
+        "title": "Make the reason available",
+        "speaker": "EA",
+        "speech": "Link the principle to its reason and applicable context.",
+        "nodes": [
+          [
+            "Design question",
+            "Still open"
+          ],
+          [
+            "Vision → principle",
+            "Trace decisions"
+          ],
+          [
+            "Shared reference",
+            "Maintained by people"
+          ]
+        ],
+        "active": 1,
+        "tone": "good",
+        "ea": "I make intent reusable instead of repeating each explanation.",
+        "sa": "I have a place to consult before scheduling a conversation.",
+        "move": "Illustrative principle: trace an action to the decision behind it."
+      },
+      {
+        "title": "Ask with the actual context",
+        "speaker": "System Architect",
+        "speech": "For equipment notifications, why keep that link?",
+        "nodes": [
+          [
+            "Question + context",
+            "Equipment handover"
+          ],
+          [
+            "AI consults Intent",
+            "Source and scope"
+          ],
+          [
+            "Relevant path",
+            "Not every document"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "ea": "Routine questions can reach the published knowledge directly.",
+        "sa": "I ask about my design, not just search for a keyword.",
+        "move": "Input: the design question and its business context."
+      },
+      {
+        "title": "See the reason, not just a rule",
+        "speaker": "AI-EA",
+        "speech": "A correction must be traceable to the decision it changes.",
+        "nodes": [
+          [
+            "Notification",
+            "Decision ID"
+          ],
+          [
+            "Principle + reason",
+            "Traceability"
+          ],
+          [
+            "Why it matters",
+            "Explain a correction"
+          ]
+        ],
+        "active": 2,
+        "tone": "good",
+        "ea": "The rationale is available without me repeating it live.",
+        "sa": "I can judge how the principle applies to this design.",
+        "move": "Illustrative answer: cited intent and rationale, not a universal design prescription."
+      },
+      {
+        "title": "Apply intent with judgment",
+        "speaker": "System Architect",
+        "speech": "I will link both notices to the relevant decisions.",
+        "nodes": [
+          [
+            "Revised design",
+            "Linked decisions"
+          ],
+          [
+            "Intent retained",
+            "Local design choice"
+          ],
+          [
+            "Design moves",
+            "Assumptions noted"
+          ]
+        ],
+        "active": 0,
+        "tone": "good",
+        "ea": "My attention is not required for every application of known intent.",
+        "sa": "I can continue designing with an inspectable reason.",
+        "move": "The architect chooses the implementation and checks its fit."
+      },
+      {
+        "title": "Bring the unresolved question",
+        "speaker": "AI-EA",
+        "speech": "This reference does not settle cross-team retention. Ask the owner.",
+        "nodes": [
+          [
+            "Remaining question",
+            "Retention boundary"
+          ],
+          [
+            "Knowledge limit",
+            "No invented answer"
+          ],
+          [
+            "EA conversation",
+            "Context attached"
+          ]
+        ],
+        "active": 2,
+        "tone": "warning",
+        "ea": "I receive a specific unresolved issue, with its context.",
+        "sa": "I know what still needs a conversation and can prepare for it.",
+        "move": "Unknowns stay visible; current knowledge and access are prerequisites."
+      },
+      {
+        "title": "The same capability, two gains",
+        "speaker": "EA + System Architect",
+        "speech": "Use guidance when needed. Use our time where it matters.",
+        "nodes": [
+          [
+            "System Architect",
+            "Intent on demand"
+          ],
+          [
+            "Shared capability",
+            "Routine guidance"
+          ],
+          [
+            "EA",
+            "Focused human help"
+          ]
+        ],
+        "active": 1,
+        "tone": "good",
+        "ea": "I can focus on evolving intent and consequential support.",
+        "sa": "I can consult Intent without waiting for every EA discussion.",
+        "move": "Intended benefits, not a measured reduction in waiting."
+      }
+    ]
+  },
+  {
+    "id": "WAI-02",
+    "slug": "self-service-review",
+    "title": "Review the design. Bring the hard questions.",
+    "subtitle": "A better-prepared design changes the consultation.",
+    "kind": "Review",
+    "source_label": "EA Failure Model + review guidance",
+    "roles": [
+      "EA",
+      "SA"
+    ],
+    "benefits": {
+      "EA": "Use consultation time for critical risks and difficult tradeoffs.",
+      "SA": "Improve the design first, then bring unresolved critical issues to EA."
+    },
+    "cards": {
+      "EA": "Focus review conversations on critical issues",
+      "SA": "Improve your design before the EA conversation"
+    },
+    "question": "What makes a finding worth escalating, and how will you notice what AI missed?",
+    "sources": [
+      "RN-20261213-230159-self-service-architecture-review-benefit",
+      "RN-20261213-140220-risk-led-review-scope",
+      "RN-20261213-152727-ea-knowledge-purposes-and-implementation-experience",
+      "RN-20261213-152911-ai-ea-routine-guidance-human-focus"
+    ],
+    "frames": [
+      {
+        "title": "Use the review time for the hard questions.",
+        "speaker": "System Architect",
+        "speech": "I want to catch the routine issues before our EA discussion. What should I examine first?",
+        "nodes": [
+          [
+            "Draft design",
+            "Notify when free"
+          ],
+          [
+            "Review knowledge",
+            "Available to consult"
+          ],
+          [
+            "EA conversation",
+            "Not yet prepared"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "ea": "A broad review can be consumed by discoverable gaps.",
+        "sa": "I want to use our discussion for the hardest decisions.",
+        "move": "The intended change is better-prepared consultation; self-service review is not a mandatory gate to human support."
+      },
+      {
+        "title": "Make the review context usable",
+        "speaker": "EA",
+        "speech": "Use the failure model to question the design, not to certify it.",
+        "nodes": [
+          [
+            "Design + goal",
+            "Protect emergencies"
+          ],
+          [
+            "Success → risk",
+            "Review guidance"
+          ],
+          [
+            "Review scope",
+            "Known limits"
+          ]
+        ],
+        "active": 1,
+        "tone": "good",
+        "ea": "I provide reusable review capability with its limits.",
+        "sa": "I can start a review before the meeting.",
+        "move": "Review knowledge serves a different purpose from the Intent graph."
+      },
+      {
+        "title": "Request a bounded review",
+        "speaker": "System Architect",
+        "speech": "Check this design against emergency access. Show your grounds.",
+        "nodes": [
+          [
+            "Design + assumptions",
+            "No booking means free"
+          ],
+          [
+            "AI-EA reviews",
+            "Failure Model"
+          ],
+          [
+            "Findings requested",
+            "Evidence needed"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "ea": "Routine review can happen without routing every check through me.",
+        "sa": "I give AI the actual design and success conditions.",
+        "move": "Input: design, assumptions, success conditions and available evidence."
+      },
+      {
+        "title": "A concrete gap appears",
+        "speaker": "AI-EA",
+        "speech": "A phone hold may be absent from the register. What confirms availability?",
+        "nodes": [
+          [
+            "No booking → notify",
+            "Original assumption"
+          ],
+          [
+            "Emergency conflict?",
+            "Grounded risk question"
+          ],
+          [
+            "Missing evidence",
+            "Night-time holds"
+          ]
+        ],
+        "active": 2,
+        "tone": "warning",
+        "ea": "The issue can be surfaced before specialist consultation.",
+        "sa": "I get a testable finding, not just a score or vague criticism.",
+        "move": "AI flags a risk hypothesis; field evidence must confirm the workflow."
+      },
+      {
+        "title": "Improve the design before meeting",
+        "speaker": "System Architect",
+        "speech": "The night team confirms phone holds. Add a confirmation step.",
+        "nodes": [
+          [
+            "Revised design",
+            "Confirm before notice"
+          ],
+          [
+            "Finding examined",
+            "Evidence recorded"
+          ],
+          [
+            "One gap addressed",
+            "Delay still possible"
+          ]
+        ],
+        "active": 0,
+        "tone": "good",
+        "ea": "The discussion can start from a better-prepared design.",
+        "sa": "I have checked the finding and revised the design with evidence.",
+        "move": "AI supports another pass; people judge the change. The review is not exhaustive."
+      },
+      {
+        "title": "Use the conversation for the tradeoff",
+        "speaker": "System Architect",
+        "speech": "Confirmation may delay emergency access. How should we handle that?",
+        "nodes": [
+          [
+            "Improved design",
+            "Known checks attached"
+          ],
+          [
+            "Critical tradeoff",
+            "Safety and delay"
+          ],
+          [
+            "EA + specialists",
+            "Focused discussion"
+          ]
+        ],
+        "active": 2,
+        "tone": "question",
+        "ea": "We can spend our time on consequential risks and tradeoffs.",
+        "sa": "I bring a specific hard question and the work already done.",
+        "move": "EA supports the decision; relevant business and risk authorities remain involved."
+      },
+      {
+        "title": "The same review, two gains",
+        "speaker": "EA + System Architect",
+        "speech": "Self-service preparation makes room for the important conversation.",
+        "nodes": [
+          [
+            "System Architect",
+            "Better-prepared design"
+          ],
+          [
+            "Shared review",
+            "Not final approval"
+          ],
+          [
+            "EA",
+            "Critical issues"
+          ]
+        ],
+        "active": 1,
+        "tone": "good",
+        "ea": "I can concentrate consultation time on critical issues.",
+        "sa": "I can improve my design and use EA time more effectively.",
+        "move": "No mandatory gate: urgent or unclear concerns can go directly to people."
+      }
+    ]
+  },
+  {
+    "id": "WAI-12",
+    "slug": "notice-intent-drift",
+    "title": "Small changes. A different promise.",
+    "subtitle": "AI connects accumulated changes to the intent and risk assumptions people agreed.",
+    "kind": "Intent drift",
+    "roles": [
+      "SA",
+      "SEC"
+    ],
+    "benefits": {
+      "SA": "See when accumulated changes alter the design premise, and focus redesign on the consequential mismatch.",
+      "SEC": "Bring changed exposure and its original acceptance context to the people who must reconsider risk."
+    },
+    "cards": {
+      "SA": "Catch the change behind the changes",
+      "SEC": "Revisit risk when its assumptions change"
+    },
+    "question": "Who maintains the intent and accepted-risk context, and who can reconsider it when actual behavior changes?",
+    "source_label": "Original intent + change history + current configuration",
+    "sources": [
+      "RN-20261213-161527-security-changing-risk-assumptions",
+      "RN-20261213-140220-implementation-intent-drift"
+    ],
+    "frames": [
+      {
+        "title": "Each change was reviewed on its own.",
+        "speaker": "System Architect",
+        "speech": "We agreed to notify the successor. How do we keep the combined changes in view?",
+        "nodes": [
+          [
+            "Intent",
+            "Help the next owner"
+          ],
+          [
+            "Recipients",
+            "Named successor"
+          ],
+          [
+            "Risk context",
+            "Limited audience"
+          ]
+        ],
+        "active": 1,
+        "tone": "",
+        "move": "The fictional team has separate change records; reconstructing their cumulative effect takes additional attention.",
+        "sa": "I need a visible reason for this boundary.",
+        "sec": "Our risk assessment assumes a limited audience."
+      },
+      {
+        "title": "Each change looks useful.",
+        "speaker": "Developer",
+        "speech": "Add backup cover. Then add the shift group. Now include the department.",
+        "nodes": [
+          [
+            "Change 1",
+            "Backup cover"
+          ],
+          [
+            "Change 2",
+            "Shift group"
+          ],
+          [
+            "Change 3",
+            "Whole department"
+          ]
+        ],
+        "active": 2,
+        "tone": "warning",
+        "move": "Small changes accumulate across separate requests.",
+        "sa": "Each request looks local; their combined effect may not be.",
+        "sec": "A prior risk decision may no longer describe what runs."
+      },
+      {
+        "title": "Compare the whole path.",
+        "speaker": "AI",
+        "speech": "The audience grew from one successor to the department. Here are the linked changes.",
+        "nodes": [
+          [
+            "Original",
+            "Named successor"
+          ],
+          [
+            "AI comparison",
+            "Changes + permissions"
+          ],
+          [
+            "Current",
+            "Department audience"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "AI connects intent, change history and current configuration; people verify the match.",
+        "sa": "I can inspect the combined change against the original intent.",
+        "sec": "I get the change evidence alongside the old assumption."
+      },
+      {
+        "title": "An assumption no longer fits.",
+        "speaker": "AI",
+        "speech": "The recorded assessment assumed a limited audience. Is the wider exposure acceptable?",
+        "nodes": [
+          [
+            "Purpose",
+            "Reach the next owner"
+          ],
+          [
+            "Mismatch",
+            "Audience expanded"
+          ],
+          [
+            "Open question",
+            "Risk still accepted?"
+          ]
+        ],
+        "active": 1,
+        "tone": "warning",
+        "move": "The finding returns to System Architect, PO and Security with supporting records.",
+        "sa": "This is a design question, not just a changed setting.",
+        "sec": "The AI has raised a review question; it has not accepted this exposure."
+      },
+      {
+        "title": "Bring purpose and risk together.",
+        "speaker": "Security",
+        "speech": "We need reliable cover. We do not yet have a reason to notify everyone.",
+        "nodes": [
+          [
+            "PO",
+            "Clarify coverage need"
+          ],
+          [
+            "Architect",
+            "Explore targeted cover"
+          ],
+          [
+            "Security",
+            "Assess changed exposure"
+          ]
+        ],
+        "active": 2,
+        "tone": "question",
+        "move": "People discuss why the audience grew and who needs to receive what.",
+        "sa": "I can discuss a targeted alternative with the PO.",
+        "sec": "I can focus the risk conversation on the changed condition."
+      },
+      {
+        "title": "Choose a bounded revision.",
+        "speaker": "System Architect",
+        "speech": "Try a named backup route. Bring any remaining exposure to the Risk Owner.",
+        "nodes": [
+          [
+            "Revision",
+            "Named backup route"
+          ],
+          [
+            "Check",
+            "Who can receive?"
+          ],
+          [
+            "Decision",
+            "Risk Owner if needed"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "The revised behavior is checked; unresolved acceptance is a human decision.",
+        "sa": "I have a concrete design change to examine.",
+        "sec": "Residual risk stays with the appropriate decision owner."
+      },
+      {
+        "title": "Keep the reason with the change.",
+        "speaker": "AI",
+        "speech": "I can draft the updated links. Please confirm the intent, checks and decision.",
+        "nodes": [
+          [
+            "Intent",
+            "Coverage with purpose"
+          ],
+          [
+            "Evidence",
+            "Recipient behavior"
+          ],
+          [
+            "Record",
+            "People confirm"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "People confirm the record; significant concerns do not wait for a periodic review.",
+        "sa": "Later changes can be compared with our revised premise.",
+        "sec": "The next review can start from current acceptance context."
+      }
+    ]
+  },
+  {
+    "id": "WAI-17",
+    "slug": "reconstruct-one-incident",
+    "title": "Scattered records. One useful picture.",
+    "subtitle": "AI connects one incident across records so people can choose the next check.",
+    "kind": "Incident evidence",
+    "roles": [
+      "OPS",
+      "DEV"
+    ],
+    "benefits": {
+      "OPS": "Turn scattered operational records into a bounded account and focus the response on the next useful check.",
+      "DEV": "Receive linked technical evidence and explicit gaps, so investigation and instrumentation work start from a concrete question."
+    },
+    "cards": {
+      "OPS": "Find the next useful check",
+      "DEV": "Start with evidence you can investigate"
+    },
+    "question": "Can responders connect one case across systems with suitable access, reliable identifiers and clear gaps—and who owns the missing evidence?",
+    "source_label": "One case + linked records + explicit gaps",
+    "sources": [
+      "RN-20261213-163624-operations-bounded-case-reconstruction",
+      "RN-20261213-163624-operations-recovery-and-causal-validation",
+      "RN-20261213-163624-operations-feedback-to-responsible-work",
+      "RN-20261213-235445-capability-composition-and-incident-timeline"
+    ],
+    "frames": [
+      {
+        "title": "The message arrived. The work waited.",
+        "speaker": "On-call operator",
+        "speech": "Delivery looks healthy. Why did the equipment still arrive late?",
+        "nodes": [],
+        "active": 2,
+        "tone": "question",
+        "move": "People frame the question around the interrupted work.",
+        "ops": "A green service signal does not explain the working delay.",
+        "dev": "I need a bounded case before choosing what to investigate.",
+        "timeline_ordered": false,
+        "timeline_gaps": false,
+        "timeline_durations": false,
+        "timeline_action": false
+      },
+      {
+        "title": "Choose one case.",
+        "speaker": "On-call operator",
+        "speech": "Use this site, this shift and this allocation. Show which records we can inspect.",
+        "nodes": [],
+        "active": 1,
+        "tone": "",
+        "move": "AI uses available context and authorized evidence, not an unrestricted search.",
+        "ops": "I control the scope of the investigation.",
+        "dev": "I get a case identity and time boundary to work with.",
+        "timeline_ordered": false,
+        "timeline_gaps": false,
+        "timeline_durations": false,
+        "timeline_action": false
+      },
+      {
+        "title": "Put the records in order.",
+        "speaker": "AI",
+        "speech": "Allocation at 22:14. Correction sent at 22:15:04. Handover at 22:32.",
+        "nodes": [],
+        "active": 1,
+        "tone": "question",
+        "move": "AI aligns timestamps and identifiers; source records remain inspectable.",
+        "ops": "The records describe stages of the same case.",
+        "dev": "I can follow identifiers back to the technical records.",
+        "timeline_ordered": true,
+        "timeline_gaps": false,
+        "timeline_durations": false,
+        "timeline_action": false
+      },
+      {
+        "title": "Keep the gap visible.",
+        "speaker": "AI",
+        "speech": "The phone request has no time. Receipt was recorded at 22:27; actual reading time is unknown.",
+        "nodes": [],
+        "active": 0,
+        "tone": "warning",
+        "move": "Unknowns stay unknown; a receipt record does not prove when someone read the message.",
+        "ops": "I know what to ask the people on the shift.",
+        "dev": "Missing evidence becomes a specific instrumentation question.",
+        "timeline_ordered": true,
+        "timeline_gaps": true,
+        "timeline_durations": false,
+        "timeline_action": false
+      },
+      {
+        "title": "Four seconds is not the whole wait.",
+        "speaker": "AI",
+        "speech": "The platform took 4 seconds. Decision to handover took 18 minutes. Neither establishes the cause.",
+        "nodes": [],
+        "active": 2,
+        "tone": "warning",
+        "move": "Request-to-handover duration cannot be calculated for this case without the request time.",
+        "ops": "I can avoid treating delivery health as proof that work flowed.",
+        "dev": "I can avoid a speculative fix based on a partial timeline.",
+        "timeline_ordered": true,
+        "timeline_gaps": true,
+        "timeline_durations": true,
+        "timeline_action": false
+      },
+      {
+        "title": "Recover, and choose the next check.",
+        "speaker": "On-call operator",
+        "speech": "Check the current allocation with the shift lead. Dev, trace the correction through the handoff.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "People choose recovery under local authority and pursue causal investigation separately.",
+        "ops": "We can coordinate recovery without waiting for causal proof.",
+        "dev": "I have a focused technical check, not an assumed root cause.",
+        "timeline_ordered": true,
+        "timeline_gaps": true,
+        "timeline_durations": true,
+        "timeline_action": true
+      },
+      {
+        "title": "Return the gap to its owner.",
+        "speaker": "Developer",
+        "speech": "We will inspect the handoff trace. PO and field staff can clarify the missing request record.",
+        "nodes": [],
+        "active": 1,
+        "tone": "",
+        "move": "AI helps draft the case summary; people confirm findings and follow-up ownership.",
+        "ops": "The investigation leaves a usable account and next actions.",
+        "dev": "Evidence gaps route to the people able to improve them.",
+        "timeline_ordered": true,
+        "timeline_gaps": true,
+        "timeline_durations": true,
+        "timeline_action": true
+      }
+    ],
+    "visual": "incident-timeline",
+    "events": [
+      [
+        "22:14",
+        "Allocation decided",
+        "Decision record"
+      ],
+      [
+        "22:15:00",
+        "Correction accepted",
+        "Notification record"
+      ],
+      [
+        "22:15:04",
+        "Correction delivered",
+        "Delivery record"
+      ],
+      [
+        "22:27",
+        "Receipt recorded",
+        "Acknowledgement record"
+      ],
+      [
+        "22:32",
+        "Equipment handed over",
+        "Field record"
+      ]
+    ]
+  },
+  {
+    "id": "WAI-18",
+    "slug": "look-beyond-the-average",
+    "title": "The average improved. Whose work got harder?",
+    "subtitle": "AI helps compare outcomes and side effects before people decide whether to expand a change.",
+    "kind": "Outcomes and side effects",
+    "roles": [
+      "PO",
+      "BO"
+    ],
+    "benefits": {
+      "PO": "Find where waiting or burden shifted, and turn the result into the next field inquiry and product decision.",
+      "BO": "Judge the business change against its purpose and protected conditions, rather than equating a delivered feature with success."
+    },
+    "cards": {
+      "PO": "Find where the waiting moved",
+      "BO": "Decide whether the change is worth expanding"
+    },
+    "question": "Which outcomes and protected conditions matter, how trustworthy are the records, and who decides whether to expand, change or stop?",
+    "source_label": "Outcome + protected conditions + field context",
+    "sources": [
+      "RN-20261213-142434-po-redraw-value-stream",
+      "RN-20261213-163624-operations-bounded-case-reconstruction"
+    ],
+    "frames": [
+      {
+        "title": "The headline cannot tell us whose work improved.",
+        "speaker": "Product Owner",
+        "speech": "We want earlier handover without harming emergencies. How do we examine both in the results?",
+        "nodes": [
+          [
+            "Outcome",
+            "Earlier handover"
+          ],
+          [
+            "Protected condition",
+            "Emergency access"
+          ],
+          [
+            "Decision ahead",
+            "Expand or revise?"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "Comparing the overall outcome with protected conditions requires connected evidence; the headline alone is insufficient.",
+        "po": "The feature is a means to a change in the work.",
+        "bo": "I want to judge value alongside the conditions we must protect."
+      },
+      {
+        "title": "The headline looks promising.",
+        "speaker": "AI",
+        "speech": "In these fictional trial figures, overall handover fell from 45 to 18 minutes.",
+        "nodes": [
+          [
+            "Before",
+            "45 minutes"
+          ],
+          [
+            "After",
+            "18 minutes"
+          ],
+          [
+            "Question",
+            "For whom?"
+          ]
+        ],
+        "active": 1,
+        "tone": "",
+        "move": "Illustrative figures show the decision pattern; no actual trial is reported.",
+        "po": "This is a useful signal, not yet the whole decision.",
+        "bo": "A favorable overall figure invites a closer look before expansion."
+      },
+      {
+        "title": "Now look at the protected group.",
+        "speaker": "AI",
+        "speech": "Night-shift emergency use rose from 15 to 26 minutes.",
+        "nodes": [
+          [
+            "Overall",
+            "45 → 18 min"
+          ],
+          [
+            "Night emergencies",
+            "15 → 26 min"
+          ],
+          [
+            "Condition",
+            "Needs examination"
+          ]
+        ],
+        "active": 1,
+        "tone": "warning",
+        "move": "AI compares the headline with a consequential subgroup, rather than hiding it in the aggregate.",
+        "po": "The next inquiry is where the waiting moved.",
+        "bo": "The protected condition matters even when the overall median improves."
+      },
+      {
+        "title": "A difference is not a cause.",
+        "speaker": "AI",
+        "speech": "Check record completeness, workload and equipment mix. This does not prove the notification caused the delay.",
+        "nodes": [
+          [
+            "Records",
+            "Complete and comparable?"
+          ],
+          [
+            "Context",
+            "Workload / equipment"
+          ],
+          [
+            "Cause",
+            "Still open"
+          ]
+        ],
+        "active": 2,
+        "tone": "question",
+        "move": "People examine the comparison and its limits before drawing causal conclusions.",
+        "po": "I need field context before choosing the next change.",
+        "bo": "I need a defensible explanation, not a confident story from a chart."
+      },
+      {
+        "title": "Propose a pause in expansion.",
+        "speaker": "Product Owner",
+        "speech": "Hold wider rollout while we reconstruct the night-shift flow with the people doing it.",
+        "nodes": [
+          [
+            "PO",
+            "Propose holding expansion"
+          ],
+          [
+            "Field + Ops",
+            "Reconstruct night work"
+          ],
+          [
+            "Business Owner",
+            "Decide next scope"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "The PO proposes; the person with rollout authority decides under local arrangements.",
+        "po": "I can bring a concrete concern and learning plan.",
+        "bo": "I can weigh a bounded next step against the risk of scaling now."
+      },
+      {
+        "title": "Choose learning over momentum.",
+        "speaker": "Business Owner",
+        "speech": "Keep the next step bounded. Clarify the delay, then revisit expansion.",
+        "nodes": [
+          [
+            "Decision",
+            "Bound the next step"
+          ],
+          [
+            "Learning",
+            "Explain shifted waiting"
+          ],
+          [
+            "Revisit",
+            "With better evidence"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "The fictional decision is to hold wider rollout while the team investigates; organizations set their own authority and conditions.",
+        "po": "I can redirect discovery toward an unresolved outcome.",
+        "bo": "I can sponsor useful learning instead of treating delivery as completion."
+      },
+      {
+        "title": "Return to the work.",
+        "speaker": "AI",
+        "speech": "Here is a draft of the changed flow and its open questions. Please check it with the night shift.",
+        "nodes": [
+          [
+            "Current flow",
+            "Redraw with field staff"
+          ],
+          [
+            "Open questions",
+            "Where did work wait?"
+          ],
+          [
+            "Next choice",
+            "Revise / stop / expand"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "AI supports synthesis; people verify the picture and decide what to do next.",
+        "po": "The result feeds the next discovery conversation.",
+        "bo": "The next investment decision remains tied to actual work outcomes."
+      }
+    ]
+  },
+  {
+    "id": "WAI-05",
+    "slug": "connecting-evidence",
+    "output": "../connecting-evidence/index.html",
+    "title": "Connect evidence. Bring the right people together.",
+    "subtitle": "A shared working scene, seen through the people who use it.",
+    "kind": "Connect evidence. Bring the right people together.",
+    "roles": [
+      "PO",
+      "VA"
+    ],
+    "benefits": {
+      "PO": "Include work that records alone cannot explain in the improvement proposal.",
+      "VA": "Use linked context to find missing voices and focus on convening a useful conversation and moving change forward."
+    },
+    "cards": {
+      "PO": "Find the people behind the evidence gap",
+      "VA": "Connect the people needed for change"
+    },
+    "sources": [
+      "RN-20261213-195231-connecting-evidence-prototype",
+      "RN-20261213-142434-po-missing-participants-and-evidence"
+    ],
+    "source_label": "Purpose, working examples and people’s judgment",
+    "question": "Who can help you reach missing voices, and how will their account change the next decision?",
+    "frames": [
+      {
+        "title": "The question crosses three sets of records.",
+        "speaker": "Product Owner",
+        "speech": "Reservations, checkouts and shift notes are separate. Who can help explain the waiting?",
+        "nodes": [
+          [
+            "Goal",
+            "Less waiting"
+          ],
+          [
+            "Condition",
+            "Protect emergency use"
+          ],
+          [
+            "Records",
+            "Separate systems"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "The PO needs context across records and people before deciding what to change.",
+        "po": "I need to understand the work before proposing a change.",
+        "va": "I need a concrete question around which to bring people together."
+      },
+      {
+        "title": "AI connects the same equipment and time.",
+        "speaker": "AI",
+        "speech": "These records refer to the same equipment and time.",
+        "nodes": [
+          [
+            "Reservations",
+            "Equipment A"
+          ],
+          [
+            "Checkout",
+            "Equipment A"
+          ],
+          [
+            "Shift",
+            "Same period"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "AI matches equipment A across reservation, checkout and shift records. The question and goal stay fixed.",
+        "po": "I can inspect a connected picture rather than separate lists.",
+        "va": "I can prepare shared context before asking people for their time."
+      },
+      {
+        "title": "No reservation. But someone collected it.",
+        "speaker": "AI",
+        "speech": "There is a checkout without a matching reservation. The reason is still unknown.",
+        "nodes": [
+          [
+            "Reservation",
+            "No matching entry"
+          ],
+          [
+            "Checkout",
+            "Equipment collected"
+          ],
+          [
+            "Question",
+            "What is missing?"
+          ]
+        ],
+        "active": 2,
+        "tone": "question",
+        "move": "A fictional checkout has no matching reservation. This is an evidence gap, not a known cause.",
+        "po": "I have a question to investigate, not a cause to assume.",
+        "va": "The gap tells me which experience may be absent from the discussion."
+      },
+      {
+        "title": "“Who could explain this?”",
+        "speaker": "AI",
+        "speech": "The register owner and night-shift staff may know. Please check these contacts.",
+        "nodes": [
+          [
+            "Owner",
+            "Register history"
+          ],
+          [
+            "Night shift",
+            "Actual practice"
+          ],
+          [
+            "Context",
+            "Recorded ownership"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "move": "Using recorded ownership and shift information, AI suggests the register owner and night-shift staff as people who may know more.",
+        "po": "I can choose whose evidence could change the proposal.",
+        "va": "I can move from finding contacts to preparing a useful conversation."
+      },
+      {
+        "title": "Ask for evidence. Invite lived experience.",
+        "speaker": "Change Agent",
+        "speech": "Let us bring the night shift into the conversation. PO, which evidence would help?",
+        "nodes": [
+          [
+            "PO",
+            "Frame the inquiry"
+          ],
+          [
+            "Change Agent",
+            "Connect the people"
+          ],
+          [
+            "Register owner",
+            "Check update history"
+          ]
+        ],
+        "active": 1,
+        "tone": "",
+        "move": "The PO frames the evidence question; the Change Agent helps convene the register owner and night shift. This role split is an illustrative adaptation.",
+        "po": "I can ask a focused question about the work.",
+        "va": "I can help the right people meet with a shared question."
+      },
+      {
+        "title": "“We reserve equipment by phone.”",
+        "speaker": "Night-shift staff",
+        "speech": "We reserve equipment by phone. It may not appear in the register.",
+        "nodes": [
+          [
+            "Phone",
+            "Reservation practice"
+          ],
+          [
+            "Register",
+            "No matching entry"
+          ],
+          [
+            "People",
+            "Explain the gap"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "A fictional night-shift representative explains an unrecorded telephone reservation practice. The register owner reports no matching reservation entry.",
+        "po": "The improvement must account for the phone path.",
+        "va": "Making room for this voice changes what the group can see."
+      },
+      {
+        "title": "Now the work looks different.",
+        "speaker": "AI",
+        "speech": "Here is the phone path in the shared picture. Does this match your work?",
+        "nodes": [
+          [
+            "New context",
+            "Phone reservation"
+          ],
+          [
+            "Availability",
+            "Check first"
+          ],
+          [
+            "Shared picture",
+            "People confirm"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "move": "The PO and staff add the phone-reservation path to their picture of the work. No reservation entry now means check first, rather than assume available. AI helps update the shared working material.",
+        "po": "I can revise the proposal around the actual handover.",
+        "va": "I can help the group agree what to examine or try next."
+      }
+    ]
+  },
+  {
+    "id": "WAI-07",
+    "slug": "po-agreement",
+    "output": "../po-agreement/index.html",
+    "title": "Try the idea. Change it together.",
+    "subtitle": "A shared working scene, seen through the people who use it.",
+    "kind": "Try the idea. Change it together.",
+    "roles": [
+      "PO",
+      "FIELD"
+    ],
+    "benefits": {
+      "PO": "Give people a concrete shared object for deciding what behavior is worth building.",
+      "FIELD": "Express work conditions and exceptions without writing detailed specifications, then check whether the revised behavior fits the work."
+    },
+    "cards": {
+      "PO": "Agree through a working example",
+      "FIELD": "Show what your work really needs"
+    },
+    "sources": [
+      "RN-20261213-190804-po-agreement-prototype",
+      "RN-20261213-142434-po-po-development-handoff"
+    ],
+    "source_label": "Purpose, working examples and people’s judgment",
+    "question": "Who needs to try the example, who agrees on changed work, and what must survive the prototype?",
+    "frames": [
+      {
+        "title": "A description leaves room for different pictures.",
+        "speaker": "Product Owner",
+        "speech": "What if we notified the next person? Let us make it concrete so we can check the same behavior.",
+        "nodes": [
+          [
+            "Purpose",
+            "Earlier handover"
+          ],
+          [
+            "Idea",
+            "Ready notification"
+          ],
+          [
+            "People",
+            "Try it together"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "In this scene, a shared working example helps people surface assumptions that a verbal proposal can leave implicit.",
+        "po": "I have an idea to make concrete.",
+        "field": "I need to see what ready will mean in my work."
+      },
+      {
+        "title": "AI turns the idea into a prototype.",
+        "speaker": "AI",
+        "speech": "Here is a small prototype to try with the developer.",
+        "nodes": [
+          [
+            "Conversation",
+            "Intended work"
+          ],
+          [
+            "Prototype",
+            "Simulated notification"
+          ],
+          [
+            "Group",
+            "Ready to try"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "AI helps the developer create a small prototype for the group to try.",
+        "po": "The group can react to behavior instead of interpreting a document.",
+        "field": "I can try the flow without turning my work into a specification."
+      },
+      {
+        "title": "A click makes the idea concrete.",
+        "speaker": "Product Owner",
+        "speech": "Inspection complete. Let us press Send.",
+        "nodes": [
+          [
+            "Inspection",
+            "Complete"
+          ],
+          [
+            "Send",
+            "Enabled"
+          ],
+          [
+            "Notification",
+            "Simulated"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "The first prototype sends a notification as soon as inspection is complete.",
+        "po": "The assumed rule becomes visible.",
+        "field": "I can spot where this differs from the real shift."
+      },
+      {
+        "title": "“Wait. We reserved that.”",
+        "speaker": "Field staff",
+        "speech": "Wait. We already reserved that equipment by phone.",
+        "nodes": [
+          [
+            "Phone hold",
+            "Not in the screen"
+          ],
+          [
+            "Inspection",
+            "Does not mean free"
+          ],
+          [
+            "Exception",
+            "Needs a decision"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "Night-shift staff reveal that inspected equipment may already be reserved by phone.",
+        "po": "A concrete exception changes what we should build.",
+        "field": "I can point to the moment that would fail in my work."
+      },
+      {
+        "title": "People agree. AI revises.",
+        "speaker": "AI",
+        "speech": "I have changed the prototype: hold the notification until a person confirms availability.",
+        "nodes": [
+          [
+            "Field + PO",
+            "Agree the change"
+          ],
+          [
+            "AI",
+            "Revise prototype"
+          ],
+          [
+            "Send",
+            "Held for confirmation"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "The PO and staff agree to hold the notification until a person confirms availability.",
+        "po": "I can see our decision reflected while the group is together.",
+        "field": "My explanation becomes a behavior I can check immediately."
+      },
+      {
+        "title": "Try the revised flow.",
+        "speaker": "Field staff",
+        "speech": "Checked. There is no reservation. Now enable Send.",
+        "nodes": [
+          [
+            "Check",
+            "No reservation"
+          ],
+          [
+            "Person",
+            "Confirms availability"
+          ],
+          [
+            "Send",
+            "Enabled"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "A staff member confirms no reservation. The prototype can now enable the notification.",
+        "po": "We can test the changed handover, not just the screen.",
+        "field": "I can confirm who needs to act before the notification."
+      },
+      {
+        "title": "Now the notification can go.",
+        "speaker": "Product Owner",
+        "speech": "Now send it. Does that fit the work?",
+        "nodes": [
+          [
+            "Availability",
+            "Confirmed"
+          ],
+          [
+            "Notification",
+            "Simulated delivery"
+          ],
+          [
+            "People",
+            "Check the flow"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "After confirmation, the simulated notification is sent. The group agrees on the behavior.",
+        "po": "We have a shared example to agree on.",
+        "field": "I can say whether this works rather than approve abstract wording."
+      },
+      {
+        "title": "AI records it. People check it.",
+        "speaker": "AI",
+        "speech": "Here is the agreed rule and an acceptance example. Please check them.",
+        "nodes": [
+          [
+            "Rule",
+            "Confirm before notifying"
+          ],
+          [
+            "Example",
+            "Phone reservation"
+          ],
+          [
+            "Record",
+            "People check"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "AI drafts the agreed behavior and acceptance example. People check the record, which survives even if the prototype is discarded.",
+        "po": "The agreement can survive the prototype.",
+        "field": "The exception I raised remains visible for implementation."
+      },
+      {
+        "title": "What would change in your organization?",
+        "speaker": "Field staff",
+        "speech": "Keep us involved when the real behavior is ready to try.",
+        "nodes": [
+          [
+            "PO",
+            "Retain the agreement"
+          ],
+          [
+            "Development",
+            "Implement and verify"
+          ],
+          [
+            "Field staff",
+            "Try real work"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "Consider who participates, who agrees, what is retained and which handover must change.",
+        "po": "A prototype agreement is a starting point for delivery and acceptance.",
+        "field": "I can check that the implementation still respects the work."
+      }
+    ]
+  },
+  {
+    "id": "WAI-03-04",
+    "slug": "discovery",
+    "output": "../discovery/index.html",
+    "title": "Explore more. Bring stronger candidates.",
+    "subtitle": "A shared working scene, seen through the people who use it.",
+    "kind": "Explore more. Bring stronger candidates.",
+    "roles": [
+      "PO"
+    ],
+    "benefits": {
+      "PO": "Recover more possibilities and examine them before allocating scarce human-test time."
+    },
+    "cards": {
+      "PO": "Explore more possibilities"
+    },
+    "sources": [
+      "RN-20261213-194018-discovery-bulb-prototype",
+      "RN-20261213-195005-discovery-main-story-filtering",
+      "RN-20261213-143922-persona-revision-feedback-loop"
+    ],
+    "source_label": "Purpose, working examples and people’s judgment",
+    "question": "What context informs your personas, who selects human tests, and how will actual responses improve the next selection?",
+    "frames": [
+      {
+        "title": "More ideas. Still two human-test slots.",
+        "speaker": "Product Owner",
+        "speech": "Many ideas. Only two human-test slots.",
+        "nodes": [
+          [
+            "Ideas",
+            "50"
+          ],
+          [
+            "Experiments",
+            "5"
+          ],
+          [
+            "Human tests",
+            "2 fixed slots"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "Before AI support, the fictional funnel has 50 ideas, 15 researched ideas and 5 experiments. Two human-test slots stay fixed.",
+        "po": "I need to use scarce human attention well.",
+        "funnel": [
+          50,
+          15,
+          5
+        ]
+      },
+      {
+        "title": "AI revisits the ideas you left behind.",
+        "speaker": "AI",
+        "speech": "I can recover overlooked fragments and earlier options.",
+        "nodes": [
+          [
+            "Repository",
+            "Fragments"
+          ],
+          [
+            "AI",
+            "Recover candidates"
+          ],
+          [
+            "Human tests",
+            "2 fixed slots"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "AI retrieves overlooked fragments and rejected options from repository notes, making them available for the PO to reconsider.",
+        "po": "I can reconsider possibilities that would otherwise be forgotten.",
+        "funnel": [
+          50,
+          15,
+          5
+        ]
+      },
+      {
+        "title": "The pool grows. The two slots do not.",
+        "speaker": "AI",
+        "speech": "Explore more candidates before narrowing the field.",
+        "nodes": [
+          [
+            "Ideas",
+            "100"
+          ],
+          [
+            "Experiments",
+            "30"
+          ],
+          [
+            "Human tests",
+            "2 fixed slots"
+          ]
+        ],
+        "active": 2,
+        "tone": "question",
+        "move": "With AI assistance the fictional pool expands to 100 ideas, 50 researched ideas and 30 experiments. The two human slots remain unchanged.",
+        "po": "More exploration does not create more human-test capacity.",
+        "funnel": [
+          100,
+          50,
+          30
+        ]
+      },
+      {
+        "title": "Try more before asking real users.",
+        "speaker": "AI",
+        "speech": "I can help build and exercise prototypes for these ideas.",
+        "nodes": [
+          [
+            "Candidates",
+            "30 experiments"
+          ],
+          [
+            "AI",
+            "Prototype and compare"
+          ],
+          [
+            "Human tests",
+            "2 fixed slots"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "move": "AI assists prototypes and experiments for 30 ideas before scarce human testing.",
+        "po": "I can compare more concrete possibilities before asking users.",
+        "funnel": [
+          100,
+          50,
+          30
+        ]
+      },
+      {
+        "title": "AI personas narrow the field.",
+        "speaker": "AI",
+        "speech": "Persona simulations recommend 15 candidates and set aside 15.",
+        "nodes": [
+          [
+            "Recommended",
+            "15"
+          ],
+          [
+            "Set aside",
+            "15"
+          ],
+          [
+            "Human tests",
+            "2 fixed slots"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "Simulated persona tests recommend 15 of 30 ideas and set aside 15. These are predictions, not observations of real users.",
+        "po": "These predictions help screening; they do not substitute for users.",
+        "funnel": [
+          100,
+          50,
+          30
+        ]
+      },
+      {
+        "title": "Fifteen candidates. Only two slots.",
+        "speaker": "Product Owner",
+        "speech": "Use the experiments and predictions to choose two human tests.",
+        "nodes": [
+          [
+            "Candidates",
+            "15 recommended"
+          ],
+          [
+            "Decision",
+            "People choose"
+          ],
+          [
+            "Human tests",
+            "2 fixed slots"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "The PO still needs to choose two ideas for human tests. Simulation does not create additional human coordination capacity.",
+        "po": "I retain responsibility for which ideas deserve human testing.",
+        "funnel": [
+          100,
+          50,
+          30
+        ]
+      },
+      {
+        "title": "Aim for a stronger shortlist.",
+        "speaker": "Product Owner",
+        "speech": "Aim for a stronger shortlist, then learn from real people.",
+        "nodes": [
+          [
+            "Exploration",
+            "More options examined"
+          ],
+          [
+            "Shortlist",
+            "2 chosen candidates"
+          ],
+          [
+            "Human tests",
+            "2 fixed slots"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "The PO selects two recommended ideas informed by broader experiments and AI persona screening. Improved selection quality is an intended effect, not a measured result.",
+        "po": "The intended benefit is better-informed selection, not a proven accuracy gain.",
+        "funnel": [
+          100,
+          50,
+          30
+        ]
+      }
+    ],
+    "icons": [
+      "bulb",
+      "bulb",
+      "people"
+    ],
+    "side_story": [
+      {
+        "title": "Try one the filter rejected.",
+        "text": "The PO assigns one fictional test slot to a recommended idea and one to a rejected idea, to learn about possible misses."
+      },
+      {
+        "title": "“That would actually help me.”",
+        "text": "A fictional user supports a backup-colleague notification that the persona rejected. This is one discrepancy, not an estimated error rate."
+      },
+      {
+        "title": "Revise the persona. Test it again.",
+        "text": "People use the discrepancy to propose a new persona hypothesis; AI helps draft it. Preserve the old prediction and test the revision on a later case."
+      }
+    ]
+  },
+  {
+    "id": "WAI-06",
+    "slug": "stress-testing",
+    "output": "../stress-testing/index.html",
+    "title": "Challenge the reasoning behind the plan.",
+    "subtitle": "A shared working scene, seen through the people who use it.",
+    "kind": "Challenge the reasoning behind the plan.",
+    "roles": [
+      "PO"
+    ],
+    "benefits": {
+      "PO": "Keep the means connected to the intended outcome and make contradictions, assumptions and the next check concrete."
+    },
+    "cards": {
+      "PO": "Challenge the plan together"
+    },
+    "sources": [
+      "RN-20261213-195825-stress-testing-prototype",
+      "RN-20261213-230751-plan-reasoning-validity-benefit",
+      "RN-20261213-231128-reasoning-challenge-wording-selection"
+    ],
+    "source_label": "Purpose, working examples and people’s judgment",
+    "question": "What grounds link the proposed means to the outcome, and what would make you revise or stop?",
+    "frames": [
+      {
+        "title": "Each part sounds reasonable on its own.",
+        "speaker": "Product Owner",
+        "speech": "Value, scope, data and operations are written separately. Does this plan really get us to less waiting?",
+        "nodes": [
+          [
+            "Value",
+            "Less waiting"
+          ],
+          [
+            "Scope + data",
+            "No changes / new holds"
+          ],
+          [
+            "Operations",
+            "Notify before checking"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "People need to examine the reasoning across commitments, not just whether each part sounds plausible.",
+        "po": "I need a reasoned path from this plan to the outcome."
+      },
+      {
+        "title": "Does the means serve the purpose?",
+        "speaker": "AI",
+        "speech": "Why should earlier notification reduce waiting if availability is still unknown?",
+        "nodes": [
+          [
+            "Outcome",
+            "Earlier usable handover"
+          ],
+          [
+            "Means",
+            "Earlier notification"
+          ],
+          [
+            "Assumption",
+            "Actually available?"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "move": "AI questions the reasoning linking notification speed to usable handover, alongside consistency across value, scope, data and operations.",
+        "po": "I can examine the goal–means connection before treating delivery as success."
+      },
+      {
+        "title": "“No register changes”—but new records?",
+        "speaker": "AI",
+        "speech": "The plan excludes register changes but requires new phone-hold records.",
+        "nodes": [
+          [
+            "Scope",
+            "No register changes"
+          ],
+          [
+            "Data",
+            "Record phone holds"
+          ],
+          [
+            "Question",
+            "Which commitment changes?"
+          ]
+        ],
+        "active": 2,
+        "tone": "question",
+        "move": "AI highlights a scope contradiction: no register changes versus recording phone holds in the first release. Resolving it requires a human decision.",
+        "po": "I can bring an explicit contradiction to the people who decide."
+      },
+      {
+        "title": "Notify first. Check too late?",
+        "speaker": "AI",
+        "speech": "Notification before checking may conflict with emergency allocation.",
+        "nodes": [
+          [
+            "Goal",
+            "Emergency access"
+          ],
+          [
+            "Sequence",
+            "Notify, then check"
+          ],
+          [
+            "Concern",
+            "Conflicting allocation"
+          ]
+        ],
+        "active": 0,
+        "tone": "question",
+        "move": "AI links the emergency-access goal with notification before checking, raising the possibility of a conflicting allocation.",
+        "po": "A plausible feature may undermine the condition we promised to protect."
+      },
+      {
+        "title": "Two findings. Back to the people.",
+        "speaker": "Product Owner",
+        "speech": "Let us examine the contradiction and concern with operations.",
+        "nodes": [
+          [
+            "AI findings",
+            "Questions with reasons"
+          ],
+          [
+            "People",
+            "Discuss alternatives"
+          ],
+          [
+            "Decision",
+            "Still open"
+          ]
+        ],
+        "active": 1,
+        "tone": "",
+        "move": "AI leaves the contradiction and concern visible and stops at the findings. The next step belongs to the people responsible for the plan.",
+        "po": "AI prepares the challenge; it does not certify the plan or decide for us."
+      },
+      {
+        "title": "“Include the record. Check before notifying.”",
+        "speaker": "Product Owner",
+        "speech": "Include phone holds. Check before notifying. Propose a one-shift trial.",
+        "nodes": [
+          [
+            "Record",
+            "Include phone holds"
+          ],
+          [
+            "Sequence",
+            "Check before notify"
+          ],
+          [
+            "Trial",
+            "One shift"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "move": "In this fictional case, the PO and operations lead discuss including reservation recording and checking before notification, then propose one-shift testing.",
+        "po": "We can change the means while staying focused on the purpose."
+      },
+      {
+        "title": "A smaller trial. A clearer plan.",
+        "speaker": "Product Owner",
+        "speech": "Observe waiting and conflicts. Pause if emergency access is obstructed.",
+        "nodes": [
+          [
+            "Outcome",
+            "Observe waiting"
+          ],
+          [
+            "Condition",
+            "Emergency access"
+          ],
+          [
+            "Next step",
+            "Bounded trial"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "move": "The revised proposed plan includes recording phone holds before availability, checking before notifying and a one-shift trial. Waiting and conflicts will be observed; obstruction of emergency access pauses the trial.",
+        "po": "The reasoning now leads to something we can examine in the work."
+      }
+    ]
+  },
+  {
+    "id": "WAI-09",
+    "slug": "platform-self-service",
+    "title": "Find the path. Improve it for the next team.",
+    "subtitle": "AI guides routine platform use and carries unresolved conditions back to the people who can improve it.",
+    "kind": "Platform self-service",
+    "roles": [
+      "PLAT",
+      "DEV"
+    ],
+    "benefits": {
+      "PLAT": "Make routine guidance self-service and concentrate human effort on difficult conditions and gaps in shared capabilities.",
+      "DEV": "Find a suitable standard path with its rationale, try it, and ask for help with concrete context when it does not fit."
+    },
+    "cards": {
+      "PLAT": "Turn recurring questions into shared capability",
+      "DEV": "Move forward with a usable standard path"
+    },
+    "source_label": "Maintained platform guidance, examples and use conditions",
+    "question": "Who maintains the supported paths and their limits, and how do unresolved requests become candidates for shared improvement?",
+    "sources": [
+      "RN-20261213-134404-template-rationale",
+      "RN-20261213-134404-scope-of-standards",
+      "RN-20261213-155429-pe-business-and-platform-boundary"
+    ],
+    "frames": [
+      {
+        "title": "Another team. The same starting question.",
+        "speaker": "Developer",
+        "speech": "How do we send a notification after an allocation decision?",
+        "nodes": [
+          [
+            "Need",
+            "Notify after decision"
+          ],
+          [
+            "Context",
+            "Equipment service"
+          ],
+          [
+            "Question",
+            "Which supported path?"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "plat": "Routine explanation competes with improving the platform.",
+        "dev": "I need a usable starting point, not a list of services.",
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+      },
+      {
+        "title": "Ask with the working conditions.",
+        "speaker": "Developer",
+        "speech": "We need to link corrections to the original decision. Show the supported example.",
+        "nodes": [
+          [
+            "Task",
+            "Notify + correct"
+          ],
+          [
+            "Constraint",
+            "Trace decision"
+          ],
+          [
+            "AI",
+            "Find guidance"
+          ]
+        ],
+        "active": 1,
+        "tone": "",
+        "plat": "Maintained guidance can answer recurring questions in context.",
+        "dev": "I can ask about the task and constraints I actually have.",
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+      },
+      {
+        "title": "A path, an example and a reason.",
+        "speaker": "AI",
+        "speech": "This path links decision ID, notification ID and correction history. Here is the example.",
+        "nodes": [
+          [
+            "Path",
+            "Notification service"
+          ],
+          [
+            "Example",
+            "Linked correction"
+          ],
+          [
+            "Reason",
+            "Trace the decision"
+          ]
+        ],
+        "active": 2,
+        "tone": "question",
+        "plat": "The explanation can reach teams without a separate conversation each time.",
+        "dev": "I can understand why the path fits, not merely copy it.",
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+      },
+      {
+        "title": "Try the path. Keep business judgment local.",
+        "speaker": "Developer",
+        "speech": "I will test with fictional data. Our product still decides when equipment is available.",
+        "nodes": [
+          [
+            "Product",
+            "Availability judgment"
+          ],
+          [
+            "Platform",
+            "Deliver + record"
+          ],
+          [
+            "Trial",
+            "Isolated example"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "plat": "Shared delivery capability does not absorb each product’s business rules.",
+        "dev": "I can try the integration while keeping our decision in the product.",
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+      },
+      {
+        "title": "A condition the guidance cannot answer.",
+        "speaker": "AI",
+        "speech": "The guidance does not establish this correction case. Here are the request, example and result for Platform.",
+        "nodes": [
+          [
+            "Condition",
+            "Correction case"
+          ],
+          [
+            "Evidence",
+            "Example + result"
+          ],
+          [
+            "Help",
+            "Platform review"
+          ]
+        ],
+        "active": 1,
+        "tone": "question",
+        "plat": "I receive a focused question with what was already tried.",
+        "dev": "I can reach a person without restarting the explanation.",
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+      },
+      {
+        "title": "Decide what should become common.",
+        "speaker": "Platform Team",
+        "speech": "Let us inspect the gap. Is this a reusable correction need or a product-specific rule?",
+        "nodes": [
+          [
+            "Gap",
+            "Examine the evidence"
+          ],
+          [
+            "Boundary",
+            "Common or local?"
+          ],
+          [
+            "People",
+            "Choose the response"
+          ]
+        ],
+        "active": 2,
+        "tone": "",
+        "plat": "I can concentrate on a shared capability gap and its boundaries.",
+        "dev": "I get help with the difficult condition rather than repeat the basic setup.",
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+      },
+      {
+        "title": "Improve the path for the next team.",
+        "speaker": "Platform Team",
+        "speech": "For a confirmed common gap, update and verify the path. Keep the local rule in the product.",
+        "nodes": [
+          [
+            "Shared improvement",
+            "Verified example"
+          ],
+          [
+            "Guidance",
+            "Updated limits"
+          ],
+          [
+            "Next team",
+            "Can self-serve"
+          ]
+        ],
+        "active": 0,
+        "tone": "",
+        "plat": "Unresolved questions can become evidence for platform improvement.",
+        "dev": "Future teams can use a clearer path; today’s exception stays explicit.",
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+      }
+    ],
+    "icons": [
+      "route",
+      "graph",
+      "question"
+    ]
+  },
+  {
+    "id": "WAI-11",
+    "slug": "broaden-the-threat-model",
+    "title": "See more risks. Shape a stronger design.",
+    "subtitle": "The Threat Modeling Assistant uses review Skills and an Attack Case Catalog to examine this design.",
+    "kind": "Threat Modeling",
+    "visual": "threat-map",
+    "roles": [
+      "SEC",
+      "SA"
+    ],
+    "benefits": {
+      "SEC": "Expand technical threat coverage beyond the initial review and focus examination on applicable attack paths and their consequences.",
+      "SA": "Translate technical threat candidates into changes at authentication, transport and API boundaries, with explicit verification work."
+    },
+    "cards": {
+      "SEC": "Broaden technical threat coverage",
+      "SA": "Challenge the security architecture from more angles"
+    },
+    "source_label": "Attack Case Catalog + review Skills + target architecture and evidence",
+    "question": "Which identities and trust boundaries matter, what evidence supports each control, and who decides how remaining exposure will be handled?",
+    "sources": [
+      "RN-20261213-234653-threat-modeling-broader-risk-visualization",
+      "RN-20261213-234739-select-threat-modeling-picture-story",
+      "RN-20261213-161526-security-human-first-threat-model",
+      "RN-20261213-161527-security-ai-challenge-and-human-revision",
+      "RN-20261213-161527-security-understood-risk-acceptance",
+      "RN-20261213-235152-threat-model-technical-risk-emphasis",
+      "RN-20261214-001508-threat-modeling-assistant-composition",
+      "RN-20261214-001641-threat-story-catalog-matching"
+    ],
+    "risks": [
+      [
+        "authn",
+        "Is authentication strong enough?",
+        "Authentication"
+      ],
+      [
+        "authz",
+        "Can another allocation be changed?",
+        "Object authorization"
+      ],
+      [
+        "mitm",
+        "MITM: can traffic be intercepted or altered?",
+        "Transport / peer identity"
+      ],
+      [
+        "session",
+        "Can a stolen session be reused?",
+        "Session protection"
+      ],
+      [
+        "replay",
+        "Can an old request be replayed?",
+        "Request freshness"
+      ],
+      [
+        "service",
+        "Is the calling service trusted too broadly?",
+        "Service identity"
+      ],
+      [
+        "input",
+        "Can untrusted input change a query?",
+        "Injection"
+      ],
+      [
+        "availability",
+        "Can request floods block legitimate use?",
+        "Availability"
+      ]
+    ],
+    "frames": [
+      {
+        "title": "A first model reflects what we can recall.",
+        "speaker": "Security",
+        "speech": "Let us record the risks and assumptions we see. Then examine what our first pass may have missed.",
+        "move": "The human draft makes reasoning visible. The following catalog-assisted review broadens the questions without claiming exhaustive threat coverage.",
+        "sec": "I can see the initial scope and assumptions before AI expands them.",
+        "sa": "I make identities, permissions and trust boundaries explicit.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Initial concern",
+          "Initial concern",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "chain": false,
+        "safeguards": false,
+        "residual": false,
+        "catalog_panel": null
+      },
+      {
+        "title": "Consult the attack-case catalog.",
+        "speaker": "Threat Modeling Assistant",
+        "speech": "I will look for cases involving this API, its sessions and service connections.",
+        "move": "Illustrative catalog entries retain attack conditions, consequences, countermeasures and sources. This animation does not query a live catalog.",
+        "sec": "I can inspect which reference cases inform the review.",
+        "sa": "I can see what knowledge the Assistant uses rather than receive an unexplained list.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Initial concern",
+          "Initial concern",
+          "",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        "chain": false,
+        "safeguards": false,
+        "residual": false,
+        "is_ai": true,
+        "catalog_panel": [
+          "Replay / session misuse / MITM",
+          "Inspect prerequisites and reference sources",
+          "Find matching API and transport boundaries"
+        ]
+      },
+      {
+        "title": "Match the conditions to this design.",
+        "speaker": "Threat Modeling Assistant",
+        "speech": "Retries are shown, but freshness checks are not. Peer-validation details are also missing. Let us examine both.",
+        "move": "The fictional design shows retryable requests with a session credential. Missing freshness or peer-validation evidence raises questions; it does not establish a vulnerability.",
+        "sec": "I can distinguish a relevant candidate from a condition we cannot yet establish.",
+        "sa": "I get specific requests for design and configuration evidence.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Initial concern",
+          "Initial concern",
+          "Needs evidence",
+          "",
+          "Relevant candidate",
+          "",
+          "",
+          ""
+        ],
+        "chain": false,
+        "safeguards": false,
+        "residual": false,
+        "is_ai": true,
+        "catalog_panel": [
+          "Replay: reusable authenticated request",
+          "Retryable API shown; freshness check undocumented",
+          "Relevant candidate → inspect freshness and duplicate handling"
+        ]
+      },
+      {
+        "title": "Expand through matched review questions.",
+        "speaker": "Threat Modeling Assistant",
+        "speech": "Replay is a relevant candidate. MITM needs transport evidence. I will also check authentication, authorization and other catalog perspectives.",
+        "move": "Review Skills compare prerequisites with the design and retain unresolved conditions. The visible candidates have not been proven exploitable.",
+        "sec": "I can broaden the review beyond the threats we first remembered.",
+        "sa": "I get specific questions about transport, credentials, requests and dependencies.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Initial concern",
+          "Initial concern",
+          "Needs evidence",
+          "Candidate",
+          "Relevant candidate",
+          "Candidate",
+          "Candidate",
+          "Candidate"
+        ],
+        "chain": false,
+        "safeguards": false,
+        "residual": false,
+        "is_ai": true,
+        "catalog_panel": [
+          "MITM: attacker can interpose; peer trust fails",
+          "Peer-validation configuration not supplied",
+          "Unresolved → request configuration and test evidence"
+        ]
+      },
+      {
+        "title": "Connect one attack path to its consequence.",
+        "speaker": "Threat Modeling Assistant",
+        "speech": "If a stolen session can change an allocation, could emergency equipment be diverted?",
+        "move": "Authentication strength and session protection are distinct questions. One possible attack path is connected to business impact.",
+        "sec": "I can prioritize a technical scenario using what the business must protect.",
+        "sa": "The scenario connects a security boundary to an unauthorized state change.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Focus",
+          "Focus",
+          "Needs evidence",
+          "Focus",
+          "Relevant candidate",
+          "Candidate",
+          "Candidate",
+          "Candidate"
+        ],
+        "chain": true,
+        "safeguards": false,
+        "residual": false,
+        "is_ai": true,
+        "catalog_panel": [
+          "Session misuse: credential remains usable",
+          "Review session protection + allocation permissions",
+          "Possible path → examine business consequence"
+        ]
+      },
+      {
+        "title": "Check the architecture, not just the labels.",
+        "speaker": "System Architect",
+        "speech": "Inspect certificate validation, authentication and recovery paths, and per-allocation permission checks.",
+        "move": "People examine configuration and design evidence. TLS presence alone does not establish peer validation; a signed-in user still needs authorization.",
+        "sec": "I can separate applicable scenarios from generic suggestions using evidence.",
+        "sa": "I know which configurations, interfaces and failure cases to inspect.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Inspect auth paths",
+          "Inspect permissions",
+          "Inspect peer validation",
+          "Inspect session handling",
+          "Inspect freshness",
+          "Needs evidence",
+          "Needs evidence",
+          "Needs evidence"
+        ],
+        "chain": true,
+        "safeguards": false,
+        "residual": false,
+        "catalog_panel": [
+          "Return to the selected catalog cases",
+          "People inspect configuration and applicability",
+          "Retain source, finding and evidence gap together"
+        ]
+      },
+      {
+        "title": "Put safeguards at the right boundaries.",
+        "speaker": "System Architect",
+        "speech": "Strengthen sign-in and session handling. Validate peers. Enforce authorization and replay controls at the API.",
+        "move": "These are proposed design directions, selected for the fictional scenarios. Their configuration and effectiveness still require verification.",
+        "sec": "I can trace the proposed safeguards back to the technical scenarios.",
+        "sa": "I can turn the review into concrete changes and negative test cases.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Control proposed",
+          "Control proposed",
+          "Control proposed",
+          "Control proposed",
+          "Control proposed",
+          "Needs evidence",
+          "Needs evidence",
+          "Needs evidence"
+        ],
+        "chain": true,
+        "safeguards": true,
+        "residual": false,
+        "catalog_panel": [
+          "Use countermeasures with their conditions",
+          "Place safeguards at the relevant boundaries",
+          "People choose and verify the design changes"
+        ]
+      },
+      {
+        "title": "Verify the controls. Keep open risks visible.",
+        "speaker": "Security",
+        "speech": "Test the attack paths and recovery routes. Bring remaining exposure and operational constraints to the Risk Owner.",
+        "move": "More questions do not prove completeness. Verification evidence and remaining risks inform the authorized owner’s decision.",
+        "sec": "I can explain what was checked, what remains open and why it matters.",
+        "sa": "I have a verification plan, including service identity, injection and availability concerns still under review.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "risk_statuses": [
+          "Verify control",
+          "Verify control",
+          "Verify control",
+          "Verify control",
+          "Verify control",
+          "Needs evidence",
+          "Needs evidence",
+          "Needs evidence"
+        ],
+        "chain": false,
+        "safeguards": true,
+        "residual": true,
+        "catalog_panel": [
+          "Preserve references and review outcomes",
+          "Some conditions and controls still need evidence",
+          "Update reviewed knowledge after human confirmation"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "WAI-08",
+    "slug": "compose-existing-capabilities",
+    "title": "Find the pieces. Build only what is missing.",
+    "subtitle": "AI connects a desired outcome to existing capabilities, their owners and their limits.",
+    "kind": "Capability composition",
+    "visual": "capability-map",
+    "roles": [
+      "PO",
+      "EA",
+      "SA"
+    ],
+    "benefits": {
+      "PO": "Compare ways to achieve the outcome and narrow what actually needs to be built.",
+      "EA": "Move from locating assets toward judging fit, boundaries and gaps in shared capabilities.",
+      "SA": "Start design with concrete reuse candidates, use conditions and owners rather than a blank diagram."
+    },
+    "cards": {
+      "PO": "Find an outcome path beyond building everything",
+      "EA": "Judge the fit of existing capabilities",
+      "SA": "Assemble a design from usable building blocks"
+    },
+    "source_label": "Portfolio + data catalog + owners + use conditions",
+    "question": "Can people discover the capabilities and owners, confirm the use conditions, and distinguish reusable infrastructure from product-specific decisions?",
+    "sources": [
+      "RN-20261213-235445-capability-composition-and-incident-timeline",
+      "RN-20261213-114954-architecture",
+      "RN-20261213-142434-po-alternative-improvement-mechanisms",
+      "RN-20261213-155429-pe-business-and-platform-boundary"
+    ],
+    "capabilities": [
+      [
+        "Identity",
+        "Platform owner",
+        "Sign-in and role context"
+      ],
+      [
+        "Notification",
+        "Messaging owner",
+        "Delivery and correction links"
+      ],
+      [
+        "Equipment data",
+        "Data owner",
+        "Inspection and allocation records"
+      ],
+      [
+        "Workflow template",
+        "Automation owner",
+        "An existing approval flow"
+      ]
+    ],
+    "frames": [
+      {
+        "title": "A blank design, with useful pieces hard to find.",
+        "speaker": "Product Owner",
+        "speech": "Before we build every part, which existing capabilities could help us shorten the handover?",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "The effort of finding capabilities, owners and use conditions can hide reuse options from a design discussion.",
+        "po": "I can explore alternatives before committing to a new application.",
+        "ea": "I need the desired capability, not just a request for a system.",
+        "sa": "I start with the outcome and constraints rather than a technology list.",
+        "component_statuses": [
+          "Not searched",
+          "Not searched",
+          "Not searched",
+          "Not searched"
+        ],
+        "assembly": false,
+        "gap": false,
+        "local_work": false,
+        "show_components": false
+      },
+      {
+        "title": "AI finds candidate pieces.",
+        "speaker": "AI",
+        "speech": "The portfolio has identity, notifications, equipment data and a workflow template.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Found does not mean fit.",
+        "po": "I can see options beyond a completely new build.",
+        "ea": "I can spend less effort locating entries and more on their meaning.",
+        "sa": "I have concrete candidates to investigate.",
+        "component_statuses": [
+          "Candidate",
+          "Candidate",
+          "Candidate",
+          "Candidate"
+        ],
+        "assembly": false,
+        "gap": false,
+        "local_work": false,
+        "show_components": true
+      },
+      {
+        "title": "Bring the conditions with the pieces.",
+        "speaker": "AI",
+        "speech": "Here are the owners, access conditions, interfaces and lifecycle questions to check.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "People confirm catalog information with owners.",
+        "po": "I can compare options with their dependencies visible.",
+        "ea": "I can examine boundaries and lifecycle concerns.",
+        "sa": "I can ask the owners precise integration questions.",
+        "component_statuses": [
+          "Check access",
+          "Check correction support",
+          "Check freshness",
+          "Check process fit"
+        ],
+        "assembly": false,
+        "gap": false,
+        "local_work": false,
+        "show_components": true
+      },
+      {
+        "title": "A familiar template does not fit.",
+        "speaker": "System Architect",
+        "speech": "The template assumes inspection means available. Phone reservations break that assumption.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Phone holds are missing from the data; the generic template cannot decide availability.",
+        "po": "Reuse still has to serve the actual work.",
+        "ea": "I can prevent a local business rule from being mistaken for a shared capability.",
+        "sa": "I can reject a superficially similar template and retain useful services.",
+        "component_statuses": [
+          "Candidate",
+          "Candidate",
+          "Limited coverage",
+          "Does not fit"
+        ],
+        "assembly": false,
+        "gap": true,
+        "local_work": false,
+        "show_components": true
+      },
+      {
+        "title": "Assemble a possible design.",
+        "speaker": "System Architect",
+        "speech": "Reuse identity, notification and available records. Keep availability judgment in the product.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Define interfaces and owners; proposed reuse still needs integration checks.",
+        "po": "The new scope becomes more concrete.",
+        "ea": "The design preserves the boundary between common services and business judgment.",
+        "sa": "I can connect reusable parts while keeping the data gap explicit.",
+        "component_statuses": [
+          "Reuse proposal",
+          "Reuse proposal",
+          "Reuse with gap",
+          "Set aside"
+        ],
+        "assembly": true,
+        "gap": true,
+        "local_work": false,
+        "show_components": true
+      },
+      {
+        "title": "Make the missing piece visible.",
+        "speaker": "Product Owner",
+        "speech": "We still need phone-hold confirmation and a handover flow people can use.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Build or adapt the local confirmation flow, then try the combined path.",
+        "po": "I can focus investment on the part that changes the work.",
+        "ea": "The gap is visible without turning every local rule into platform scope.",
+        "sa": "I know what to implement and what assumptions to test across interfaces.",
+        "component_statuses": [
+          "Reuse proposal",
+          "Reuse proposal",
+          "Reuse with gap",
+          "Set aside"
+        ],
+        "assembly": true,
+        "gap": true,
+        "local_work": true,
+        "show_components": true
+      },
+      {
+        "title": "Test the combination, not just the parts.",
+        "speaker": "EA",
+        "speech": "Confirm owner commitments and try correction, access and unavailable-service scenarios.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "A candidate architecture is ready for examination, not automatically approved or deployed.",
+        "po": "I have a bounded option to compare and try.",
+        "ea": "I can focus on capability fit and unresolved shared dependencies.",
+        "sa": "I have a concrete integration and fallback review to carry out.",
+        "component_statuses": [
+          "Verify integration",
+          "Verify integration",
+          "Verify coverage",
+          "Set aside"
+        ],
+        "assembly": true,
+        "gap": true,
+        "local_work": true,
+        "show_components": true
+      }
+    ]
+  },
+  {
+    "id": "WAI-15",
+    "slug": "trace-change-impact",
+    "title": "One change. Where does it reach?",
+    "subtitle": "AI traces dependency candidates; people narrow the checks and find the owners to involve.",
+    "kind": "Change impact",
+    "visual": "dependency-map",
+    "roles": [
+      "SA",
+      "DEV"
+    ],
+    "benefits": {
+      "SA": "See potential cross-system consequences and focus coordination on the contracts, boundaries and owners that need attention.",
+      "DEV": "Turn a local change into a concrete verification scope and focused questions for dependent teams."
+    },
+    "cards": {
+      "SA": "See where a change may reach",
+      "DEV": "Know what to check and whom to ask"
+    },
+    "source_label": "Proposed contract change + recorded dependencies + consumer evidence",
+    "question": "How current is the dependency information, who owns each consumer, and what evidence is needed before narrowing verification scope?",
+    "sources": [
+      "RN-20261213-235759-change-impact-dependency-story",
+      "RN-20261213-114954-architecture",
+      "RN-20261213-140220-release-decisions-and-outcomes"
+    ],
+    "graph_nodes": [
+      [
+        "Allocation event",
+        "Product team"
+      ],
+      [
+        "Notification service",
+        "Messaging team"
+      ],
+      [
+        "Reporting adapter",
+        "Data team"
+      ],
+      [
+        "Staff application",
+        "Frontend team"
+      ],
+      [
+        "Audit report",
+        "Reporting team"
+      ],
+      [
+        "Legacy consumer",
+        "Owner unconfirmed"
+      ],
+      [
+        "Identity service",
+        "Platform team"
+      ]
+    ],
+    "graph_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "frames": [
+      {
+        "title": "A small contract change.",
+        "speaker": "Developer",
+        "speech": "Rename allocationRef to decisionId in the next event contract. What could depend on it?",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Start with one proposed field rename. The diagram is fictional and may omit dependencies.",
+        "sa": "I can frame the review around an explicit contract change.",
+        "dev": "I can make the change precise before asking about impact.",
+        "dependency_statuses": [
+          "Changed",
+          "Not examined",
+          "Not examined",
+          "Not examined",
+          "Not examined",
+          "Not examined",
+          "Not examined"
+        ],
+        "edge_statuses": [
+          "Recorded",
+          "Recorded",
+          "Recorded",
+          "Recorded",
+          "Recorded"
+        ],
+        "contacts": false
+      },
+      {
+        "title": "Trace the direct consumers.",
+        "speaker": "AI",
+        "speech": "The recorded consumers include notifications and reporting. Their field use needs checking.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "AI follows recorded edges; a dependency does not prove that this field is used.",
+        "sa": "I can see the first boundaries that may need coordination.",
+        "dev": "I know which consumer contracts to inspect first.",
+        "dependency_statuses": [
+          "Changed",
+          "Candidate",
+          "Candidate",
+          "Not examined",
+          "Not examined",
+          "Not examined",
+          "Not examined"
+        ],
+        "edge_statuses": [
+          "Candidate",
+          "Candidate",
+          "Recorded",
+          "Recorded",
+          "Recorded"
+        ],
+        "contacts": false
+      },
+      {
+        "title": "Follow the next connections.",
+        "speaker": "AI",
+        "speech": "Notifications connect to the staff app and a legacy consumer. Reporting feeds an audit report.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Potential effects spread beyond direct consumers. Unknown ownership remains visible.",
+        "sa": "I can see indirect dependencies that a local review might miss.",
+        "dev": "I can prepare end-to-end checks instead of only testing the producer.",
+        "dependency_statuses": [
+          "Changed",
+          "Candidate",
+          "Candidate",
+          "Candidate",
+          "Candidate",
+          "Unknown owner",
+          "Not examined"
+        ],
+        "edge_statuses": [
+          "Candidate",
+          "Candidate",
+          "Candidate",
+          "Candidate",
+          "Candidate"
+        ],
+        "contacts": false
+      },
+      {
+        "title": "Use evidence to narrow the scope.",
+        "speaker": "Developer",
+        "speech": "The reporting adapter maps both names to a stable record. Its contract check passes in this example.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "The audit path is deprioritized for this field rename after the adapter check. No dependency shown is not proof of no hidden dependency.",
+        "sa": "I can narrow coordination using a stated reason, not graph distance alone.",
+        "dev": "I can keep the adapter regression check while focusing effort elsewhere.",
+        "dependency_statuses": [
+          "Changed",
+          "Candidate",
+          "Checked: compatible",
+          "Candidate",
+          "No propagated change",
+          "Unknown owner",
+          "No dependency shown"
+        ],
+        "edge_statuses": [
+          "Candidate",
+          "Checked",
+          "Candidate",
+          "Checked",
+          "Candidate"
+        ],
+        "contacts": false
+      },
+      {
+        "title": "Turn the remaining paths into conversations.",
+        "speaker": "System Architect",
+        "speech": "Ask Messaging about field handling and Frontend about the displayed decision. Ask Platform to identify the legacy owner.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Suggested contacts come from recorded ownership; people confirm who is responsible. Platform helps find the owner, not silently accept ownership.",
+        "sa": "I have a focused coordination agenda for the unresolved boundaries.",
+        "dev": "Each question carries the proposed change and the consumer evidence.",
+        "dependency_statuses": [
+          "Changed",
+          "Needs discussion",
+          "Checked: compatible",
+          "Needs discussion",
+          "No propagated change",
+          "Owner lookup needed",
+          "No dependency shown"
+        ],
+        "edge_statuses": [
+          "Candidate",
+          "Checked",
+          "Candidate",
+          "Checked",
+          "Candidate"
+        ],
+        "contacts": true
+      },
+      {
+        "title": "Agree what to verify.",
+        "speaker": "Developer",
+        "speech": "Test old and new events through notifications and the staff app. Keep the legacy path unresolved until checked.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "People define producer/consumer compatibility checks and an end-to-end display check; unresolved consumers are not assumed safe.",
+        "sa": "The verification boundary and open dependency are explicit.",
+        "dev": "I can turn the analysis into concrete tests and owner follow-ups.",
+        "dependency_statuses": [
+          "Changed",
+          "Verify both versions",
+          "Keep regression check",
+          "Verify displayed ID",
+          "No propagated change",
+          "Unresolved",
+          "No dependency shown"
+        ],
+        "edge_statuses": [
+          "Verify",
+          "Checked",
+          "Verify",
+          "Checked",
+          "Unknown"
+        ],
+        "contacts": true
+      },
+      {
+        "title": "A clearer change plan, not automatic approval.",
+        "speaker": "System Architect",
+        "speech": "Review the results and the unresolved legacy path before choosing rollout or compatibility measures.",
+        "nodes": [],
+        "active": 0,
+        "tone": "",
+        "move": "Owners use test evidence and unresolved impact to decide the next step. This story does not authorize a release.",
+        "sa": "I can discuss rollout constraints with the people who own the affected paths.",
+        "dev": "I know what is ready to check and what still prevents a confident change decision.",
+        "dependency_statuses": [
+          "Proposed change",
+          "Await evidence",
+          "Keep regression check",
+          "Await evidence",
+          "No propagated change",
+          "Decision needed",
+          "No dependency shown"
+        ],
+        "edge_statuses": [
+          "Verify",
+          "Checked",
+          "Verify",
+          "Checked",
+          "Unknown"
+        ],
+        "contacts": true
+      }
+    ]
+  }
+]

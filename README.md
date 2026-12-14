@@ -29,4 +29,8 @@ For a concrete scene, [follow one rejected idea](01_working/storylines/exploring
 
 ## Explore by topic or play an example
 
+[Open the visual exploration](04_representation/index.html): ten role views, 26 catalog cases and 23 current picture stories (ten role-flow stories and thirteen AI-interaction stories).
+
+[Browse the working catalog](04_representation/catalog/README.md) for sources, intended goals and handoffs.
+
 Pick a tag in the [note index](01_working/raw-notes/README.md), follow the [reasoning](02_analysis/README.md), or try the [browser example](04_representation/README.md) based on the current delegation principle. See [how to capture another thought](00_meta/workflow.md).

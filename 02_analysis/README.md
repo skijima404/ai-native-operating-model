@@ -24,3 +24,9 @@ Four Observations extract recorded directions and inspected structure; two Hypot
 - [Embed EA intent in platform paths, shared operations and security standards](observations/OBS-20261213-175318-shared-platform-operating-direction.md)
 - [Downstream capacity can limit the value of local AI acceleration](hypothesis-episodes/HYP-20261213-175318-downstream-capacity-and-business-value.md)
 - [Revisit apparent negatives to improve selection and review knowledge](hypothesis-episodes/HYP-20261213-175318-revise-selection-and-review-knowledge.md)
+
+The [role-based catalog extraction](observations/OBS-20261213-210145-role-use-case-inventory.md) records the basis and limits of grouping existing proposals into shared use cases. This is an inventory, not adoption or validation of the operating model.
+
+The [presentation structure agreements](observations/OBS-20261213-225236-presentation-structure-agreements.md) extract the recorded three-layer role explanation, simplified top navigation, role-specific benefits and Change Agent naming. The resulting specification is adopted separately from page implementation.
+
+The [AI-interaction benefit inventory](observations/OBS-20261213-231349-ai-interaction-benefit-inventory.md) preserves twenty reviewed interaction candidates and role-specific intended benefits, including the reasoning and unfamiliar-tool clarifications. It is a working content source, not a commitment to render every pairing.

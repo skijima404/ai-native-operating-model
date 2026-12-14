@@ -1,0 +1,1052 @@
+[
+  {
+    "id": "STORY-bo",
+    "slug": "business-owner",
+    "role": "BO",
+    "title": "Choose the outcome, not the feature",
+    "human": "Business Owner",
+    "partner": "PO",
+    "case": "UC-005",
+    "goal": "Less waiting. Emergency access protected.",
+    "question": "Who can change the scope or stop the initiative?",
+    "sources": [
+      {
+        "id": "RN-20261213-142434-po-value-stream-boundary",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-value-stream-boundary.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-alternative-improvement-mechanisms",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-alternative-improvement-mechanisms.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-value-hypothesis-guardrails",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-value-hypothesis-guardrails.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "Start with a useful change",
+        "speaker": "Business Owner",
+        "speech": "Help people get equipment sooner.",
+        "nodes": [
+          "Need equipment",
+          "Wait",
+          "Start work"
+        ],
+        "active": 1,
+        "tone": "neutral",
+        "handoff": "Business Owner → PO: outcome and boundaries"
+      },
+      {
+        "title": "A feature is only one option",
+        "speaker": "PO",
+        "speech": "Do we need a new booking system?",
+        "nodes": [
+          "Call directly",
+          "Reuse alerts",
+          "Build integration"
+        ],
+        "active": 2,
+        "tone": "neutral",
+        "handoff": "Keep operational changes among the options"
+      },
+      {
+        "title": "Make the tradeoff visible",
+        "speaker": "AI",
+        "speech": "These options depend on different assumptions.",
+        "nodes": [
+          "Staff time?",
+          "Existing service?",
+          "Reliable records?"
+        ],
+        "active": 0,
+        "tone": "question",
+        "handoff": "AI → people: assumptions to check"
+      },
+      {
+        "title": "Protect what matters",
+        "speaker": "Business Owner",
+        "speech": "Faster access must preserve emergency priority.",
+        "nodes": [
+          "Less waiting",
+          "Emergency access",
+          "Evidence needed"
+        ],
+        "active": 1,
+        "tone": "warning",
+        "handoff": "Business Owner + field staff: success and guardrails"
+      },
+      {
+        "title": "Choose a bounded next step",
+        "speaker": "Business Owner",
+        "speech": "Try the operating change first.",
+        "nodes": [
+          "Small trial",
+          "Watch workload",
+          "Pause if unsafe"
+        ],
+        "active": 0,
+        "tone": "good",
+        "handoff": "Business Owner → PO: scope and revisit conditions"
+      },
+      {
+        "title": "Keep the outcome in view",
+        "speaker": "PO",
+        "speech": "If this works, we may not need new software.",
+        "nodes": [
+          "Observe work",
+          "Compare outcome",
+          "Continue or stop"
+        ],
+        "active": 2,
+        "tone": "good",
+        "handoff": "Trial evidence → next business decision"
+      }
+    ]
+  },
+  {
+    "id": "STORY-va",
+    "slug": "value-architect",
+    "role": "VA",
+    "title": "Bring the missing voice into the room",
+    "human": "Change Agent",
+    "partner": "Night staff",
+    "case": "UC-002",
+    "goal": "Decide with the people who know the work.",
+    "question": "Who needs to join the decision, and who can provide evidence beforehand?",
+    "sources": [
+      {
+        "id": "RN-20261213-140220-role-handoffs",
+        "path": "01_working/raw-notes/RN-20261213-140220-role-handoffs.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-missing-participants-and-evidence",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-missing-participants-and-evidence.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "The room has a gap",
+        "speaker": "Change Agent",
+        "speech": "We have the proposal. Whose view is missing?",
+        "nodes": [
+          "PO",
+          "Day staff",
+          "Night staff absent"
+        ],
+        "active": 2,
+        "tone": "question",
+        "handoff": "Facilitator: identify missing knowledge"
+      },
+      {
+        "title": "Records do not agree",
+        "speaker": "AI",
+        "speech": "There is a checkout without a booking.",
+        "nodes": [
+          "Booking register",
+          "Checkout record",
+          "Unexplained gap"
+        ],
+        "active": 2,
+        "tone": "warning",
+        "handoff": "AI → facilitator: discrepancy, not a cause"
+      },
+      {
+        "title": "Find people behind the records",
+        "speaker": "AI",
+        "speech": "Ask the record owner and the night team.",
+        "nodes": [
+          "Record owner",
+          "Night team",
+          "Decision group"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "AI suggests contacts; people choose participation"
+      },
+      {
+        "title": "Invite the right contribution",
+        "speaker": "Change Agent",
+        "speech": "Send us the history; join us for the decision.",
+        "nodes": [
+          "Owner sends history",
+          "Night staff joins",
+          "PO hears context"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "Evidence provision and decision participation differ"
+      },
+      {
+        "title": "The missing route appears",
+        "speaker": "Night staff",
+        "speech": "We reserve equipment by phone at night.",
+        "nodes": [
+          "Phone hold",
+          "Register tomorrow",
+          "Check with us"
+        ],
+        "active": 0,
+        "tone": "warning",
+        "handoff": "Field knowledge → revised understanding"
+      },
+      {
+        "title": "Carry the open question forward",
+        "speaker": "Change Agent",
+        "speech": "We still need a safe confirmation step.",
+        "nodes": [
+          "Issue",
+          "Dissent and unknowns",
+          "Decision owner"
+        ],
+        "active": 2,
+        "tone": "good",
+        "handoff": "Facilitator → decision owner: grounded options"
+      }
+    ]
+  },
+  {
+    "id": "STORY-field",
+    "slug": "field-users",
+    "role": "FIELD",
+    "title": "Show the exception a prototype missed",
+    "human": "Field staff",
+    "partner": "PO",
+    "case": "UC-004",
+    "goal": "Make the proposed change work during a real handover.",
+    "question": "Who tests shift changes and exceptions before agreement?",
+    "sources": [
+      {
+        "id": "RN-20261213-142434-po-po-development-handoff",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-po-development-handoff.md"
+      },
+      {
+        "id": "RN-20261213-140220-disposable-implementation",
+        "path": "01_working/raw-notes/RN-20261213-140220-disposable-implementation.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "Try the proposed work",
+        "speaker": "PO",
+        "speech": "Would this notification help you collect equipment?",
+        "nodes": [
+          "Equipment returned",
+          "Notify",
+          "Collect"
+        ],
+        "active": 1,
+        "tone": "neutral",
+        "handoff": "PO → field staff: a working example"
+      },
+      {
+        "title": "Replay the awkward moment",
+        "speaker": "Field staff",
+        "speech": "What if I finish my shift before it arrives?",
+        "nodes": [
+          "Original recipient",
+          "Shift ends",
+          "Next colleague"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Field staff → PO: a missing exception"
+      },
+      {
+        "title": "Make the exception tangible",
+        "speaker": "AI",
+        "speech": "Here is a revised handover to try.",
+        "nodes": [
+          "Pending request",
+          "Next colleague",
+          "Reply recorded"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "AI updates the prototype; people evaluate"
+      },
+      {
+        "title": "Check emergency use too",
+        "speaker": "Field staff",
+        "speech": "Who cancels the message if priority changes?",
+        "nodes": [
+          "New emergency",
+          "Old notification",
+          "Latest allocation"
+        ],
+        "active": 1,
+        "tone": "warning",
+        "handoff": "A notification is not the final allocation"
+      },
+      {
+        "title": "Agree on the behavior",
+        "speaker": "PO",
+        "speech": "Confirm the latest state before handing it over.",
+        "nodes": [
+          "Confirm state",
+          "Named decision maker",
+          "Record the change"
+        ],
+        "active": 0,
+        "tone": "good",
+        "handoff": "PO + field staff: behavior and exceptions"
+      },
+      {
+        "title": "Keep the agreement",
+        "speaker": "AI",
+        "speech": "I drafted the example. Please check it.",
+        "nodes": [
+          "Acceptance example",
+          "Person and time",
+          "Future workflow"
+        ],
+        "active": 0,
+        "tone": "good",
+        "handoff": "People check → developers receive acceptance intent"
+      }
+    ]
+  },
+  {
+    "id": "STORY-ea",
+    "slug": "enterprise-architect",
+    "role": "EA",
+    "title": "Check the assumption behind reuse",
+    "human": "Enterprise Architect",
+    "partner": "Service owner",
+    "case": "UC-010",
+    "goal": "Reuse a capability without losing the success conditions.",
+    "question": "Which assumptions need evidence or specialist support?",
+    "sources": [
+      {
+        "id": "HYP-20261213-150646-ea-alongside-po",
+        "path": "02_analysis/hypothesis-episodes/HYP-20261213-150646-ea-alongside-po.md"
+      },
+      {
+        "id": "RN-20261213-150646-ea-assumptions-and-evidence",
+        "path": "01_working/raw-notes/RN-20261213-150646-ea-assumptions-and-evidence.md"
+      },
+      {
+        "id": "RN-20261213-140220-risk-led-review-scope",
+        "path": "01_working/raw-notes/RN-20261213-140220-risk-led-review-scope.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "An existing service looks promising",
+        "speaker": "Enterprise Architect",
+        "speech": "Could this notification service support the idea?",
+        "nodes": [
+          "Business intent",
+          "Existing service",
+          "Reuse candidate"
+        ],
+        "active": 1,
+        "tone": "neutral",
+        "handoff": "EA capability works alongside the PO"
+      },
+      {
+        "title": "Use routine guidance",
+        "speaker": "AI-EA",
+        "speech": "The catalog points to an owner and a limit.",
+        "nodes": [
+          "Catalog entry",
+          "Service owner",
+          "Capacity assumption"
+        ],
+        "active": 2,
+        "tone": "question",
+        "handoff": "AI-EA → project: evidence-linked guidance"
+      },
+      {
+        "title": "Trace a threat to the outcome",
+        "speaker": "AI-EA",
+        "speech": "Shift-change traffic could exceed that assumption.",
+        "nodes": [
+          "Shift change",
+          "Burst of requests",
+          "Emergency delay?"
+        ],
+        "active": 1,
+        "tone": "warning",
+        "handoff": "Failure hypothesis → scoped investigation"
+      },
+      {
+        "title": "Bring expertise to the risk",
+        "speaker": "Enterprise Architect",
+        "speech": "What load is supported, and what is still unknown?",
+        "nodes": [
+          "Known capacity",
+          "Unknown peak",
+          "Fallback option"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Human EA + owner + architect: confirm bounds"
+      },
+      {
+        "title": "Revise the design assumption",
+        "speaker": "Service owner",
+        "speech": "Test this workload before relying on reuse.",
+        "nodes": [
+          "Representative load",
+          "Acceptance condition",
+          "Recheck in design"
+        ],
+        "active": 0,
+        "tone": "good",
+        "handoff": "Confirmed facts and open assumptions → solution design"
+      },
+      {
+        "title": "Return reusable learning",
+        "speaker": "Enterprise Architect",
+        "speech": "Keep the reason with the guidance.",
+        "nodes": [
+          "Decision rationale",
+          "Review knowledge",
+          "Platform candidate"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "Human EA updates intent and reusable guidance"
+      }
+    ]
+  },
+  {
+    "id": "STORY-sa",
+    "slug": "solution-architect",
+    "role": "SA",
+    "title": "Design the evidence before the incident",
+    "human": "System Architect",
+    "partner": "SRE",
+    "case": "UC-015",
+    "goal": "Make competing explanations distinguishable.",
+    "question": "What evidence would let the next person investigate this design?",
+    "sources": [
+      {
+        "id": "RN-20261213-140220-investigability-by-design",
+        "path": "01_working/raw-notes/RN-20261213-140220-investigability-by-design.md"
+      },
+      {
+        "id": "RN-20261213-114954-day-two",
+        "path": "01_working/raw-notes/RN-20261213-114954-day-two.md"
+      },
+      {
+        "id": "RN-20261213-163623-development-design-investigation-evidence",
+        "path": "01_working/raw-notes/RN-20261213-163623-development-design-investigation-evidence.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "Start from a future question",
+        "speaker": "SRE",
+        "speech": "If notifications are slow, how will we know why?",
+        "nodes": [
+          "Request",
+          "Notification",
+          "Waiting user"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Operations question → design input"
+      },
+      {
+        "title": "Keep competing explanations",
+        "speaker": "AI",
+        "speech": "A slow dependency and a full pool can look alike.",
+        "nodes": [
+          "Dependency delay?",
+          "Pool saturated?",
+          "Recent change?"
+        ],
+        "active": 0,
+        "tone": "question",
+        "handoff": "AI supports hypotheses, not a cause claim"
+      },
+      {
+        "title": "The current design cannot tell",
+        "speaker": "System Architect",
+        "speech": "One total duration will not distinguish them.",
+        "nodes": [
+          "Total latency",
+          "Missing spans",
+          "Missing version"
+        ],
+        "active": 1,
+        "tone": "warning",
+        "handoff": "Architect + SRE: identify evidence gaps"
+      },
+      {
+        "title": "Add the discriminating evidence",
+        "speaker": "System Architect",
+        "speech": "Link the request, wait and downstream call.",
+        "nodes": [
+          "Request ID",
+          "Pool wait",
+          "Dependency span"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "Design → developers: required instrumentation"
+      },
+      {
+        "title": "Make context traceable",
+        "speaker": "AI",
+        "speech": "These records also need version and time links.",
+        "nodes": [
+          "Service owner",
+          "Deployed version",
+          "Incident time"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "Platform + developers maintain context links"
+      },
+      {
+        "title": "Hand over an investigable change",
+        "speaker": "SRE",
+        "speech": "Let us try reconstructing a case.",
+        "nodes": [
+          "Evidence paths",
+          "Blind check proposed",
+          "Gaps to design"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Investigation exercise is proposed, not completed"
+      }
+    ]
+  },
+  {
+    "id": "STORY-sec",
+    "slug": "security",
+    "role": "SEC",
+    "title": "Understand the risk before accepting it",
+    "human": "Security",
+    "partner": "Risk Owner",
+    "case": "UC-011",
+    "goal": "Keep people able to recognize a broken risk assumption.",
+    "question": "Who understands the residual risk and can reopen the decision?",
+    "sources": [
+      {
+        "id": "RN-20261213-161527-security-ai-challenge-and-human-revision",
+        "path": "01_working/raw-notes/RN-20261213-161527-security-ai-challenge-and-human-revision.md"
+      },
+      {
+        "id": "RN-20261213-161527-security-understood-risk-acceptance",
+        "path": "01_working/raw-notes/RN-20261213-161527-security-understood-risk-acceptance.md"
+      },
+      {
+        "id": "RN-20261213-161526-security-human-first-threat-model",
+        "path": "01_working/raw-notes/RN-20261213-161526-security-human-first-threat-model.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "People reason first",
+        "speaker": "Security",
+        "speech": "What could go wrong with a corrected notification?",
+        "nodes": [
+          "Original message",
+          "Correction",
+          "Current recipient"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Designers + Security: first threat model"
+      },
+      {
+        "title": "AI challenges the draft",
+        "speaker": "AI",
+        "speech": "The correction goes to someone whose shift ended.",
+        "nodes": [
+          "Original recipient",
+          "Shift changes",
+          "Correction missed?"
+        ],
+        "active": 2,
+        "tone": "warning",
+        "handoff": "AI → people: grounded omission to examine"
+      },
+      {
+        "title": "Field knowledge changes the picture",
+        "speaker": "Security",
+        "speech": "Who knows the latest allocation at night?",
+        "nodes": [
+          "Day register",
+          "Night duty lead",
+          "Current allocation"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Security + field staff: test the assumption"
+      },
+      {
+        "title": "Make the control concrete",
+        "speaker": "Security",
+        "speech": "Check the latest state before handing over equipment.",
+        "nodes": [
+          "Notice to collect",
+          "Confirm state",
+          "Hold if unknown"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "Designers implement the agreed control"
+      },
+      {
+        "title": "Name what remains",
+        "speaker": "Risk Owner",
+        "speech": "Extra confirmation could delay emergency access.",
+        "nodes": [
+          "Wrong allocation",
+          "Confirmation wait",
+          "Residual exposure"
+        ],
+        "active": 1,
+        "tone": "warning",
+        "handoff": "Security explains both sides; risk owner judges"
+      },
+      {
+        "title": "Keep the decision revisitable",
+        "speaker": "Risk Owner",
+        "speech": "If the duty arrangement changes, revisit this.",
+        "nodes": [
+          "Scope and rationale",
+          "Changed assumption",
+          "Reassessment"
+        ],
+        "active": 2,
+        "tone": "good",
+        "handoff": "Risk decision → designers and operations"
+      }
+    ]
+  },
+  {
+    "id": "STORY-plat",
+    "slug": "platform",
+    "role": "PLAT",
+    "title": "Turn intent into a usable path",
+    "human": "Platform Team",
+    "partner": "Developer",
+    "case": "UC-012",
+    "goal": "Make the intended path usable by people and agents.",
+    "question": "What belongs in a shared capability, and what stays a business decision?",
+    "sources": [
+      {
+        "id": "HYP-20261213-155429-pe-intent-to-platform-flow",
+        "path": "02_analysis/hypothesis-episodes/HYP-20261213-155429-pe-intent-to-platform-flow.md"
+      },
+      {
+        "id": "RN-20261213-160232-golden-path-as-ai-guardrail",
+        "path": "01_working/raw-notes/RN-20261213-160232-golden-path-as-ai-guardrail.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "A principle meets daily work",
+        "speaker": "Platform Team",
+        "speech": "A notification should be traceable to its decision.",
+        "nodes": [
+          "Architectural intent",
+          "Developer friction",
+          "Operational need"
+        ],
+        "active": 0,
+        "tone": "neutral",
+        "handoff": "EA + developers + SRE → Platform"
+      },
+      {
+        "title": "Find a possible building block",
+        "speaker": "AI",
+        "speech": "The catalog has a service and an example.",
+        "nodes": [
+          "Notification API",
+          "Example",
+          "Service owner"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "AI retrieves; people verify the contract"
+      },
+      {
+        "title": "Keep the business rule in the product",
+        "speaker": "Platform Team",
+        "speech": "We carry the decision ID. You decide priority.",
+        "nodes": [
+          "Product priority",
+          "Shared delivery",
+          "Decision ID"
+        ],
+        "active": 0,
+        "tone": "good",
+        "handoff": "Product owns allocation; Platform supplies mechanics"
+      },
+      {
+        "title": "Package the usable path",
+        "speaker": "Developer",
+        "speech": "Can an agent use the same contract?",
+        "nodes": [
+          "Template",
+          "API and permissions",
+          "Trace records"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "Golden Path → people and agents"
+      },
+      {
+        "title": "Exercise it safely",
+        "speaker": "AI",
+        "speech": "In this isolated preview, the trace link is missing.",
+        "nodes": [
+          "Preview change",
+          "Contract check",
+          "Missing decision ID"
+        ],
+        "active": 2,
+        "tone": "warning",
+        "handoff": "Checks expose a gap; execution controls enforce limits"
+      },
+      {
+        "title": "Improve the path for consumers",
+        "speaker": "Platform Team",
+        "speech": "Fix the path and plan adoption for existing users.",
+        "nodes": [
+          "Improved default",
+          "Existing versions",
+          "Migration decision"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Platform → consumers: guidance and adoption work"
+      }
+    ]
+  },
+  {
+    "id": "STORY-dev",
+    "slug": "development-qa",
+    "role": "DEV",
+    "title": "Green tests are not the whole agreement",
+    "human": "Developer / QA",
+    "partner": "PO",
+    "case": "UC-014",
+    "goal": "Advance the agreed change within its actual scope.",
+    "question": "How is agreement tied to the version, users and next action?",
+    "sources": [
+      {
+        "id": "HYP-20261213-163624-development-delivery-flow",
+        "path": "02_analysis/hypothesis-episodes/HYP-20261213-163624-development-delivery-flow.md"
+      },
+      {
+        "id": "RN-20261213-163624-development-green-tests-and-escalation",
+        "path": "01_working/raw-notes/RN-20261213-163624-development-green-tests-and-escalation.md"
+      },
+      {
+        "id": "RN-20261213-164713-machine-readable-agreement-and-readiness",
+        "path": "01_working/raw-notes/RN-20261213-164713-machine-readable-agreement-and-readiness.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "Build from the agreed intent",
+        "speaker": "Developer / QA",
+        "speech": "Keep the emergency hold in this change.",
+        "nodes": [
+          "Purpose",
+          "Acceptance example",
+          "Isolated branch"
+        ],
+        "active": 1,
+        "tone": "neutral",
+        "handoff": "PO → developers: behavior and constraints"
+      },
+      {
+        "title": "AI prepares a candidate",
+        "speaker": "AI",
+        "speech": "The implementation and checks are ready to inspect.",
+        "nodes": [
+          "Candidate version",
+          "Checks pass",
+          "Impact review"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "AI + CI provide evidence, not human agreement"
+      },
+      {
+        "title": "The scope has changed",
+        "speaker": "AI",
+        "speech": "This version reaches more people than the trial.",
+        "nodes": [
+          "Agreed users",
+          "Wider audience",
+          "Scope mismatch"
+        ],
+        "active": 1,
+        "tone": "warning",
+        "handoff": "Changed assumption → PO and relevant owners"
+      },
+      {
+        "title": "Return to the decision",
+        "speaker": "PO",
+        "speech": "Keep this release inside the agreed trial.",
+        "nodes": [
+          "Confirmed behavior",
+          "Trial scope",
+          "Revised candidate"
+        ],
+        "active": 1,
+        "tone": "good",
+        "handoff": "People resolve scope; developers update the change"
+      },
+      {
+        "title": "Check readiness for this action",
+        "speaker": "Developer / QA",
+        "speech": "Deployment and activation need their own conditions.",
+        "nodes": [
+          "Version deployed",
+          "Activation condition",
+          "Trial users"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Recorded readiness → bounded technical action"
+      },
+      {
+        "title": "Hand over what actually changed",
+        "speaker": "Developer / QA",
+        "speech": "Here are the active version and recovery conditions.",
+        "nodes": [
+          "Active version",
+          "Evidence and owners",
+          "Recovery preparation"
+        ],
+        "active": 2,
+        "tone": "good",
+        "handoff": "Delivery → operations: actual scope and evidence"
+      }
+    ]
+  },
+  {
+    "id": "STORY-ops",
+    "slug": "operations-sre",
+    "role": "OPS",
+    "title": "Follow evidence before naming a cause",
+    "human": "SRE / Operations",
+    "partner": "Developer",
+    "case": "UC-016",
+    "goal": "Recover safely and learn what the evidence supports.",
+    "question": "Where does investigation authority end and recovery authority begin?",
+    "sources": [
+      {
+        "id": "HYP-20261213-163624-ops-day2-learning-flow",
+        "path": "02_analysis/hypothesis-episodes/HYP-20261213-163624-ops-day2-learning-flow.md"
+      },
+      {
+        "id": "RN-20261213-163624-operations-claim-gate",
+        "path": "01_working/raw-notes/RN-20261213-163624-operations-claim-gate.md"
+      },
+      {
+        "id": "RN-20261213-163624-operations-recovery-and-causal-validation",
+        "path": "01_working/raw-notes/RN-20261213-163624-operations-recovery-and-causal-validation.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "A useful outcome is slipping",
+        "speaker": "SRE / Operations",
+        "speech": "People are waiting longer for equipment.",
+        "nodes": [
+          "User waiting",
+          "Technical signals",
+          "Trial conditions"
+        ],
+        "active": 0,
+        "tone": "warning",
+        "handoff": "Business and technical signals → investigation"
+      },
+      {
+        "title": "Discover the permitted context",
+        "speaker": "AI",
+        "speech": "Here are the service, owner and relevant versions.",
+        "nodes": [
+          "Service identity",
+          "Owner",
+          "Version history"
+        ],
+        "active": 2,
+        "tone": "question",
+        "handoff": "Prepared context narrows the investigation"
+      },
+      {
+        "title": "Collect incident-time evidence",
+        "speaker": "AI",
+        "speech": "These traces and changes cover the same window.",
+        "nodes": [
+          "Scoped traces",
+          "Change history",
+          "Time window"
+        ],
+        "active": 2,
+        "tone": "good",
+        "handoff": "Authorized retrieval → linked evidence"
+      },
+      {
+        "title": "Stop short of a cause claim",
+        "speaker": "AI",
+        "speech": "Delay is visible. Its cause is not yet proven.",
+        "nodes": [
+          "Symptom confirmed",
+          "Two hypotheses",
+          "Missing evidence"
+        ],
+        "active": 2,
+        "tone": "warning",
+        "handoff": "AI exposes limits and next checks"
+      },
+      {
+        "title": "Choose the next safe action",
+        "speaker": "SRE / Operations",
+        "speech": "Use the agreed recovery path; keep investigating.",
+        "nodes": [
+          "Recovery conditions",
+          "Next evidence check",
+          "Human authority"
+        ],
+        "active": 0,
+        "tone": "good",
+        "handoff": "Recovery need not wait for causal proof"
+      },
+      {
+        "title": "Return learning to the right work",
+        "speaker": "SRE / Operations",
+        "speech": "Verify recovery, then send the evidence gaps back.",
+        "nodes": [
+          "Recovery verified?",
+          "Design gap",
+          "Platform improvement"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Confirmed findings → design, PO and Platform"
+      }
+    ]
+  },
+  {
+    "id": "STORY-po",
+    "slug": "po",
+    "role": "PO",
+    "title": "Choose the change. Follow it through.",
+    "human": "Product Owner",
+    "partner": "Business Owner, field staff and delivery team",
+    "case": "UC-005",
+    "goal": "Decide what will improve the work, then follow the change back to its outcome.",
+    "question": "Which outcome does the PO pursue, who must agree to changes in the work, and who can decide to expand, revise or stop?",
+    "sources": [
+      {
+        "id": "RN-20261214-002527-po-role-flow-picture-story",
+        "path": "01_working/raw-notes/RN-20261214-002527-po-role-flow-picture-story.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-value-stream-boundary",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-value-stream-boundary.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-missing-participants-and-evidence",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-missing-participants-and-evidence.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-alternative-improvement-mechanisms",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-alternative-improvement-mechanisms.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-po-development-handoff",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-po-development-handoff.md"
+      },
+      {
+        "id": "RN-20261213-142434-po-redraw-value-stream",
+        "path": "01_working/raw-notes/RN-20261213-142434-po-redraw-value-stream.md"
+      }
+    ],
+    "frames": [
+      {
+        "title": "Agree on the change worth pursuing.",
+        "speaker": "PO",
+        "speech": "With the Business Owner: less waiting for equipment, while protecting emergency access.",
+        "nodes": [
+          "Business outcome",
+          "Protected condition",
+          "Decision scope"
+        ],
+        "active": 0,
+        "tone": "neutral",
+        "handoff": "Business Owner ↔ PO: intended outcome, boundaries and who decides what."
+      },
+      {
+        "title": "Learn how the work actually happens.",
+        "speaker": "Field staff",
+        "speech": "At night we reserve by phone. The register does not tell the whole story.",
+        "nodes": [
+          "PO listens",
+          "Night-shift context",
+          "Revised work map"
+        ],
+        "active": 1,
+        "tone": "question",
+        "handoff": "Field staff + PO: missing context becomes part of the problem to solve."
+      },
+      {
+        "title": "Choose a way to improve it.",
+        "speaker": "PO",
+        "speech": "Compare changing the handover, reusing notifications and building new functionality.",
+        "nodes": [
+          "Change the process",
+          "Reuse a capability",
+          "Build what is missing"
+        ],
+        "active": 1,
+        "tone": "neutral",
+        "handoff": "PO + field staff + architecture/platform partners: compare options and check assumptions. AI can help organize the evidence."
+      },
+      {
+        "title": "Make agreement concrete.",
+        "speaker": "PO",
+        "speech": "Try this together: confirm availability before notifying. What happens when the shift changes?",
+        "nodes": [
+          "Working example",
+          "Exceptions",
+          "Agreed behavior"
+        ],
+        "active": 2,
+        "tone": "question",
+        "handoff": "PO + field staff + Development: retain the agreed work, acceptance examples and exception decisions."
+      },
+      {
+        "title": "Carry the purpose into delivery.",
+        "speaker": "PO",
+        "speech": "Build and check the agreed behavior. Keep the records needed to see whether waiting improves.",
+        "nodes": [
+          "Outcome + examples",
+          "Development + QA",
+          "Operations + evidence"
+        ],
+        "active": 2,
+        "tone": "neutral",
+        "handoff": "PO → Development / QA / Operations: purpose, acceptance conditions and evidence needs; findings return for clarification."
+      },
+      {
+        "title": "Return to the outcome.",
+        "speaker": "PO",
+        "speech": "If night-shift emergencies wait longer, propose holding expansion and return to the field.",
+        "nodes": [
+          "Results in use",
+          "Business decision",
+          "Next field inquiry"
+        ],
+        "active": 2,
+        "tone": "warning",
+        "handoff": "Operations + field → PO → Business Owner / rollout owner: evidence and a proposed next step. The authorized owner decides; the PO continues learning."
+      }
+    ]
+  }
+]
