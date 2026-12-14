@@ -1,0 +1,66 @@
+{
+  "basis": "Editorial synthesis of reviewed role benefits and the selected constraint/change framing; not an observed organizational baseline.",
+  "source": "RN-20261214-161346-constraints-change-and-human-focus",
+  "roles": {
+    "PO": {
+      "headline": "Make more choices concrete before committing.",
+      "constraint": "Exploring alternatives and explaining unfamiliar behavior can consume the time available for agreement.",
+      "change": "AI can help recover options, make working examples and connect evidence while the discussion is still open.",
+      "human_focus": "Choose which questions deserve human tests, involve the right people and follow the outcome after delivery."
+    },
+    "BO": {
+      "headline": "Use decision time to examine the business change.",
+      "constraint": "A proposal can sound plausible while its actual effect on the work remains hard to imagine or inspect.",
+      "change": "Shared examples and AI-assisted comparison can make reasoning, outcomes and side effects easier to examine.",
+      "human_focus": "Judge which outcomes and protected conditions matter, then decide what to fund, expand, revise or stop."
+    },
+    "VA": {
+      "headline": "Spend more effort bringing the right people together.",
+      "constraint": "Finding the relevant context and missing voices can delay the conversation needed to move a change forward.",
+      "change": "AI can connect scattered records to questions and candidate contacts, giving people a shared starting point.",
+      "human_focus": "Confirm whose experience is missing, convene a useful conversation and help the group take a concrete next step."
+    },
+    "FIELD": {
+      "headline": "Show the exception while the idea can still change.",
+      "constraint": "Turning everyday work and its exceptions into detailed written requirements can be difficult.",
+      "change": "An AI-assisted prototype can make the idea tangible and reflect a correction while people are discussing it.",
+      "human_focus": "Try real work conditions, surface exceptions and check whether the revised handover is practical."
+    },
+    "EA": {
+      "headline": "Move consultation time toward consequential judgment.",
+      "constraint": "Repeated explanations of intent and early design checks can compete with time for difficult architectural questions.",
+      "change": "Maintained knowledge and AI-assisted self-service can bring intent and first-pass review into the design work itself.",
+      "human_focus": "Keep that knowledge useful, decide which questions need people and focus consultation on important tradeoffs."
+    },
+    "SA": {
+      "headline": "Keep design moving with reasons and dependencies in view.",
+      "constraint": "Design can pause while an architect searches for intent, locates reusable capabilities or waits for specialist review.",
+      "change": "AI can connect the relevant knowledge, challenge assumptions and trace potential consequences during design.",
+      "human_focus": "Verify applicability, resolve critical tradeoffs and bring concrete evidence and questions to the right specialists."
+    },
+    "SEC": {
+      "headline": "Broaden the review before spending specialist attention.",
+      "constraint": "Manual threat exploration can be bounded by preparation time and the cases participants can readily recall.",
+      "change": "An Assistant can compare catalog cases with design conditions and help prepare more specific review questions.",
+      "human_focus": "Maintain reference knowledge, check applicability and control evidence, and explain remaining risk to its decision owner."
+    },
+    "PLAT": {
+      "headline": "Turn recurring guidance into capacity for improvement.",
+      "constraint": "Repeated setup explanations and one-off assistance can compete with work on shared capability gaps.",
+      "change": "AI can guide teams through maintained paths and bring unresolved conditions back with what was already tried.",
+      "human_focus": "Keep paths and controls usable, support difficult cases and decide which gaps warrant a shared improvement."
+    },
+    "DEV": {
+      "headline": "Spend less effort rebuilding context before a check.",
+      "constraint": "Understanding intent, finding a platform path and assembling change or incident context can slow implementation and investigation.",
+      "change": "AI can connect examples, guidance and evidence into a concrete starting point for development and verification.",
+      "human_focus": "Check correctness and integration, improve missing evidence and resolve uncertain behavior with the responsible people."
+    },
+    "OPS": {
+      "headline": "Move from gathering records to choosing the next check.",
+      "constraint": "Reconstructing one incident across systems can consume response time while important context remains missing.",
+      "change": "AI can align authorized records by identity and time, keeping unsupported conclusions and gaps visible.",
+      "human_focus": "Choose recovery actions, examine causal hypotheses and return evidence gaps to people able to fix them."
+    }
+  }
+}

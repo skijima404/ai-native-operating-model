@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Follow one change · Equipment handover</title>
+<link rel="stylesheet" href="../working-with-ai/shared.css"><link rel="stylesheet" href="journey.css">
+<header><span class="brand">AI-NATIVE SDLC</span><a href="../overview/index.html#journey">Overview</a><a href="../index.html">All roles</a></header><main><p class="eyebrow">Follow one change · Fictional equipment pilot</p>
+<h1>Can we get equipment to people sooner?</h1>
+<p class="intro">One condition stays with the work all the way through. Emergency access must stay fast.</p>
+<div class="layout"><div class="map"><div class="row"><small>People &amp; handoffs</small><button id="all" aria-pressed="false">Show full route</button></div>
+<div class="diagram" tabindex="0" role="region" aria-label="Handoff map. Scroll horizontally on small screens."><svg viewBox="0 0 610 418" role="img" aria-labelledby="description"><title id="description"></title><defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#b05227"/></marker></defs><g id="lines"></g><g id="roles"></g><g id="center"></g></svg></div>
+<p class="legend"><b>● Passing on</b> &nbsp; <em>→ Taking it forward</em> &nbsp; · &nbsp; Dotted lines show earlier handoffs</p></div>
+<article aria-live="polite"><div class="tag" id="phase"></div><h2 id="headline"></h2><p id="decision"></p>
+<div class="numbers" hidden id="results"><div>Overall median<b>45 → 18 min</b></div><div>Night emergencies<b>15 → 26 min</b></div></div>
+<div class="ticket"><small id="fromto"></small><strong id="item"></strong><p id="handoff"></p></div>
+<div class="ai"><small>How AI helps</small><p id="support"></p></div></article></div>
+<nav class="controls" aria-label="Story controls"><button id="prev">← Previous</button><div class="steps" id="steps"></div><button id="next">Next →</button></nav>
+<details><summary>Trace the handoffs</summary><ol id="history"></ol></details>
+<p class="quiet">Fictional figures and decisions · Work can overlap · Arrow keys also work</p></main><footer><a href="../overview/index.html#journey">← Back to Overview</a><a href="../index.html#phase-heading">Explore the roles</a><a href="README.md">Sources &amp; scope</a></footer>
+<script>
+const people=[['Business Owner',102,52],['Product Owner',305,52],['Field staff',508,52],['Architecture',508,207],['Security',508,362],['Development',305,362],['Operations',102,362],['Platform',102,207]];
+// Each row describes a handoff and the decision that gives it meaning.
+const scenes=[
+[0,1,'Frame','Start with the wait.','A returned device sits idle while the next user waits. The Business Owner asks the PO to shorten the time to handover.','Outcome + limit','Measure the wait all the way to pickup. Track urgent requests separately.','Find existing records that could show where people wait.'],
+[1,2,'Discover','A checkout with no booking.','The PO could ask for a faster notification. First, the team needs to understand why a device marked free was collected by someone else.','A question for the shift','Walk us through this checkout. What happened before it entered the register?','Match the device and shift across records. Suggest who might explain the gap.'],
+[2,1,'Agree','“We hold it by phone.”','Night staff try the proposed alert. It says “Ready” while an urgent phone reservation is still missing from the register.','A rule tested together','When availability is uncertain, hold the alert until a person confirms it.','Revise the prototype during the conversation and draft the acceptance example.'],
+[1,3,'Design','What can we reuse?','The PO brings the exception to the architects. They find a shared notification service, but it cannot decide whether the equipment is free.','A design question','Keep the decision in the product. Can a correction follow the original decision across a shift change?','Find the service owner, usage conditions and the reason for linking decision IDs.'],
+[3,4,'Review','The original recipient has gone home.','The architect asks Security to challenge the design. A correction sent to the original recipient could miss the person now handing over the device.','A risk to examine','Who can see the latest decision? What happens if the current shift cannot confirm it?','Compare the human draft with relevant failure scenarios and identify missing evidence.'],
+[4,5,'Build & verify','Make the exception testable.','Security and the architect agree with field staff on a check before release of the equipment. The check itself might add delay.','Acceptance + evidence','Test a shift change during a correction. Record the request, the decision and the actual pickup time.','Draft test cases from the exception and flag missing event links for review.'],
+[5,6,'Pilot','Follow one shift in use.','The rollout owner authorizes a limited trial. Development hands Operations the event definitions and a recovery plan.','A bounded trial','Watch both overall handover and urgent night requests. Flag gaps in the timestamps.','Join authorized records by decision ID and keep missing times visible.'],
+[6,1,'Learn','The headline hides a longer wait.','The overall median improves in this fictional trial. Night emergencies take longer. The figures alone cannot explain why.','Evidence + an open question','The PO proposes holding expansion. Check record completeness and ask night staff where the wait moved.','Compare the overall outcome with the protected group. Separate the signal from possible causes.'],
+[1,2,'Reopen discovery','Back to the night shift.','The rollout owner holds expansion. The PO returns with a different question about the handover.','A revised inquiry','When a phone hold is unclear, who can confirm it at night? How long does that step take?','Lay out comparable cases and missing timestamps for staff to check.'],
+[6,7,'Shared learning','What can the next team inherit?','In parallel, Operations brings the missing evidence to Platform. Product teams own phone-request capture. Platform can help link events across services.','A reusable improvement','Try a shared example that links corrections to decisions. Keep the night-shift rule with the product.','Group similar requests and draft an example for the platform owner to verify.'],
+[7,3,'Update guidance','The next design starts with more.','Platform and Architecture agree to add the verified example to shared guidance. The business question stays open with the PO.','Updated guidance','Future design reviews can ask for linked decision and correction records before a trial starts.','Retrieve the reviewed example and its conditions when another team asks about notifications.']
+];
+const el=id=>document.getElementById(id);
+let current=0,full=false;
+function path(a,b){
+ const [,x,y]=people[a],[,u,v]=people[b];
+ if(a===1&&b===3)return 'M387 65 Q490 74 504 172';
+ if(a===6&&b===1)return 'M184 360 Q198 100 262 86';
+ if(a===7&&b===3)return 'M184 207 C200 95 410 95 426 207';
+ if(a===2&&b===1)return 'M426 68 L387 68';
+ const dx=u-x,dy=v-y,k=1/Math.max(Math.abs(dx)/82,Math.abs(dy)/34);
+ return 'M'+(x+k*dx)+' '+(y+k*dy)+' L'+(u-k*dx)+' '+(v-k*dy)
+}
+function show(n){
+ current=Math.min(scenes.length-1,Math.max(0,n));
+ const [a,b,phase,title,decision,item,handoff,support]=scenes[current];
+ const pair=people[a][0]+' → '+people[b][0];
+ for(const [id,value] of Object.entries({phase:(current+1)+' / '+scenes.length+' · '+phase,headline:title,decision,item,handoff,support,fromto:pair,description:pair+' · '+item}))el(id).textContent=value;
+ el('results').hidden=current!==7;el('prev').disabled=!current;el('next').textContent=current===scenes.length-1?'Replay ↻':'Next →';
+ el('lines').innerHTML=scenes.map(([i,j],k)=>k===current||(!full&&k>current)?'':'<path d="'+path(i,j)+'" stroke="'+(k<current?'#87ac98':'#bbc8ca')+'" stroke-width="2" stroke-dasharray="'+(k<current?'4 5':'2 7')+'"/>').join('')+'<path d="'+path(a,b)+'" stroke="#b05227" stroke-width="4" marker-end="url(#arrow)"/>';
+ el('roles').innerHTML=people.map(([name,x,y],i)=>'<g transform="translate('+x+' '+y+')"><rect x="-81" y="-32" width="162" height="64" rx="15" fill="'+(i===a?'#17664c':i===b?'#ffebd6':'#fff')+'" stroke="'+(i===b?'#b05227':'#b3cbbb')+'"/><text y="5" text-anchor="middle" font-size="16" font-weight="600" fill="'+(i===a?'white':'#173d33')+'">'+name+'</text></g>').join('');
+ el('center').innerHTML='<g transform="translate(305 207)"><circle r="72" fill="#f9fcf7" stroke="#c0dac8"/><text y="-12" text-anchor="middle" font-size="13" fill="#55786b">STEP '+(current+1)+'</text><text y="14" text-anchor="middle" font-size="13" font-weight="bold" fill="#17664c">'+phase+'</text></g>';
+ [...el('steps').children].forEach((button,i)=>{button.className=i<current?'past':'';if(i===current)button.setAttribute('aria-current','step');else button.removeAttribute('aria-current')});
+}
+scenes.forEach(([a,b,phase,title,d,item],i)=>{
+ const button=document.createElement('button');button.textContent=i+1;button.title=title;button.setAttribute('aria-label',(i+1)+' '+title);button.onclick=()=>show(i);el('steps').append(button);
+ const li=document.createElement('li'),link=document.createElement('button');link.textContent=people[a][0]+' → '+people[b][0]+' · '+item;link.onclick=()=>{show(i);button.focus()};li.append(link);el('history').append(li)
+});
+el('next').onclick=()=>show((current+1)%scenes.length);el('prev').onclick=()=>show(current-1);
+el('all').onclick=()=>{full=!full;el('all').setAttribute('aria-pressed',String(full));el('all').textContent=full?'Show progress':'Show full route';show(current)};
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||e.target.classList?.contains('diagram'))return;if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}});
+show(0)
+</script></html>

@@ -1,0 +1,330 @@
+{
+  "status": "presentation-draft",
+  "basis": "Editorial condensation of repository role proposals; not universal job definitions or a RACI.",
+  "roles": {
+    "PO": {
+      "framing": "Feature definition serves a larger mission: decide what to create or change to produce a meaningful business outcome.",
+      "missions": [
+        {
+          "id": "MISSION-po-1",
+          "title": "Choose the change worth making",
+          "description": "Decide whose work should improve and which outcome is worth pursuing."
+        },
+        {
+          "id": "MISSION-po-2",
+          "title": "Choose what to build or try",
+          "description": "Use alternatives and concrete examples to agree on a promising change. An operating change may be enough."
+        },
+        {
+          "id": "MISSION-po-3",
+          "title": "Follow through to the outcome",
+          "description": "Check what changed in use, including side effects, and decide what to learn or change next."
+        }
+      ],
+      "sources": [
+        {
+          "id": "RN-20261213-214653-role-missions",
+          "path": "01_working/raw-notes/RN-20261213-214653-role-missions.md"
+        },
+        {
+          "id": "OBS-20261213-145610-po-connected-flow",
+          "path": "02_analysis/observations/OBS-20261213-145610-po-connected-flow.md"
+        }
+      ]
+    },
+    "BO": {
+      "framing": "Funding and approval express a choice about which business change deserves commitment.",
+      "missions": [
+        {
+          "id": "MISSION-bo-1",
+          "title": "Set the outcome and boundaries",
+          "description": "Make the intended business change and what must be protected clear."
+        },
+        {
+          "id": "MISSION-bo-2",
+          "title": "Commit to a worthwhile next step",
+          "description": "Choose the scope and tradeoffs the organization is prepared to pursue."
+        },
+        {
+          "id": "MISSION-bo-3",
+          "title": "Reconsider the commitment",
+          "description": "Use outcome evidence to continue, redirect or stop, rather than treating the initial approval as permanent."
+        }
+      ],
+      "sources": [
+        {
+          "id": "RN-20261213-142434-po-value-stream-boundary",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-value-stream-boundary.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-alternative-improvement-mechanisms",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-alternative-improvement-mechanisms.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-value-hypothesis-guardrails",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-value-hypothesis-guardrails.md"
+        }
+      ]
+    },
+    "VA": {
+      "framing": "Help people turn a shared purpose into a change they can try and learn from.",
+      "missions": [
+        {
+          "id": "MISSION-va-1",
+          "title": "Share the purpose of change",
+          "description": "Help people clarify what should improve and why it matters."
+        },
+        {
+          "id": "MISSION-va-2",
+          "title": "Connect the people needed",
+          "description": "Bring field knowledge, decision makers and specialists into the conversation."
+        },
+        {
+          "id": "MISSION-va-3",
+          "title": "Support trials and learning",
+          "description": "Make obstacles and differing views visible, and help people take the next informed step."
+        }
+      ],
+      "sources": [
+        {
+          "id": "RN-20261213-140220-role-handoffs",
+          "path": "01_working/raw-notes/RN-20261213-140220-role-handoffs.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-missing-participants-and-evidence",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-missing-participants-and-evidence.md"
+        }
+      ]
+    },
+    "FIELD": {
+      "framing": "Trying a screen is one way to discover whether the proposed work will actually serve people.",
+      "missions": [
+        {
+          "id": "MISSION-field-1",
+          "title": "Make real work visible",
+          "description": "Bring tacit practices, exceptions and handovers into the shared picture."
+        },
+        {
+          "id": "MISSION-field-2",
+          "title": "Test the change in context",
+          "description": "Try the proposed behavior, including the awkward moments that a normal-path demo can miss."
+        },
+        {
+          "id": "MISSION-field-3",
+          "title": "Show what changed in use",
+          "description": "Return the effects on waiting, workload and practical usability to the next decision."
+        }
+      ],
+      "sources": [
+        {
+          "id": "RN-20261213-142434-po-po-development-handoff",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-po-development-handoff.md"
+        },
+        {
+          "id": "RN-20261213-140220-disposable-implementation",
+          "path": "01_working/raw-notes/RN-20261213-140220-disposable-implementation.md"
+        }
+      ]
+    },
+    "EA": {
+      "framing": "Architectural reviews serve a direction: help the organization make coherent changes toward its intended future.",
+      "missions": [
+        {
+          "id": "MISSION-ea-1",
+          "title": "Keep architectural intent useful",
+          "description": "Evolve the desired direction and the distinct guidance needed to make decisions under current constraints."
+        },
+        {
+          "id": "MISSION-ea-2",
+          "title": "Guide consequential design choices",
+          "description": "Use AI-EA for routine guidance and focus human expertise on high-risk assumptions and intent changes."
+        },
+        {
+          "id": "MISSION-ea-3",
+          "title": "Turn learning into reusable direction",
+          "description": "Bring recurring findings into guidance and work with Platform to make justified defaults usable."
+        }
+      ],
+      "sources": [
+        {
+          "id": "HYP-20261213-150646-ea-alongside-po",
+          "path": "02_analysis/hypothesis-episodes/HYP-20261213-150646-ea-alongside-po.md"
+        },
+        {
+          "id": "RN-20261213-150646-ea-assumptions-and-evidence",
+          "path": "01_working/raw-notes/RN-20261213-150646-ea-assumptions-and-evidence.md"
+        },
+        {
+          "id": "RN-20261213-140220-risk-led-review-scope",
+          "path": "01_working/raw-notes/RN-20261213-140220-risk-led-review-scope.md"
+        }
+      ]
+    },
+    "SA": {
+      "framing": "A system design connects a business intention to behavior that can be built, changed and operated.",
+      "missions": [
+        {
+          "id": "MISSION-sa-1",
+          "title": "Make the intended change feasible",
+          "description": "Balance structure, quality requirements and real constraints with the people affected by them."
+        },
+        {
+          "id": "MISSION-sa-2",
+          "title": "Make assumptions testable",
+          "description": "Name the evidence needed to verify the design, distinguish failures and support recovery."
+        },
+        {
+          "id": "MISSION-sa-3",
+          "title": "Keep implementation and intent aligned",
+          "description": "Revisit structural decisions as the system changes and route changed assumptions to the right people."
+        }
+      ],
+      "sources": [
+        {
+          "id": "RN-20261213-140220-investigability-by-design",
+          "path": "01_working/raw-notes/RN-20261213-140220-investigability-by-design.md"
+        },
+        {
+          "id": "RN-20261213-114954-day-two",
+          "path": "01_working/raw-notes/RN-20261213-114954-day-two.md"
+        },
+        {
+          "id": "RN-20261213-163623-development-design-investigation-evidence",
+          "path": "01_working/raw-notes/RN-20261213-163623-development-design-investigation-evidence.md"
+        }
+      ]
+    },
+    "SEC": {
+      "framing": "Security analysis helps people understand exposure and act within an explicit risk decision.",
+      "missions": [
+        {
+          "id": "MISSION-sec-1",
+          "title": "Make risk understandable",
+          "description": "Security and designers examine threats, controls and the consequences that remain."
+        },
+        {
+          "id": "MISSION-sec-2",
+          "title": "Enable an informed risk decision",
+          "description": "The authorized Risk Owner judges residual exposure; specialists supply analysis and evidence."
+        },
+        {
+          "id": "MISSION-sec-3",
+          "title": "Keep protection valid as work changes",
+          "description": "Preserve the ability to recognize invalid assumptions and revisit controls and risk decisions."
+        }
+      ],
+      "sources": [
+        {
+          "id": "RN-20261213-161527-security-ai-challenge-and-human-revision",
+          "path": "01_working/raw-notes/RN-20261213-161527-security-ai-challenge-and-human-revision.md"
+        },
+        {
+          "id": "RN-20261213-161527-security-understood-risk-acceptance",
+          "path": "01_working/raw-notes/RN-20261213-161527-security-understood-risk-acceptance.md"
+        },
+        {
+          "id": "RN-20261213-161526-security-human-first-threat-model",
+          "path": "01_working/raw-notes/RN-20261213-161526-security-human-first-threat-model.md"
+        }
+      ]
+    },
+    "PLAT": {
+      "framing": "A platform makes useful ways of working accessible to developers and agents across initiatives.",
+      "missions": [
+        {
+          "id": "MISSION-plat-1",
+          "title": "Make the intended path usable",
+          "description": "Combine architectural intent with developer, security and operational needs in discoverable capabilities."
+        },
+        {
+          "id": "MISSION-plat-2",
+          "title": "Make shared contracts dependable",
+          "description": "Provide reusable defaults, traceable context and enforced constraints while keeping product decisions with the product."
+        },
+        {
+          "id": "MISSION-plat-3",
+          "title": "Improve the path across consumers",
+          "description": "Learn from friction and evidence gaps, and account for existing versions, adoption and migration."
+        }
+      ],
+      "sources": [
+        {
+          "id": "HYP-20261213-155429-pe-intent-to-platform-flow",
+          "path": "02_analysis/hypothesis-episodes/HYP-20261213-155429-pe-intent-to-platform-flow.md"
+        },
+        {
+          "id": "RN-20261213-160232-golden-path-as-ai-guardrail",
+          "path": "01_working/raw-notes/RN-20261213-160232-golden-path-as-ai-guardrail.md"
+        }
+      ]
+    },
+    "DEV": {
+      "framing": "Implementation turns agreed intent into behavior whose readiness and effects can be examined.",
+      "missions": [
+        {
+          "id": "MISSION-dev-1",
+          "title": "Make the intended behavior real",
+          "description": "Build and revise concrete solutions while preserving purpose, exceptions and acceptance intent."
+        },
+        {
+          "id": "MISSION-dev-2",
+          "title": "Establish what is ready to proceed",
+          "description": "Connect tests and review evidence to the agreed version, scope and next action."
+        },
+        {
+          "id": "MISSION-dev-3",
+          "title": "Make change operable and learnable",
+          "description": "Deliver with evidence paths and recovery preparation, then bring findings back into implementation and tests."
+        }
+      ],
+      "sources": [
+        {
+          "id": "HYP-20261213-163624-development-delivery-flow",
+          "path": "02_analysis/hypothesis-episodes/HYP-20261213-163624-development-delivery-flow.md"
+        },
+        {
+          "id": "RN-20261213-163624-development-green-tests-and-escalation",
+          "path": "01_working/raw-notes/RN-20261213-163624-development-green-tests-and-escalation.md"
+        },
+        {
+          "id": "RN-20261213-164713-machine-readable-agreement-and-readiness",
+          "path": "01_working/raw-notes/RN-20261213-164713-machine-readable-agreement-and-readiness.md"
+        }
+      ]
+    },
+    "OPS": {
+      "framing": "Operations helps the service support real work and makes experience usable in the next design.",
+      "missions": [
+        {
+          "id": "MISSION-ops-1",
+          "title": "Support the outcome in use",
+          "description": "Read business and technical signals together and act within the applicable recovery conditions."
+        },
+        {
+          "id": "MISSION-ops-2",
+          "title": "Investigate with justified conclusions",
+          "description": "Connect context and incident-time evidence, keeping symptoms, hypotheses and confirmed findings distinct."
+        },
+        {
+          "id": "MISSION-ops-3",
+          "title": "Reduce the next operational burden",
+          "description": "Return gaps to design and Platform, including changes that eliminate recurring work before automating it."
+        }
+      ],
+      "sources": [
+        {
+          "id": "HYP-20261213-163624-ops-day2-learning-flow",
+          "path": "02_analysis/hypothesis-episodes/HYP-20261213-163624-ops-day2-learning-flow.md"
+        },
+        {
+          "id": "RN-20261213-163624-operations-claim-gate",
+          "path": "01_working/raw-notes/RN-20261213-163624-operations-claim-gate.md"
+        },
+        {
+          "id": "RN-20261213-163624-operations-recovery-and-causal-validation",
+          "path": "01_working/raw-notes/RN-20261213-163624-operations-recovery-and-causal-validation.md"
+        }
+      ]
+    }
+  }
+}

@@ -4,6 +4,58 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## By capture date
 
+- 2026-12-14 · [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
+- 2026-12-14 · [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
+- 2026-12-14 · [The author worried that the exploration felt like familiar good practice. The agreed expl…](RN-20261214-161346-constraints-change-and-human-focus.md)
+- 2026-12-14 · [The author requested implementing the remaining PO Your role in the flow picture story: 「…](RN-20261214-002527-po-role-flow-picture-story.md)
+- 2026-12-14 · [The author requested a final comparison of implemented pages and specification, updating …](RN-20261214-002107-final-implementation-spec-reconciliation.md)
+- 2026-12-14 · [The author requested adding to the Threat Modeling picture story the flow in which the As…](RN-20261214-001641-threat-story-catalog-matching.md)
+- 2026-12-14 · [The author selected Threat Modeling Assistant as the composition of review Skills and an …](RN-20261214-001508-threat-modeling-assistant-composition.md)
+- 2026-12-14 · [The author clarified that the intended durable asset is an attack-case catalog separate f…](RN-20261214-001400-attack-case-catalog-separate-from-skills.md)
+- 2026-12-14 · [The author selected Threat Modeling Assistant as the name, following discussion of an exe…](RN-20261214-001313-threat-modeling-assistant-label.md)
+- 2026-12-14 · [The author selected a cross-layer Skills & review workflows band below the enabling-asset…](RN-20261214-000928-skills-band-and-separate-failure-models.md)
+- 2026-12-14 · [The author explicitly requested reflecting the implemented What makes this possible page …](RN-20261214-000550-adopt-enabling-assets-page-spec.md)
+- 2026-12-14 · [The author selected a What makes this possible page linked from Overview. Show enabling a…](RN-20261214-000332-enabling-assets-map-and-repository-example.md)
+- 2026-12-13 · [The author selected a change-impact picture story: impact candidates spread through a dep…](RN-20261213-235759-change-impact-dependency-story.md)
+- 2026-12-13 · [The author selected WAI-08 as a new picture story in which existing capabilities assemble…](RN-20261213-235445-capability-composition-and-incident-timeline.md)
+- 2026-12-13 · [The author found the threat-model story too focused on business risks of the use case and…](RN-20261213-235152-threat-model-technical-risk-emphasis.md)
+- 2026-12-13 · [The author authorized the proposed six-frame Threat Modeling picture story with Security …](RN-20261213-234739-select-threat-modeling-picture-story.md)
+- 2026-12-13 · [The author proposed Threat Modeling as a visually distinct interaction story: AI expands …](RN-20261213-234653-threat-modeling-broader-risk-visualization.md)
+- 2026-12-13 · [The author selected WAI-05 for PO and Change Agent, WAI-07 for PO and Field staff using t…](RN-20261213-234156-complete-role-interactions-and-unify-po-format.md)
+- 2026-12-13 · [The author selected three more shared Working with AI picture stories: WAI-12 intent and …](RN-20261213-233108-shared-drift-incident-outcome-stories.md)
+- 2026-12-13 · [The author selected WAI-01 and WAI-02 as the next picture-story prototypes, with a common…](RN-20261213-231940-shared-architecture-ai-stories.md)
+- 2026-12-13 · [After reviewing the twenty AI-interaction candidates and role-specific intended benefits,…](RN-20261213-231349-ai-benefit-inventory-review.md)
+- 2026-12-13 · [The author further clarified candidate 7: 「AIを仕事上に取り込むと言ったときに、そのAIツールは多分見たことも聞いたこともないものなん…](RN-20261213-231348-unfamiliar-ai-tool-prototype-clarification.md)
+- 2026-12-13 · [The author accepted the proposed refinement of AI interaction candidate 6 with 「ではそれで！」. …](RN-20261213-231128-reasoning-challenge-wording-selection.md)
+- 2026-12-13 · [The author refined AI interaction candidate 7, conversational prototype generation and re…](RN-20261213-231128-prototype-makes-unfamiliar-change-concrete.md)
+- 2026-12-13 · [The author refined AI interaction candidate 6, plan/value-hypothesis stress testing. Orig…](RN-20261213-230751-plan-reasoning-validity-benefit.md)
+- 2026-12-13 · [The author clarified the benefit of the AI use case that compares a design with architect…](RN-20261213-230159-self-service-architecture-review-benefit.md)
+- 2026-12-13 · [The author requested non-PO Working with AI stories centered on each role’s Benefit. EA c…](RN-20261213-225938-ea-self-service-benefit.md)
+- 2026-12-13 · [The author contrasted the system architect perspective on the same knowledge capability: …](RN-20261213-225938-architect-on-demand-intent-benefit.md)
+- 2026-12-13 · [The author requested implementing ART-explanation-and-page-structure. Apply the three-par…](RN-20261213-225650-implement-page-structure.md)
+- 2026-12-13 · [Top-page structure and role-specific benefits](RN-20261213-225236-presentation-top-and-role-contract.md)
+- 2026-12-13 · [Adopt the explanation and structure specification before implementation](RN-20261213-225236-presentation-spec-adoption.md)
+- 2026-12-13 · [Prefer Change Agent as the presentation label](RN-20261213-225236-change-agent-role-label.md)
+- 2026-12-13 · [Separate the reader questions](RN-20261213-225235-presentation-reader-layers.md)
+- 2026-12-13 · [The author requested roughly three missions on each role page. PO clarification: 「POは例えば、…](RN-20261213-214653-role-missions.md)
+- 2026-12-13 · [The author retained the green theme and requested PO-like picture stories for other roles…](RN-20261213-213326-other-role-picture-stories.md)
+- 2026-12-13 · [The author requested Stick to Outcome as an explicit Overview theme and accepted Stay foc…](RN-20261213-212640-overview-outcome-focus.md)
+- 2026-12-13 · [The author requested one Overview page linked from the top rather than a comparison on ev…](RN-20261213-212251-overall-idea-overview.md)
+- 2026-12-13 · [The author requested saving all work from this chat under Developer/GitHub. Compared the …](RN-20261213-211600-canonical-presentation-transfer.md)
+- 2026-12-13 · [The author liked the phase/role overview but found the page too long vertically. Retain t…](RN-20261213-211432-compact-role-landing.md)
+- 2026-12-13 · [The author requested an overview above Start with your role showing which roles participa…](RN-20261213-211141-phase-role-overview.md)
+- 2026-12-13 · [The author requested that roles other than PO become accessible from the top page, with u…](RN-20261213-210718-catalog-role-navigation.md)
+- 2026-12-13 · [The author requested a repository-grounded use-case catalog organized by role before furt…](RN-20261213-210145-role-use-case-catalog.md)
+- 2026-12-13 · [The author accepted roles as the entry point and requested a PO page organized around rol…](RN-20261213-205542-role-entry-po-page.md)
+- 2026-12-13 · [After reviewing the four prototypes, the author requested their entry point: 「いいですね！これらの入…](RN-20261213-200140-exploration-entry-map.md)
+- 2026-12-13 · [The author requested a Stress Testing-style scene: 「AIが計画の矛盾や懸念を見つけて、人が話し合って次の一手を決めるシーンも作…](RN-20261213-195825-stress-testing-prototype.md)
+- 2026-12-13 · [The author requested another short visual scene like the supplied Connecting Evidence ref…](RN-20261213-195231-connecting-evidence-prototype.md)
+- 2026-12-13 · [The author clarified the Discovery narrative: sampling one rejected idea in the two human…](RN-20261213-195005-discovery-main-story-filtering.md)
+- 2026-12-13 · [The author liked the PO flipbook and requested an additional Discovery/PO illustration sh…](RN-20261213-194018-discovery-bulb-prototype.md)
+- 2026-12-13 · [The author judged the flipbook direction sufficient for now: 「もうこんなもんでいいですね！」 and request…](RN-20261213-191425-po-visible-ai-contribution.md)
+- 2026-12-13 · [After inspecting the PO prototype, the author requested a more flipbook-like presentation…](RN-20261213-191144-po-flipbook-direction.md)
+- 2026-12-13 · [The author clarified that individual AI tools are relatively easy to build; the difficult…](RN-20261213-190804-po-agreement-prototype.md)
+- 2026-12-13 · [The author selected a browser-based interactive picture story: an overview map opens shor…](RN-20261213-185635-personal-exploration-presentation.md)
 - 2026-12-13 · [Make critical failure signals visible while leaving detection design local](RN-20261213-183030-visible-failure-signals-and-local-detection-design.md)
 - 2026-12-13 · [Bound the common model without designing every organizational process](RN-20261213-182621-common-model-and-local-process-boundary.md)
 - 2026-12-13 · [EA capability develops through review practice](RN-20261213-182214-ea-capability-through-review-practice.md)
@@ -129,6 +181,14 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## architecture
 
+- [The author selected a cross-layer Skills & review workflows band below the enabling-asset…](RN-20261214-000928-skills-band-and-separate-failure-models.md)
+- [The author selected a What makes this possible page linked from Overview. Show enabling a…](RN-20261214-000332-enabling-assets-map-and-repository-example.md)
+- [The author selected a change-impact picture story: impact candidates spread through a dep…](RN-20261213-235759-change-impact-dependency-story.md)
+- [The author selected WAI-08 as a new picture story in which existing capabilities assemble…](RN-20261213-235445-capability-composition-and-incident-timeline.md)
+- [The author selected WAI-01 and WAI-02 as the next picture-story prototypes, with a common…](RN-20261213-231940-shared-architecture-ai-stories.md)
+- [The author clarified the benefit of the AI use case that compares a design with architect…](RN-20261213-230159-self-service-architecture-review-benefit.md)
+- [The author requested non-PO Working with AI stories centered on each role’s Benefit. EA c…](RN-20261213-225938-ea-self-service-benefit.md)
+- [The author contrasted the system architect perspective on the same knowledge capability: …](RN-20261213-225938-architect-on-demand-intent-benefit.md)
 - [EA capability develops through review practice](RN-20261213-182214-ea-capability-through-review-practice.md)
 - [Knowledge quality under broad AI reuse](RN-20261213-181624-knowledge-quality-and-amplified-reuse.md)
 - [Base security standards on the shared operational architecture](RN-20261213-170809-security-standards-from-shared-operating-architecture.md)
@@ -194,6 +254,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## delivery
 
+- [The author selected a change-impact picture story: impact candidates spread through a dep…](RN-20261213-235759-change-impact-dependency-story.md)
 - [Economic limits of AI-supported exploration](RN-20261213-181624-economics-of-ai-supported-exploration.md)
 - [AI coding evolution compatible with the business-value-centered PO flow](RN-20261213-174705-ai-coding-evolution-alongside-po-intent.md)
 - [Intent Driven Development traceability reference](RN-20261213-174516-intent-driven-development-traceability-reference.md)
@@ -214,6 +275,13 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## discovery
 
+- [The author further clarified candidate 7: 「AIを仕事上に取り込むと言ったときに、そのAIツールは多分見たことも聞いたこともないものなん…](RN-20261213-231348-unfamiliar-ai-tool-prototype-clarification.md)
+- [The author refined AI interaction candidate 7, conversational prototype generation and re…](RN-20261213-231128-prototype-makes-unfamiliar-change-concrete.md)
+- [The author refined AI interaction candidate 6, plan/value-hypothesis stress testing. Orig…](RN-20261213-230751-plan-reasoning-validity-benefit.md)
+- [The author requested a Stress Testing-style scene: 「AIが計画の矛盾や懸念を見つけて、人が話し合って次の一手を決めるシーンも作…](RN-20261213-195825-stress-testing-prototype.md)
+- [The author requested another short visual scene like the supplied Connecting Evidence ref…](RN-20261213-195231-connecting-evidence-prototype.md)
+- [The author clarified the Discovery narrative: sampling one rejected idea in the two human…](RN-20261213-195005-discovery-main-story-filtering.md)
+- [The author liked the PO flipbook and requested an additional Discovery/PO illustration sh…](RN-20261213-194018-discovery-bulb-prototype.md)
 - [Clarify the future operating manual and KPIs, then use AI Persona Tests early](RN-20261213-165115-future-operating-manual-kpis-and-persona-tests.md)
 - [Suggest data combinations from an inventory need without assigning all ownership to EA](RN-20261213-153330-inventory-data-suggestions-and-ownership-boundary.md)
 - [PO Analysis review and EA walkthrough scope](RN-20261213-150646-po-review-and-ea-walkthrough.md)
@@ -265,6 +333,18 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## intent
 
+- [The author requested implementing the remaining PO Your role in the flow picture story: 「…](RN-20261214-002527-po-role-flow-picture-story.md)
+- [After reviewing the twenty AI-interaction candidates and role-specific intended benefits,…](RN-20261213-231349-ai-benefit-inventory-review.md)
+- [The author accepted the proposed refinement of AI interaction candidate 6 with 「ではそれで！」. …](RN-20261213-231128-reasoning-challenge-wording-selection.md)
+- [The author refined AI interaction candidate 6, plan/value-hypothesis stress testing. Orig…](RN-20261213-230751-plan-reasoning-validity-benefit.md)
+- [The author contrasted the system architect perspective on the same knowledge capability: …](RN-20261213-225938-architect-on-demand-intent-benefit.md)
+- [Top-page structure and role-specific benefits](RN-20261213-225236-presentation-top-and-role-contract.md)
+- [Adopt the explanation and structure specification before implementation](RN-20261213-225236-presentation-spec-adoption.md)
+- [The author requested roughly three missions on each role page. PO clarification: 「POは例えば、…](RN-20261213-214653-role-missions.md)
+- [The author requested Stick to Outcome as an explicit Overview theme and accepted Stay foc…](RN-20261213-212640-overview-outcome-focus.md)
+- [The author requested a repository-grounded use-case catalog organized by role before furt…](RN-20261213-210145-role-use-case-catalog.md)
+- [The author clarified that individual AI tools are relatively easy to build; the difficult…](RN-20261213-190804-po-agreement-prototype.md)
+- [The author selected a browser-based interactive picture story: an overview map opens shor…](RN-20261213-185635-personal-exploration-presentation.md)
 - [AI coding evolution compatible with the business-value-centered PO flow](RN-20261213-174705-ai-coding-evolution-alongside-po-intent.md)
 - [Intent Driven Development traceability reference](RN-20261213-174516-intent-driven-development-traceability-reference.md)
 - [Defer the unresolved SDD integration question](RN-20261213-173926-defer-sdd-integration-question.md)
@@ -300,6 +380,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## judgment
 
+- [The author requested a Stress Testing-style scene: 「AIが計画の矛盾や懸念を見つけて、人が話し合って次の一手を決めるシーンも作…](RN-20261213-195825-stress-testing-prototype.md)
 - [EA capability develops through review practice](RN-20261213-182214-ea-capability-through-review-practice.md)
 - [Expert development under routine AI delegation](RN-20261213-181624-expert-development-under-ai-delegation.md)
 - [Make residual risk and revisit conditions understandable](RN-20261213-161527-security-understood-risk-acceptance.md)
@@ -323,6 +404,12 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## knowledge
 
+- [The author requested adding to the Threat Modeling picture story the flow in which the As…](RN-20261214-001641-threat-story-catalog-matching.md)
+- [The author selected Threat Modeling Assistant as the composition of review Skills and an …](RN-20261214-001508-threat-modeling-assistant-composition.md)
+- [The author clarified that the intended durable asset is an attack-case catalog separate f…](RN-20261214-001400-attack-case-catalog-separate-from-skills.md)
+- [The author selected a cross-layer Skills & review workflows band below the enabling-asset…](RN-20261214-000928-skills-band-and-separate-failure-models.md)
+- [The author explicitly requested reflecting the implemented What makes this possible page …](RN-20261214-000550-adopt-enabling-assets-page-spec.md)
+- [The author selected a What makes this possible page linked from Overview. Show enabling a…](RN-20261214-000332-enabling-assets-map-and-repository-example.md)
 - [Make critical failure signals visible while leaving detection design local](RN-20261213-183030-visible-failure-signals-and-local-detection-design.md)
 - [Knowledge quality under broad AI reuse](RN-20261213-181624-knowledge-quality-and-amplified-reuse.md)
 - [Inspected reference for evidence-grounded platform investigation](RN-20261213-170010-kubecon-platform-agent-reference-inspection.md)
@@ -350,6 +437,9 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## learning
 
+- [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
+- [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
+- [The author selected three more shared Working with AI picture stories: WAI-12 intent and …](RN-20261213-233108-shared-drift-incident-outcome-stories.md)
 - [Bound the common model without designing every organizational process](RN-20261213-182621-common-model-and-local-process-boundary.md)
 - [EA capability develops through review practice](RN-20261213-182214-ea-capability-through-review-practice.md)
 - [Where to reinvest capacity enabled by AI](RN-20261213-181624-reinvesting-ai-enabled-capacity.md)
@@ -420,6 +510,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## operations
 
+- [The author selected WAI-08 as a new picture story in which existing capabilities assemble…](RN-20261213-235445-capability-composition-and-incident-timeline.md)
 - [Base security standards on the shared operational architecture](RN-20261213-170809-security-standards-from-shared-operating-architecture.md)
 - [Use EA and PE to converge operational workflows on the shared investigation approach](RN-20261213-170417-ea-pe-convergence-of-operational-workflows.md)
 - [Inspected reference for evidence-grounded platform investigation](RN-20261213-170010-kubecon-platform-agent-reference-inspection.md)
@@ -465,18 +556,113 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## reader-experience
 
+- [The author worried that the exploration felt like familiar good practice. The agreed expl…](RN-20261214-161346-constraints-change-and-human-focus.md)
+- [Separate the reader questions](RN-20261213-225235-presentation-reader-layers.md)
+- [The author requested one Overview page linked from the top rather than a comparison on ev…](RN-20261213-212251-overall-idea-overview.md)
+- [The author liked the phase/role overview but found the page too long vertically. Retain t…](RN-20261213-211432-compact-role-landing.md)
+- [The author accepted roles as the entry point and requested a PO page organized around rol…](RN-20261213-205542-role-entry-po-page.md)
+- [After reviewing the four prototypes, the author requested their entry point: 「いいですね！これらの入…](RN-20261213-200140-exploration-entry-map.md)
+- [After inspecting the PO prototype, the author requested a more flipbook-like presentation…](RN-20261213-191144-po-flipbook-direction.md)
+- [The author selected a browser-based interactive picture story: an overview map opens shor…](RN-20261213-185635-personal-exploration-presentation.md)
 - [Recognizing understanding and choosing a representation](RN-20261213-140220-handoff-reader-experience.md)
 - [When does the reader start talking about their own organization?](RN-20261213-114954-reader-experience.md)
 
 ## representation
 
+- [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
+- [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
+- [The author worried that the exploration felt like familiar good practice. The agreed expl…](RN-20261214-161346-constraints-change-and-human-focus.md)
+- [The author requested implementing the remaining PO Your role in the flow picture story: 「…](RN-20261214-002527-po-role-flow-picture-story.md)
+- [The author requested a final comparison of implemented pages and specification, updating …](RN-20261214-002107-final-implementation-spec-reconciliation.md)
+- [The author requested adding to the Threat Modeling picture story the flow in which the As…](RN-20261214-001641-threat-story-catalog-matching.md)
+- [The author selected Threat Modeling Assistant as the composition of review Skills and an …](RN-20261214-001508-threat-modeling-assistant-composition.md)
+- [The author clarified that the intended durable asset is an attack-case catalog separate f…](RN-20261214-001400-attack-case-catalog-separate-from-skills.md)
+- [The author selected Threat Modeling Assistant as the name, following discussion of an exe…](RN-20261214-001313-threat-modeling-assistant-label.md)
+- [The author selected a cross-layer Skills & review workflows band below the enabling-asset…](RN-20261214-000928-skills-band-and-separate-failure-models.md)
+- [The author explicitly requested reflecting the implemented What makes this possible page …](RN-20261214-000550-adopt-enabling-assets-page-spec.md)
+- [The author selected a What makes this possible page linked from Overview. Show enabling a…](RN-20261214-000332-enabling-assets-map-and-repository-example.md)
+- [The author selected a change-impact picture story: impact candidates spread through a dep…](RN-20261213-235759-change-impact-dependency-story.md)
+- [The author selected WAI-08 as a new picture story in which existing capabilities assemble…](RN-20261213-235445-capability-composition-and-incident-timeline.md)
+- [The author found the threat-model story too focused on business risks of the use case and…](RN-20261213-235152-threat-model-technical-risk-emphasis.md)
+- [The author authorized the proposed six-frame Threat Modeling picture story with Security …](RN-20261213-234739-select-threat-modeling-picture-story.md)
+- [The author proposed Threat Modeling as a visually distinct interaction story: AI expands …](RN-20261213-234653-threat-modeling-broader-risk-visualization.md)
+- [The author selected WAI-05 for PO and Change Agent, WAI-07 for PO and Field staff using t…](RN-20261213-234156-complete-role-interactions-and-unify-po-format.md)
+- [The author selected three more shared Working with AI picture stories: WAI-12 intent and …](RN-20261213-233108-shared-drift-incident-outcome-stories.md)
+- [The author selected WAI-01 and WAI-02 as the next picture-story prototypes, with a common…](RN-20261213-231940-shared-architecture-ai-stories.md)
+- [After reviewing the twenty AI-interaction candidates and role-specific intended benefits,…](RN-20261213-231349-ai-benefit-inventory-review.md)
+- [The author further clarified candidate 7: 「AIを仕事上に取り込むと言ったときに、そのAIツールは多分見たことも聞いたこともないものなん…](RN-20261213-231348-unfamiliar-ai-tool-prototype-clarification.md)
+- [The author accepted the proposed refinement of AI interaction candidate 6 with 「ではそれで！」. …](RN-20261213-231128-reasoning-challenge-wording-selection.md)
+- [The author refined AI interaction candidate 7, conversational prototype generation and re…](RN-20261213-231128-prototype-makes-unfamiliar-change-concrete.md)
+- [The author refined AI interaction candidate 6, plan/value-hypothesis stress testing. Orig…](RN-20261213-230751-plan-reasoning-validity-benefit.md)
+- [The author clarified the benefit of the AI use case that compares a design with architect…](RN-20261213-230159-self-service-architecture-review-benefit.md)
+- [The author requested non-PO Working with AI stories centered on each role’s Benefit. EA c…](RN-20261213-225938-ea-self-service-benefit.md)
+- [The author contrasted the system architect perspective on the same knowledge capability: …](RN-20261213-225938-architect-on-demand-intent-benefit.md)
+- [The author requested implementing ART-explanation-and-page-structure. Apply the three-par…](RN-20261213-225650-implement-page-structure.md)
+- [Top-page structure and role-specific benefits](RN-20261213-225236-presentation-top-and-role-contract.md)
+- [Adopt the explanation and structure specification before implementation](RN-20261213-225236-presentation-spec-adoption.md)
+- [Prefer Change Agent as the presentation label](RN-20261213-225236-change-agent-role-label.md)
+- [Separate the reader questions](RN-20261213-225235-presentation-reader-layers.md)
+- [The author requested roughly three missions on each role page. PO clarification: 「POは例えば、…](RN-20261213-214653-role-missions.md)
+- [The author retained the green theme and requested PO-like picture stories for other roles…](RN-20261213-213326-other-role-picture-stories.md)
+- [The author requested Stick to Outcome as an explicit Overview theme and accepted Stay foc…](RN-20261213-212640-overview-outcome-focus.md)
+- [The author requested one Overview page linked from the top rather than a comparison on ev…](RN-20261213-212251-overall-idea-overview.md)
+- [The author requested saving all work from this chat under Developer/GitHub. Compared the …](RN-20261213-211600-canonical-presentation-transfer.md)
+- [The author liked the phase/role overview but found the page too long vertically. Retain t…](RN-20261213-211432-compact-role-landing.md)
+- [The author requested an overview above Start with your role showing which roles participa…](RN-20261213-211141-phase-role-overview.md)
+- [The author requested that roles other than PO become accessible from the top page, with u…](RN-20261213-210718-catalog-role-navigation.md)
+- [The author requested a repository-grounded use-case catalog organized by role before furt…](RN-20261213-210145-role-use-case-catalog.md)
+- [The author accepted roles as the entry point and requested a PO page organized around rol…](RN-20261213-205542-role-entry-po-page.md)
+- [After reviewing the four prototypes, the author requested their entry point: 「いいですね！これらの入…](RN-20261213-200140-exploration-entry-map.md)
+- [The author requested a Stress Testing-style scene: 「AIが計画の矛盾や懸念を見つけて、人が話し合って次の一手を決めるシーンも作…](RN-20261213-195825-stress-testing-prototype.md)
+- [The author requested another short visual scene like the supplied Connecting Evidence ref…](RN-20261213-195231-connecting-evidence-prototype.md)
+- [The author clarified the Discovery narrative: sampling one rejected idea in the two human…](RN-20261213-195005-discovery-main-story-filtering.md)
+- [The author liked the PO flipbook and requested an additional Discovery/PO illustration sh…](RN-20261213-194018-discovery-bulb-prototype.md)
+- [The author judged the flipbook direction sufficient for now: 「もうこんなもんでいいですね！」 and request…](RN-20261213-191425-po-visible-ai-contribution.md)
+- [After inspecting the PO prototype, the author requested a more flipbook-like presentation…](RN-20261213-191144-po-flipbook-direction.md)
+- [The author clarified that individual AI tools are relatively easy to build; the difficult…](RN-20261213-190804-po-agreement-prototype.md)
+- [The author selected a browser-based interactive picture story: an overview map opens shor…](RN-20261213-185635-personal-exploration-presentation.md)
 - [Recognizing understanding and choosing a representation](RN-20261213-140220-handoff-reader-experience.md)
 - [Making the model visible](RN-20261213-114954-representation.md)
 - [When does the reader start talking about their own organization?](RN-20261213-114954-reader-experience.md)
 - [Keep the selected storyline independent of how we play it. The same content may become sl…](RN-20261213-114954-playback.md)
 
+## requirements
+
+- [The author requested a final comparison of implemented pages and specification, updating …](RN-20261214-002107-final-implementation-spec-reconciliation.md)
+
+## risk
+
+- [The author found the threat-model story too focused on business risks of the use case and…](RN-20261213-235152-threat-model-technical-risk-emphasis.md)
+- [The author authorized the proposed six-frame Threat Modeling picture story with Security …](RN-20261213-234739-select-threat-modeling-picture-story.md)
+- [The author proposed Threat Modeling as a visually distinct interaction story: AI expands …](RN-20261213-234653-threat-modeling-broader-risk-visualization.md)
+
 ## roles
 
+- [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
+- [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
+- [The author worried that the exploration felt like familiar good practice. The agreed expl…](RN-20261214-161346-constraints-change-and-human-focus.md)
+- [The author requested implementing the remaining PO Your role in the flow picture story: 「…](RN-20261214-002527-po-role-flow-picture-story.md)
+- [The author selected WAI-05 for PO and Change Agent, WAI-07 for PO and Field staff using t…](RN-20261213-234156-complete-role-interactions-and-unify-po-format.md)
+- [The author selected three more shared Working with AI picture stories: WAI-12 intent and …](RN-20261213-233108-shared-drift-incident-outcome-stories.md)
+- [The author selected WAI-01 and WAI-02 as the next picture-story prototypes, with a common…](RN-20261213-231940-shared-architecture-ai-stories.md)
+- [After reviewing the twenty AI-interaction candidates and role-specific intended benefits,…](RN-20261213-231349-ai-benefit-inventory-review.md)
+- [The author further clarified candidate 7: 「AIを仕事上に取り込むと言ったときに、そのAIツールは多分見たことも聞いたこともないものなん…](RN-20261213-231348-unfamiliar-ai-tool-prototype-clarification.md)
+- [The author refined AI interaction candidate 7, conversational prototype generation and re…](RN-20261213-231128-prototype-makes-unfamiliar-change-concrete.md)
+- [The author clarified the benefit of the AI use case that compares a design with architect…](RN-20261213-230159-self-service-architecture-review-benefit.md)
+- [The author requested non-PO Working with AI stories centered on each role’s Benefit. EA c…](RN-20261213-225938-ea-self-service-benefit.md)
+- [The author requested implementing ART-explanation-and-page-structure. Apply the three-par…](RN-20261213-225650-implement-page-structure.md)
+- [Top-page structure and role-specific benefits](RN-20261213-225236-presentation-top-and-role-contract.md)
+- [Prefer Change Agent as the presentation label](RN-20261213-225236-change-agent-role-label.md)
+- [Separate the reader questions](RN-20261213-225235-presentation-reader-layers.md)
+- [The author requested roughly three missions on each role page. PO clarification: 「POは例えば、…](RN-20261213-214653-role-missions.md)
+- [The author retained the green theme and requested PO-like picture stories for other roles…](RN-20261213-213326-other-role-picture-stories.md)
+- [The author requested an overview above Start with your role showing which roles participa…](RN-20261213-211141-phase-role-overview.md)
+- [The author requested that roles other than PO become accessible from the top page, with u…](RN-20261213-210718-catalog-role-navigation.md)
+- [The author requested a repository-grounded use-case catalog organized by role before furt…](RN-20261213-210145-role-use-case-catalog.md)
+- [The author accepted roles as the entry point and requested a PO page organized around rol…](RN-20261213-205542-role-entry-po-page.md)
+- [The author requested another short visual scene like the supplied Connecting Evidence ref…](RN-20261213-195231-connecting-evidence-prototype.md)
+- [The author judged the flipbook direction sufficient for now: 「もうこんなもんでいいですね！」 and request…](RN-20261213-191425-po-visible-ai-contribution.md)
+- [The author clarified that individual AI tools are relatively easy to build; the difficult…](RN-20261213-190804-po-agreement-prototype.md)
 - [Where to reinvest capacity enabled by AI](RN-20261213-181624-reinvesting-ai-enabled-capacity.md)
 - [Expert development under routine AI delegation](RN-20261213-181624-expert-development-under-ai-delegation.md)
 - [Suggest data combinations from an inventory need without assigning all ownership to EA](RN-20261213-153330-inventory-data-suggestions-and-ownership-boundary.md)
@@ -511,6 +697,11 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## security
 
+- [The author requested adding to the Threat Modeling picture story the flow in which the As…](RN-20261214-001641-threat-story-catalog-matching.md)
+- [The author selected Threat Modeling Assistant as the composition of review Skills and an …](RN-20261214-001508-threat-modeling-assistant-composition.md)
+- [The author clarified that the intended durable asset is an attack-case catalog separate f…](RN-20261214-001400-attack-case-catalog-separate-from-skills.md)
+- [The author selected Threat Modeling Assistant as the name, following discussion of an exe…](RN-20261214-001313-threat-modeling-assistant-label.md)
+- [The author selected a cross-layer Skills & review workflows band below the enabling-asset…](RN-20261214-000928-skills-band-and-separate-failure-models.md)
 - [Base security standards on the shared operational architecture](RN-20261213-170809-security-standards-from-shared-operating-architecture.md)
 - [Separate Security review knowledge and design guidance under shared architectural intent](RN-20261213-161954-security-review-design-and-shared-vision.md)
 - [Make residual risk and revisit conditions understandable](RN-20261213-161527-security-understood-risk-acceptance.md)
@@ -525,6 +716,8 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## selection
 
+- [The author clarified the Discovery narrative: sampling one rejected idea in the two human…](RN-20261213-195005-discovery-main-story-filtering.md)
+- [The author liked the PO flipbook and requested an additional Discovery/PO illustration sh…](RN-20261213-194018-discovery-bulb-prototype.md)
 - [Effective-experiment proportion and exploration breadth](RN-20261213-181624-experiment-ratio-and-exploration-breadth.md)
 - [Economic limits of AI-supported exploration](RN-20261213-181624-economics-of-ai-supported-exploration.md)
 - [Selection and stopping across improvement initiatives](RN-20261213-181624-cross-initiative-selection-and-stopping.md)
@@ -549,6 +742,9 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## threat-modeling
 
+- [The author found the threat-model story too focused on business risks of the use case and…](RN-20261213-235152-threat-model-technical-risk-emphasis.md)
+- [The author authorized the proposed six-frame Threat Modeling picture story with Security …](RN-20261213-234739-select-threat-modeling-picture-story.md)
+- [The author proposed Threat Modeling as a visually distinct interaction story: AI expands …](RN-20261213-234653-threat-modeling-broader-risk-visualization.md)
 - [Preserve opportunities to understand risk](RN-20261213-140220-risk-understanding-practice.md)
 - [どんなに中途半端であっても、人間には初稿を出させないと多分ダメなんです。](RN-20261213-114954-rough-first-draft.md)
 - [What people still need to practice](RN-20261213-114954-judgment.md)
@@ -571,6 +767,9 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## workflow
 
+- [Adopt the explanation and structure specification before implementation](RN-20261213-225236-presentation-spec-adoption.md)
+- [The author requested saving all work from this chat under Developer/GitHub. Compared the …](RN-20261213-211600-canonical-presentation-transfer.md)
+- [The author clarified that individual AI tools are relatively easy to build; the difficult…](RN-20261213-190804-po-agreement-prototype.md)
 - [Bound the common model without designing every organizational process](RN-20261213-182621-common-model-and-local-process-boundary.md)
 - [Local entry points when organizational prerequisites are missing](RN-20261213-181624-entry-points-under-missing-prerequisites.md)
 - [Selection and stopping across improvement initiatives](RN-20261213-181624-cross-initiative-selection-and-stopping.md)

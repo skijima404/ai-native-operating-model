@@ -1,0 +1,995 @@
+{
+  "schema_version": 1,
+  "id": "CAT-role-use-cases",
+  "status": "working_inventory",
+  "date": "2026-12-13",
+  "basis_record": "OBS-20261213-210145-role-use-case-inventory",
+  "scope": "Repository-grounded candidate inventory for presentation planning; not adopted operating policy or evidence of effects.",
+  "role_assignment_basis": "Editorial navigation grouping, not a RACI or staffing decision.",
+  "roles": [
+    {
+      "id": "BO",
+      "title": "Business Owner / Decision Maker",
+      "purpose": "Set success conditions and decide whether to continue, change direction or stop."
+    },
+    {
+      "id": "VA",
+      "title": "Champion / Value Architect",
+      "purpose": "Support the purpose and convene the people needed to resolve open questions; sponsorship and facilitation may be separate roles."
+    },
+    {
+      "id": "PO",
+      "title": "Product Management / Product Owner",
+      "purpose": "Choose value hypotheses, experiments and acceptance conditions across the Value Stream."
+    },
+    {
+      "id": "FIELD",
+      "title": "Field staff / Users",
+      "purpose": "Explain actual work and exceptions, and test whether the proposed behavior works in context."
+    },
+    {
+      "id": "EA",
+      "title": "Enterprise Architect",
+      "purpose": "Connect strategic intent, feasibility, structural risks and reusable organizational decisions."
+    },
+    {
+      "id": "SA",
+      "title": "Solution / System Architect",
+      "purpose": "Keep structure, quality requirements and operability consistent."
+    },
+    {
+      "id": "SEC",
+      "title": "Security / Risk Owner",
+      "purpose": "Specialists support analysis; the authorized risk owner decides on residual exposure. These are distinct responsibilities."
+    },
+    {
+      "id": "PLAT",
+      "title": "Platform Team",
+      "purpose": "Make reusable decisions available through Golden Paths, context and enforced constraints."
+    },
+    {
+      "id": "DEV",
+      "title": "Developer / QA",
+      "purpose": "Implement and verify agreed behavior, preserve learning and provide change evidence."
+    },
+    {
+      "id": "OPS",
+      "title": "SRE / Operations",
+      "purpose": "Investigate and recover services, and return evidence and design feedback."
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "UC-001",
+      "title": "Explore more ideas and shortlist candidates",
+      "lead_role_views": [
+        "PO"
+      ],
+      "collaborating_role_views": [
+        "FIELD",
+        "DEV"
+      ],
+      "stage": "Discover",
+      "status": "visual_prototype",
+      "goal": "Use scarce human-test slots on more promising candidates.",
+      "ai_support": "Retrieve forgotten signals, expand options, run preliminary experiments and simulate persona scenarios.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Choose what to test with people; simulation is not a user observation.",
+      "handoff": "PO → field staff: shortlisted candidates, predictions and questions.",
+      "organization_question": "Who maintains personas, and who allocates real-user access?",
+      "sources": [
+        {
+          "id": "RN-20261213-143746-repository-to-human-test-flow",
+          "path": "01_working/raw-notes/RN-20261213-143746-repository-to-human-test-flow.md"
+        },
+        {
+          "id": "RN-20261213-195005-discovery-main-story-filtering",
+          "path": "01_working/raw-notes/RN-20261213-195005-discovery-main-story-filtering.md"
+        },
+        {
+          "id": "RN-20261213-194018-discovery-bulb-prototype",
+          "path": "01_working/raw-notes/RN-20261213-194018-discovery-bulb-prototype.md"
+        }
+      ],
+      "prototype": "04_representation/discovery/index.html",
+      "related_cases": [
+        "UC-002",
+        "UC-007",
+        "UC-019"
+      ]
+    },
+    {
+      "id": "UC-002",
+      "title": "Connect evidence to the people who know",
+      "lead_role_views": [
+        "PO",
+        "VA"
+      ],
+      "collaborating_role_views": [
+        "FIELD"
+      ],
+      "stage": "Discover",
+      "status": "visual_prototype",
+      "goal": "Find whose knowledge is missing before changing the work.",
+      "ai_support": "Link records and discrepancies to relevant owners or participants; keep unresolved gaps visible.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Distinguish record absence from real-world absence; decide whom to consult and whom to include in a decision.",
+      "handoff": "PO / facilitator → field staff and record owners: specific questions; findings return to the workflow.",
+      "organization_question": "Who can access each source, and when is an interview sufficient versus participation in the decision?",
+      "sources": [
+        {
+          "id": "RN-20261213-142434-po-missing-participants-and-evidence",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-missing-participants-and-evidence.md"
+        },
+        {
+          "id": "RN-20261213-195231-connecting-evidence-prototype",
+          "path": "01_working/raw-notes/RN-20261213-195231-connecting-evidence-prototype.md"
+        }
+      ],
+      "prototype": "04_representation/connecting-evidence/index.html",
+      "related_cases": [
+        "UC-005",
+        "UC-006",
+        "UC-003"
+      ]
+    },
+    {
+      "id": "UC-003",
+      "title": "Challenge the plan together",
+      "lead_role_views": [
+        "PO",
+        "VA",
+        "BO"
+      ],
+      "collaborating_role_views": [
+        "FIELD",
+        "EA",
+        "SA",
+        "SEC"
+      ],
+      "stage": "Plan",
+      "status": "visual_prototype",
+      "goal": "Expose contradictions and early blockers before committing to a trial.",
+      "ai_support": "Identify one cross-field contradiction and one early stopper, with the relevant plan statements, then stop.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Discuss remedies and decide trial, revision, hold or stop; set pause conditions.",
+      "handoff": "Decision maker → PO and delivery participants: revised scope, conditions and next action.",
+      "organization_question": "Who can change scope, accept a tradeoff or pause the trial?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-value-hypothesis-stress-test",
+          "path": "01_working/raw-notes/RN-20261213-140220-value-hypothesis-stress-test.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-value-hypothesis-guardrails",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-value-hypothesis-guardrails.md"
+        },
+        {
+          "id": "RN-20261213-195825-stress-testing-prototype",
+          "path": "01_working/raw-notes/RN-20261213-195825-stress-testing-prototype.md"
+        }
+      ],
+      "prototype": "04_representation/stress-testing/index.html",
+      "related_cases": [
+        "UC-008",
+        "UC-009",
+        "UC-010",
+        "UC-004"
+      ]
+    },
+    {
+      "id": "UC-004",
+      "title": "Agree through a working prototype",
+      "lead_role_views": [
+        "PO",
+        "FIELD",
+        "DEV"
+      ],
+      "collaborating_role_views": [
+        "SA",
+        "PLAT"
+      ],
+      "stage": "Agree",
+      "status": "visual_prototype",
+      "goal": "Agree on business behavior and exceptions using something people can try.",
+      "ai_support": "Build and revise a disposable prototype; draft the agreement and acceptance examples.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Surface exceptions, agree behavior and check the resulting record; choose implementation independently.",
+      "handoff": "PO / users → developers and QA: behavior, exception owner, acceptance examples and measurement needs.",
+      "organization_question": "What counts as agreement, who confirms it, and what survives discarded code?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-disposable-implementation",
+          "path": "01_working/raw-notes/RN-20261213-140220-disposable-implementation.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-po-development-handoff",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-po-development-handoff.md"
+        },
+        {
+          "id": "RN-20261213-190804-po-agreement-prototype",
+          "path": "01_working/raw-notes/RN-20261213-190804-po-agreement-prototype.md"
+        }
+      ],
+      "prototype": "04_representation/po-agreement/index.html",
+      "related_cases": [
+        "UC-022",
+        "UC-013",
+        "UC-014"
+      ]
+    },
+    {
+      "id": "UC-005",
+      "title": "Frame the mission and Value Stream",
+      "lead_role_views": [
+        "BO",
+        "PO",
+        "VA"
+      ],
+      "collaborating_role_views": [
+        "FIELD"
+      ],
+      "stage": "Frame",
+      "status": "visual_prototype",
+      "goal": "Define whose outcome matters and the boundary of improvement.",
+      "ai_support": "Help retrieve and organize available intent and work records; the source assigns framing to people.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "Choose success conditions and scope beyond an application boundary; name what is outside this decision.",
+      "handoff": "Business owner / field staff → PO: mission, boundaries and constraints.",
+      "organization_question": "Who owns this Value Stream, and which decisions can its improvement team make?",
+      "sources": [
+        {
+          "id": "RN-20261213-140219-mission-and-current-state",
+          "path": "01_working/raw-notes/RN-20261213-140219-mission-and-current-state.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-value-stream-boundary",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-value-stream-boundary.md"
+        },
+        {
+          "id": "RN-20261213-141351-value-stream-assigned-improvement-team",
+          "path": "01_working/raw-notes/RN-20261213-141351-value-stream-assigned-improvement-team.md"
+        },
+        {
+          "id": "RN-20261213-134404-defining-tasks",
+          "path": "01_working/raw-notes/RN-20261213-134404-defining-tasks.md"
+        }
+      ],
+      "prototype": "04_representation/role-stories/business-owner.html",
+      "related_cases": [
+        "UC-006",
+        "UC-007"
+      ]
+    },
+    {
+      "id": "UC-006",
+      "title": "Reconstruct where work waits",
+      "lead_role_views": [
+        "PO",
+        "FIELD"
+      ],
+      "collaborating_role_views": [
+        "VA"
+      ],
+      "stage": "Discover",
+      "status": "working_concept",
+      "goal": "Locate waiting in the actual flow without treating one example as a general result.",
+      "ai_support": "Align available timestamps, aggregate comparable intervals and separate missing records.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Interpret what each event means and verify whether the apparent bottleneck recurs.",
+      "handoff": "Field staff / PO → improvement discussion: Current State VSM, waiting intervals and evidence gaps.",
+      "organization_question": "Which event definitions, identifiers and missing-data rules make records comparable?",
+      "sources": [
+        {
+          "id": "RN-20261213-142434-po-current-state-waiting",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-current-state-waiting.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-002",
+        "UC-018"
+      ]
+    },
+    {
+      "id": "UC-007",
+      "title": "Compare operational and software changes",
+      "lead_role_views": [
+        "PO"
+      ],
+      "collaborating_role_views": [
+        "FIELD",
+        "EA",
+        "SEC",
+        "BO"
+      ],
+      "stage": "Discover",
+      "status": "working_concept",
+      "goal": "Choose an improvement mechanism proportionate to the problem.",
+      "ai_support": "Help develop alternatives and find related existing functions and owners.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Compare operational changes, reuse and new integration; stopping after a successful operational change is possible.",
+      "handoff": "PO / EA → decision maker and trial team: alternatives, assumptions and adoption conditions.",
+      "organization_question": "Can the team change operating rules, or only commission software?",
+      "sources": [
+        {
+          "id": "RN-20261213-142434-po-alternative-improvement-mechanisms",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-alternative-improvement-mechanisms.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-009",
+        "UC-003"
+      ]
+    },
+    {
+      "id": "UC-008",
+      "title": "Define value, guardrails and a learning date",
+      "lead_role_views": [
+        "PO",
+        "BO"
+      ],
+      "collaborating_role_views": [
+        "FIELD"
+      ],
+      "stage": "Plan",
+      "status": "working_concept",
+      "goal": "Make success and unacceptable side effects judgeable.",
+      "ai_support": "Help organize metric definitions and expose missing evidence; people define value and guardrails.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "Choose baseline, target, timing, side-effect measures and interruption conditions.",
+      "handoff": "PO → trial participants and developers: measurement definitions, records needed and stop conditions.",
+      "organization_question": "Who measures outcomes, checks sparse data and has authority to stop?",
+      "sources": [
+        {
+          "id": "RN-20261213-142434-po-value-hypothesis-guardrails",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-value-hypothesis-guardrails.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-003",
+        "UC-018"
+      ]
+    },
+    {
+      "id": "UC-009",
+      "title": "Find existing capabilities and their limits",
+      "lead_role_views": [
+        "EA"
+      ],
+      "collaborating_role_views": [
+        "PO",
+        "SA",
+        "PLAT"
+      ],
+      "stage": "Plan",
+      "status": "working_concept",
+      "goal": "Make reuse decisions with owner and lifecycle context.",
+      "ai_support": "Search application portfolios and data catalogs for capabilities, owners and retirement plans.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Verify fitness, availability, operating constraints and remaining capability gaps with owners.",
+      "handoff": "EA → PO / solution architect: reusable assets, limits, contacts and unresolved assumptions.",
+      "organization_question": "Are catalogs current, and can owners verify capacity and lifecycle commitments?",
+      "sources": [
+        {
+          "id": "RN-20261213-114954-architecture",
+          "path": "01_working/raw-notes/RN-20261213-114954-architecture.md"
+        },
+        {
+          "id": "RN-20261213-140220-value-hypothesis-stress-test",
+          "path": "01_working/raw-notes/RN-20261213-140220-value-hypothesis-stress-test.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-alternative-improvement-mechanisms",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-alternative-improvement-mechanisms.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-010",
+        "UC-012"
+      ]
+    },
+    {
+      "id": "UC-010",
+      "title": "Scope architecture review from risk hypotheses",
+      "lead_role_views": [
+        "EA",
+        "SA"
+      ],
+      "collaborating_role_views": [
+        "SEC",
+        "PO"
+      ],
+      "stage": "Design",
+      "status": "visual_prototype",
+      "goal": "Spend review effort on threats to the success conditions while checking low-risk misses.",
+      "ai_support": "Support traversal from success conditions through failure hypotheses to design guidance and evidence requests.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "Set provisional assumptions, obtain business tolerances, jointly judge risks and revisit them in detailed design.",
+      "handoff": "EA → solution architect / Security: review scope, assumptions, evidence and recheck conditions.",
+      "organization_question": "Who curates the failure model and samples cases classified as low risk?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-risk-led-review-scope",
+          "path": "01_working/raw-notes/RN-20261213-140220-risk-led-review-scope.md"
+        },
+        {
+          "id": "RN-20261213-114954-architecture",
+          "path": "01_working/raw-notes/RN-20261213-114954-architecture.md"
+        }
+      ],
+      "prototype": "04_representation/role-stories/enterprise-architect.html",
+      "related_cases": [
+        "UC-011",
+        "UC-015"
+      ]
+    },
+    {
+      "id": "UC-011",
+      "title": "Challenge a human-authored threat model",
+      "lead_role_views": [
+        "SEC",
+        "SA"
+      ],
+      "collaborating_role_views": [
+        "DEV"
+      ],
+      "stage": "Design",
+      "status": "visual_prototype",
+      "goal": "Improve analysis while preserving people's ability to understand accepted risks.",
+      "ai_support": "Compare the team's first analysis with known failures and controls; ask about omissions.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Designers reason first; specialists help revise; an authorized owner decides residual risk.",
+      "handoff": "Security / risk owner → designers: controls, rationale and conditions requiring reassessment.",
+      "organization_question": "Who accepts residual risk, and how do designers learn to notice invalid assumptions?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-risk-understanding-practice",
+          "path": "01_working/raw-notes/RN-20261213-140220-risk-understanding-practice.md"
+        },
+        {
+          "id": "RN-20261213-114954-judgment",
+          "path": "01_working/raw-notes/RN-20261213-114954-judgment.md"
+        }
+      ],
+      "prototype": "04_representation/role-stories/security.html",
+      "related_cases": [
+        "UC-013",
+        "UC-024",
+        "UC-026"
+      ]
+    },
+    {
+      "id": "UC-012",
+      "title": "Make architectural decisions usable through Golden Paths",
+      "lead_role_views": [
+        "EA",
+        "PLAT"
+      ],
+      "collaborating_role_views": [
+        "SA",
+        "DEV",
+        "OPS",
+        "SEC"
+      ],
+      "stage": "Enable",
+      "status": "visual_prototype",
+      "goal": "Reuse justified defaults while keeping an understandable exception path.",
+      "ai_support": "Retrieve relationships from templates to standards, patterns and decision rationale.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "Decide what to standardize, preserve distinct knowledge purposes and handle exceptions.",
+      "handoff": "EA → Platform → people / agents: templates, APIs, pipelines, constraints and traceable reasons.",
+      "organization_question": "Who maintains defaults, updates context and decides exceptions when the standard does not fit?",
+      "sources": [
+        {
+          "id": "RN-20261213-140219-organizational-judgment",
+          "path": "01_working/raw-notes/RN-20261213-140219-organizational-judgment.md"
+        },
+        {
+          "id": "RN-20261213-134404-template-rationale",
+          "path": "01_working/raw-notes/RN-20261213-134404-template-rationale.md"
+        }
+      ],
+      "prototype": "04_representation/role-stories/platform.html",
+      "related_cases": [
+        "UC-023",
+        "UC-022",
+        "UC-017"
+      ]
+    },
+    {
+      "id": "UC-013",
+      "title": "Detect cumulative drift and route the decision",
+      "lead_role_views": [
+        "SA",
+        "EA"
+      ],
+      "collaborating_role_views": [
+        "PO",
+        "BO",
+        "SEC",
+        "PLAT",
+        "DEV"
+      ],
+      "stage": "Build / Review",
+      "status": "working_concept",
+      "goal": "Notice when the built system no longer matches relevant decisions.",
+      "ai_support": "Compare code, configuration and IaC with recorded intent; show deltas, evidence, impact and uncertainty.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Judge whether implementation or the decision record needs revision; route to the relevant authority.",
+      "handoff": "Review → PO, architects, risk owner or Platform: changed assumptions and a bounded redecision request.",
+      "organization_question": "Which record is current, what triggers review, and who receives each kind of drift?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-implementation-intent-drift",
+          "path": "01_working/raw-notes/RN-20261213-140220-implementation-intent-drift.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-003",
+        "UC-011",
+        "UC-012"
+      ]
+    },
+    {
+      "id": "UC-014",
+      "title": "Review a release and preserve its outcome",
+      "lead_role_views": [
+        "DEV",
+        "OPS",
+        "PLAT"
+      ],
+      "collaborating_role_views": [
+        "SEC",
+        "PO"
+      ],
+      "stage": "Deliver",
+      "status": "visual_prototype",
+      "goal": "Choose a release path using evidence, enforceable limits and recovery conditions.",
+      "ai_support": "Review change impact, known failure conditions and recoverability alongside tests and policy checks.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Predefine automatic, staged, human-review and stop conditions; assess results separately from predictions.",
+      "handoff": "Delivery team → operations and later reviewers: assessment, interventions, deployed change and actual outcome.",
+      "organization_question": "Which controls are enforced at runtime, and who can intervene or stop?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-release-decisions-and-outcomes",
+          "path": "01_working/raw-notes/RN-20261213-140220-release-decisions-and-outcomes.md"
+        }
+      ],
+      "prototype": "04_representation/role-stories/development-qa.html",
+      "related_cases": [
+        "UC-016",
+        "UC-017"
+      ]
+    },
+    {
+      "id": "UC-015",
+      "title": "Design evidence before an incident",
+      "lead_role_views": [
+        "SA",
+        "OPS"
+      ],
+      "collaborating_role_views": [
+        "DEV",
+        "PLAT"
+      ],
+      "stage": "Design / Operate",
+      "status": "visual_prototype",
+      "goal": "Make competing incident explanations distinguishable.",
+      "ai_support": "Assist exploration of competing causes and the evidence needed to separate them.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "Choose required instrumentation, identifiers, histories and permission boundaries.",
+      "handoff": "SRE / architect → developers and Platform: instrumentation and context lifecycle requirements.",
+      "organization_question": "Can the incident-time owner, topology, configuration and version be reconstructed?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-investigability-by-design",
+          "path": "01_working/raw-notes/RN-20261213-140220-investigability-by-design.md"
+        },
+        {
+          "id": "RN-20261213-114954-day-two",
+          "path": "01_working/raw-notes/RN-20261213-114954-day-two.md"
+        }
+      ],
+      "prototype": "04_representation/role-stories/solution-architect.html",
+      "related_cases": [
+        "UC-012",
+        "UC-016",
+        "UC-025"
+      ]
+    },
+    {
+      "id": "UC-016",
+      "title": "Investigate with context and live evidence",
+      "lead_role_views": [
+        "OPS"
+      ],
+      "collaborating_role_views": [
+        "DEV",
+        "SA",
+        "PLAT"
+      ],
+      "stage": "Operate",
+      "status": "visual_prototype",
+      "goal": "Support recovery and substantiate causes without confusing symptoms with proof.",
+      "ai_support": "Join incident-time telemetry, changes and service context; expose missing evidence and next checks.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Choose recovery action, challenge cause claims and confirm after recovery.",
+      "handoff": "Operations → relevant owners: observed facts, hypotheses, verified findings and evidence gaps.",
+      "organization_question": "What can the investigator access, and where must an agent stop for missing evidence or authority?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-investigability-by-design",
+          "path": "01_working/raw-notes/RN-20261213-140220-investigability-by-design.md"
+        },
+        {
+          "id": "RN-20261213-114954-day-two",
+          "path": "01_working/raw-notes/RN-20261213-114954-day-two.md"
+        }
+      ],
+      "prototype": "04_representation/role-stories/operations-sre.html",
+      "related_cases": [
+        "UC-017",
+        "UC-018",
+        "UC-025"
+      ]
+    },
+    {
+      "id": "UC-017",
+      "title": "Return operational learning to the next team",
+      "lead_role_views": [
+        "OPS",
+        "EA",
+        "PLAT",
+        "DEV",
+        "SEC"
+      ],
+      "collaborating_role_views": [
+        "PO",
+        "SA",
+        "FIELD"
+      ],
+      "stage": "Learn",
+      "status": "working_concept",
+      "goal": "Make verified lessons change future decisions and reusable assets.",
+      "ai_support": "Extract candidate commonalities across incidents and outcomes, retaining decision-time information.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Decide how far a lesson generalizes and who updates each knowledge asset.",
+      "handoff": "Operations → PO, EA, Security, QA or Platform: evidence linked to a proposed change and subsequent check.",
+      "organization_question": "Who owns each knowledge update, and how will another team show whether it helped?",
+      "sources": [
+        {
+          "id": "RN-20261213-140220-cross-role-learning-loop",
+          "path": "01_working/raw-notes/RN-20261213-140220-cross-role-learning-loop.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-012",
+        "UC-018",
+        "UC-019",
+        "UC-020"
+      ]
+    },
+    {
+      "id": "UC-018",
+      "title": "Redraw the Value Stream after change",
+      "lead_role_views": [
+        "PO",
+        "FIELD",
+        "BO"
+      ],
+      "collaborating_role_views": [
+        "OPS",
+        "DEV",
+        "EA",
+        "PLAT",
+        "SEC"
+      ],
+      "stage": "Learn",
+      "status": "working_concept",
+      "goal": "Check whether gains moved waiting or burden elsewhere.",
+      "ai_support": "Help align outcomes, shifts and allocation histories for comparison; avoid causal claims from correlation alone.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "Assess guardrails and side effects, investigate alternatives and decide further rollout or revision.",
+      "handoff": "PO / field staff → next discovery and technical owners: revised VSM, open causes and measurement gaps.",
+      "organization_question": "Are outcomes visible across groups and shifts, including people who absorbed extra work?",
+      "sources": [
+        {
+          "id": "RN-20261213-142434-po-redraw-value-stream",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-redraw-value-stream.md"
+        },
+        {
+          "id": "RN-20261213-140220-cross-role-learning-loop",
+          "path": "01_working/raw-notes/RN-20261213-140220-cross-role-learning-loop.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-005",
+        "UC-006",
+        "UC-019"
+      ]
+    },
+    {
+      "id": "UC-019",
+      "title": "Revise personas using prediction–observation gaps",
+      "lead_role_views": [
+        "PO"
+      ],
+      "collaborating_role_views": [
+        "FIELD",
+        "DEV"
+      ],
+      "stage": "Learn / Discover",
+      "status": "working_concept",
+      "goal": "Improve future selection through explicit feedback rather than fixed simulated personas.",
+      "ai_support": "Compare retained predictions with human observations and help formulate a revised persona hypothesis.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Choose sampling, interpret discrepancies and test revisions on later cases; do not infer error rates from two tests.",
+      "handoff": "PO / researchers → next discovery cycle: predictions, observations, old and revised persona versions.",
+      "organization_question": "Who can revise personas, and how will revisions be evaluated beyond the case that prompted them?",
+      "sources": [
+        {
+          "id": "RN-20261213-143922-persona-revision-feedback-loop",
+          "path": "01_working/raw-notes/RN-20261213-143922-persona-revision-feedback-loop.md"
+        },
+        {
+          "id": "RN-20261213-142434-po-persona-rejection-test",
+          "path": "01_working/raw-notes/RN-20261213-142434-po-persona-rejection-test.md"
+        },
+        {
+          "id": "RN-20261213-195005-discovery-main-story-filtering",
+          "path": "01_working/raw-notes/RN-20261213-195005-discovery-main-story-filtering.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-001"
+      ]
+    },
+    {
+      "id": "UC-020",
+      "title": "Remove recurring operational work through design",
+      "lead_role_views": [
+        "OPS"
+      ],
+      "collaborating_role_views": [
+        "DEV",
+        "SA",
+        "PLAT"
+      ],
+      "stage": "Design / Learn",
+      "status": "working_concept",
+      "goal": "Find design changes that remove work before automating the remainder.",
+      "ai_support": "Help compare recurring work and candidate changes; this specific AI role is an editorial extension of the SRE advisory proposal.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "SRE and developers choose work to eliminate, then decide which remaining judgments can be delegated.",
+      "handoff": "SRE → developers / architects: recurring work, proposed design change and a way to check the remaining burden.",
+      "organization_question": "Can SRE influence design, and who can fund changes that save another team's time?",
+      "sources": [
+        {
+          "id": "RN-20261213-134404-sre-advisory-role",
+          "path": "01_working/raw-notes/RN-20261213-134404-sre-advisory-role.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-015",
+        "UC-017"
+      ]
+    },
+    {
+      "id": "UC-021",
+      "title": "Check whether a fresh agent can take over",
+      "lead_role_views": [
+        "DEV",
+        "PLAT"
+      ],
+      "collaborating_role_views": [
+        "SA",
+        "PO"
+      ],
+      "stage": "Handoff check",
+      "status": "working_concept",
+      "goal": "Expose project knowledge that exists only in a returning collaborator's memory.",
+      "ai_support": "A fresh agent explains the project, its role and next step, citing repository files and unknowns.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Review the answers and repair missing or ambiguous durable context.",
+      "handoff": "Handoff reviewer → repository maintainers: cited answers and context gaps.",
+      "organization_question": "What must a new collaborator know from the repository alone, and who maintains it?",
+      "sources": [
+        {
+          "id": "RN-20261213-134404-memory-and-handoff",
+          "path": "01_working/raw-notes/RN-20261213-134404-memory-and-handoff.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-022",
+        "UC-023"
+      ]
+    },
+    {
+      "id": "UC-022",
+      "title": "Retrieve intent when generating and checking change",
+      "lead_role_views": [
+        "DEV"
+      ],
+      "collaborating_role_views": [
+        "PO",
+        "SA",
+        "PLAT"
+      ],
+      "stage": "Build / Verify",
+      "status": "working_concept",
+      "goal": "Keep implementation checks connected to intended interactions.",
+      "ai_support": "Follow links from vision and Value Stream through intent, proposal and specifications to generate and check a change.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Confirm the links describe current intent and judge whether the result satisfies the interaction.",
+      "handoff": "PO / architect → developer or agent → QA: current intent, constraints and checks linked to the change.",
+      "organization_question": "Which links are authoritative, and how far do they extend into operating instructions?",
+      "sources": [
+        {
+          "id": "RN-20261213-134404-traceability-as-context",
+          "path": "01_working/raw-notes/RN-20261213-134404-traceability-as-context.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-004",
+        "UC-013",
+        "UC-021"
+      ]
+    },
+    {
+      "id": "UC-023",
+      "title": "Distinguish the scope of rules for AI work",
+      "lead_role_views": [
+        "PLAT"
+      ],
+      "collaborating_role_views": [
+        "EA",
+        "DEV",
+        "SEC"
+      ],
+      "stage": "Enable",
+      "status": "working_concept",
+      "goal": "Make applicable organizational, product and personal constraints explicit.",
+      "ai_support": "Retrieve applicable rules by scope; this AI behavior is a catalog interpretation of the rule-scoping proposal.",
+      "ai_support_basis": "editorial application of source proposal; not a separately recorded implementation",
+      "human_judgment": "Decide scope, precedence and exceptions; a cross-product professional-practice scope remains open.",
+      "handoff": "Rule owners → teams and agents: applicable constraints and unresolved scope questions.",
+      "organization_question": "Which rules apply company-wide, across products, per product or as personal preferences?",
+      "sources": [
+        {
+          "id": "RN-20261213-134404-scope-of-standards",
+          "path": "01_working/raw-notes/RN-20261213-134404-scope-of-standards.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-012",
+        "UC-024"
+      ]
+    },
+    {
+      "id": "UC-024",
+      "title": "Choose delegation while preserving judgment",
+      "lead_role_views": [
+        "SEC",
+        "SA",
+        "BO"
+      ],
+      "collaborating_role_views": [
+        "EA",
+        "PO",
+        "DEV",
+        "OPS",
+        "PLAT"
+      ],
+      "stage": "Govern / Learn",
+      "status": "working_concept",
+      "goal": "Decide what should be delegated separately from what might be technically possible.",
+      "ai_support": "Prepare assessments, alternatives and uncertainty; flag changes for reassessment in the thought experiment.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Set delegation limits with consequences and learning in view; no delegation percentage is a maturity target.",
+      "handoff": "Decision owners → teams / Platform: delegation boundaries, escalation and opportunities to practice judgment.",
+      "organization_question": "How will people retain the ability to challenge results and recognize changed conditions?",
+      "sources": [
+        {
+          "id": "RN-20261213-114954-delegation",
+          "path": "01_working/raw-notes/RN-20261213-114954-delegation.md"
+        },
+        {
+          "id": "RN-20261213-114954-delegation-gap",
+          "path": "01_working/raw-notes/RN-20261213-114954-delegation-gap.md"
+        },
+        {
+          "id": "RN-20261213-140220-operating-model-principles",
+          "path": "01_working/raw-notes/RN-20261213-140220-operating-model-principles.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-011",
+        "UC-014",
+        "UC-026"
+      ]
+    },
+    {
+      "id": "UC-025",
+      "title": "Run a blind incident reconstruction",
+      "lead_role_views": [
+        "OPS"
+      ],
+      "collaborating_role_views": [
+        "DEV",
+        "SA",
+        "PLAT"
+      ],
+      "stage": "Validation proposal",
+      "status": "validation_proposal",
+      "goal": "Discover where evidence fails before relying on the investigation process.",
+      "ai_support": "Work with a participant who does not know the cause to reconstruct an incident from available evidence.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Observe where reasoning or evidence fails and decide what to change; no completed result is recorded.",
+      "handoff": "Exercise participants → design / Platform owners: missing evidence and investigation paths.",
+      "organization_question": "Who prepares the hidden scenario and records evidence limits without revealing the cause?",
+      "sources": [
+        {
+          "id": "RN-20261213-114954-day-two",
+          "path": "01_working/raw-notes/RN-20261213-114954-day-two.md"
+        },
+        {
+          "id": "RN-20261213-140220-investigability-by-design",
+          "path": "01_working/raw-notes/RN-20261213-140220-investigability-by-design.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-015",
+        "UC-016"
+      ]
+    },
+    {
+      "id": "UC-026",
+      "title": "Check whether people recognize a changed risk",
+      "lead_role_views": [
+        "SEC",
+        "SA"
+      ],
+      "collaborating_role_views": [
+        "DEV"
+      ],
+      "stage": "Validation proposal",
+      "status": "validation_proposal",
+      "goal": "Test whether designers can independently reopen a decision after its assumptions change.",
+      "ai_support": "Provide analysis support in the original process; the later check concerns people's independent judgment.",
+      "ai_support_basis": "recorded proposal or existing illustrative prototype",
+      "human_judgment": "Use a changed scenario weeks later and inspect recognition and reasoning; the test has not been run.",
+      "handoff": "Review facilitator → designers and risk owner: learning gaps and proposed practice changes.",
+      "organization_question": "What must people recognize independently, and how will the exercise avoid giving away the answer?",
+      "sources": [
+        {
+          "id": "RN-20261213-114954-judgment",
+          "path": "01_working/raw-notes/RN-20261213-114954-judgment.md"
+        },
+        {
+          "id": "RN-20261213-140220-risk-understanding-practice",
+          "path": "01_working/raw-notes/RN-20261213-140220-risk-understanding-practice.md"
+        }
+      ],
+      "prototype": null,
+      "related_cases": [
+        "UC-011",
+        "UC-024"
+      ]
+    }
+  ]
+}
