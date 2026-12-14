@@ -156,3 +156,7 @@ The fictional example identifies retryable authenticated requests without docume
 ## 14 December 2026 · make the starting constraint visible
 
 Following the [author's selection](../../01_working/raw-notes/RN-20261214-161346-constraints-change-and-human-focus.md), first-frame title/dialogue/context were refined for WAI-01, 02, 05, 06, 07, 08, 11, 12 and 18. They now show such constraints as waiting for routine guidance, disconnected plan sections, separate change records or the difficulty of imagining proposed behavior. The other four openings already make their situation concrete and were retained. All examples remain fictional; no current organizational baseline was observed. Frame counts, visual state sequences, role viewpoints and control behavior are unchanged. Overview explains the shared shift; the role-change registry explains role-specific implications.
+
+## 14 December 2026 · visual comparison revision
+
+The [comparison request](../../01_working/raw-notes/RN-20261214-173835-visual-work-shifts.md) introduces a three-part visual for each interaction. The highlighted stage follows the story from the constraint through AI support to the work people still own. These stages express a possible change in attention without measuring saved time. The frame explanation and parallel benefits can be expanded below the controls and stay open while stepping. Discovery distinguishes the expanded candidate pool and fills the two fixed slots at the end. This working revision is separate from the baseline PR.

@@ -63,3 +63,11 @@ Repository checks and JavaScript syntax checks passed. Browser inspection verifi
 ## Main-story focus revision
 
 The [author clarification](../../01_working/raw-notes/RN-20261213-195005-discovery-main-story-filtering.md) moves rejected-option sampling and persona revision into an optional branch. The main path is frames 1–6 from the original sequence followed by a new stronger-shortlist frame, with two recommended ideas in the human slots. The intended benefit is improved selection through broader exploration, experiments and AI persona filtering; no measured precision gain is claimed. The old sequence table above records the original content inventory. Both next and timed playback follow only the selected path. The side story returns to the main ending.
+
+## 14 December 2026 · visible persona screening
+
+The [visual refinement](../../01_working/raw-notes/RN-20261214-174723-discovery-dim-set-aside-ideas.md) keeps all 30 experiment bulbs in place. From frame five, 15 retain their color and 15 turn gray. The two human test slots are separate. These counts illustrate a fictional screening decision.
+
+## 14 December 2026 · successive selection
+
+The [funnel clarification](../../01_working/raw-notes/RN-20261214-175143-discovery-nested-funnel.md) makes each stage a subset of the previous stage. Centered tiers show 50 → 15 → 5 before expansion and 100 → 50 → 30 afterward. Bulbs encode counts, while tier widths indicate order only. The persona screen and two human slots remain separate.

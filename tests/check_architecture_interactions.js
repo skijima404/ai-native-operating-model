@@ -20,7 +20,11 @@ for(const story of stories){
   const html=fs.readFileSync(path.join(dir,story.output || story.slug+'.html'),'utf8');
   const embedded=JSON.parse(html.match(/<script type="application\/json" id="story-data">([\s\S]*?)<\/script>/)[1]);
   assert.deepEqual(embedded,story);
-  assert(html.indexOf('class="controls"') < html.indexOf('class="views-heading"'));
+  assert(html.indexOf('class="controls"') > 0);
+  assert(html.indexOf('class="controls"') < html.indexOf('<details class="explain">'));
+  assert.equal(story.frames[0].shift_step,0);
+  assert.equal(story.frames.at(-1).shift_step,2);
+  assert(story.frames.some(f=>f.shift_step===1));
   assert(html.includes('id="transcript"'));assert(html.includes('<svg hidden id="robot-icon"'));
   const {e,document}=setup(story);
   assert(e.previous.disabled);assert(e.finish.hidden);
@@ -34,6 +38,15 @@ for(const story of stories){
   }
   for(let i=0;i<n;i++){
     const f=story.frames[i];
+    assert.equal([0,1,2].filter(j=>e['shift-'+j].attrs['aria-current']==='step').length,1);
+    assert.equal(e['shift-'+f.shift_step].attrs['aria-current'],'step');
+    if(f.funnel){
+      const chart=e.funnel.innerHTML;
+      assert.equal(chart.match(/class="slot"/g).length,2);
+      const experiments=chart.split('Experiments · ')[1].split('</div>')[0];
+      assert.equal((experiments.match(/<svg/g)||[]).length,i<2?5:30);
+      assert.equal((experiments.match(/class="set-aside/g)||[]).length,i<4?0:15);
+    }
     if(story.visual==='dependency-map'){
       f.dependency_statuses.forEach((status,j)=>assert.equal(e['dep-status-'+j].textContent,status));
       f.edge_statuses.forEach((status,j)=>assert(e['dep-edge-'+j].attrs.class.startsWith('dep-edge')));

@@ -48,7 +48,8 @@
         "tone": "question",
         "ea": "Routine explanations compete with deeper support.",
         "sa": "I need the reason while making this design choice.",
-        "move": "In this fictional scene, the architect needs routine intent guidance before progressing. Human EA access remains available for urgent or unclear concerns."
+        "move": "In this fictional scene, the architect needs routine intent guidance before progressing. Human EA access remains available for urgent or unclear concerns.",
+        "shift_step": 0
       },
       {
         "title": "Make the reason available",
@@ -72,7 +73,8 @@
         "tone": "good",
         "ea": "I make intent reusable instead of repeating each explanation.",
         "sa": "I have a place to consult before scheduling a conversation.",
-        "move": "Illustrative principle: trace an action to the decision behind it."
+        "move": "Illustrative principle: trace an action to the decision behind it.",
+        "shift_step": 1
       },
       {
         "title": "Ask with the actual context",
@@ -96,7 +98,8 @@
         "tone": "question",
         "ea": "Routine questions can reach the published knowledge directly.",
         "sa": "I ask about my design, not just search for a keyword.",
-        "move": "Input: the design question and its business context."
+        "move": "Input: the design question and its business context.",
+        "shift_step": 1
       },
       {
         "title": "See the reason, not just a rule",
@@ -120,7 +123,8 @@
         "tone": "good",
         "ea": "The rationale is available without me repeating it live.",
         "sa": "I can judge how the principle applies to this design.",
-        "move": "Illustrative answer: cited intent and rationale, not a universal design prescription."
+        "move": "Illustrative answer: cited intent and rationale, not a universal design prescription.",
+        "shift_step": 1
       },
       {
         "title": "Apply intent with judgment",
@@ -144,7 +148,8 @@
         "tone": "good",
         "ea": "My attention is not required for every application of known intent.",
         "sa": "I can continue designing with an inspectable reason.",
-        "move": "The architect chooses the implementation and checks its fit."
+        "move": "The architect chooses the implementation and checks its fit.",
+        "shift_step": 2
       },
       {
         "title": "Bring the unresolved question",
@@ -168,7 +173,8 @@
         "tone": "warning",
         "ea": "I receive a specific unresolved issue, with its context.",
         "sa": "I know what still needs a conversation and can prepare for it.",
-        "move": "Unknowns stay visible; current knowledge and access are prerequisites."
+        "move": "Unknowns stay visible; current knowledge and access are prerequisites.",
+        "shift_step": 2
       },
       {
         "title": "The same capability, two gains",
@@ -192,8 +198,14 @@
         "tone": "good",
         "ea": "I can focus on evolving intent and consequential support.",
         "sa": "I can consult Intent without waiting for every EA discussion.",
-        "move": "Intended benefits, not a measured reduction in waiting."
+        "move": "Intended benefits, not a measured reduction in waiting.",
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Wait for an EA",
+      "Retrieve the rationale",
+      "Resolve exceptions"
     ]
   },
   {
@@ -245,7 +257,8 @@
         "tone": "question",
         "ea": "A broad review can be consumed by discoverable gaps.",
         "sa": "I want to use our discussion for the hardest decisions.",
-        "move": "The intended change is better-prepared consultation; self-service review is not a mandatory gate to human support."
+        "move": "The intended change is better-prepared consultation; self-service review is not a mandatory gate to human support.",
+        "shift_step": 0
       },
       {
         "title": "Make the review context usable",
@@ -269,7 +282,8 @@
         "tone": "good",
         "ea": "I provide reusable review capability with its limits.",
         "sa": "I can start a review before the meeting.",
-        "move": "Review knowledge serves a different purpose from the Intent graph."
+        "move": "Review knowledge serves a different purpose from the Intent graph.",
+        "shift_step": 0
       },
       {
         "title": "Request a bounded review",
@@ -293,7 +307,8 @@
         "tone": "question",
         "ea": "Routine review can happen without routing every check through me.",
         "sa": "I give AI the actual design and success conditions.",
-        "move": "Input: design, assumptions, success conditions and available evidence."
+        "move": "Input: design, assumptions, success conditions and available evidence.",
+        "shift_step": 1
       },
       {
         "title": "A concrete gap appears",
@@ -317,7 +332,8 @@
         "tone": "warning",
         "ea": "The issue can be surfaced before specialist consultation.",
         "sa": "I get a testable finding, not just a score or vague criticism.",
-        "move": "AI flags a risk hypothesis; field evidence must confirm the workflow."
+        "move": "AI flags a risk hypothesis; field evidence must confirm the workflow.",
+        "shift_step": 1
       },
       {
         "title": "Improve the design before meeting",
@@ -341,7 +357,8 @@
         "tone": "good",
         "ea": "The discussion can start from a better-prepared design.",
         "sa": "I have checked the finding and revised the design with evidence.",
-        "move": "AI supports another pass; people judge the change. The review is not exhaustive."
+        "move": "AI supports another pass; people judge the change. The review is not exhaustive.",
+        "shift_step": 2
       },
       {
         "title": "Use the conversation for the tradeoff",
@@ -365,7 +382,8 @@
         "tone": "question",
         "ea": "We can spend our time on consequential risks and tradeoffs.",
         "sa": "I bring a specific hard question and the work already done.",
-        "move": "EA supports the decision; relevant business and risk authorities remain involved."
+        "move": "EA supports the decision; relevant business and risk authorities remain involved.",
+        "shift_step": 2
       },
       {
         "title": "The same review, two gains",
@@ -389,8 +407,14 @@
         "tone": "good",
         "ea": "I can concentrate consultation time on critical issues.",
         "sa": "I can improve my design and use EA time more effectively.",
-        "move": "No mandatory gate: urgent or unclear concerns can go directly to people."
+        "move": "No mandatory gate: urgent or unclear concerns can go directly to people.",
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Spend the meeting on basics",
+      "Check the first draft",
+      "Debate critical tradeoffs"
     ]
   },
   {
@@ -440,7 +464,8 @@
         "tone": "",
         "move": "The fictional team has separate change records; reconstructing their cumulative effect takes additional attention.",
         "sa": "I need a visible reason for this boundary.",
-        "sec": "Our risk assessment assumes a limited audience."
+        "sec": "Our risk assessment assumes a limited audience.",
+        "shift_step": 0
       },
       {
         "title": "Each change looks useful.",
@@ -464,7 +489,8 @@
         "tone": "warning",
         "move": "Small changes accumulate across separate requests.",
         "sa": "Each request looks local; their combined effect may not be.",
-        "sec": "A prior risk decision may no longer describe what runs."
+        "sec": "A prior risk decision may no longer describe what runs.",
+        "shift_step": 0
       },
       {
         "title": "Compare the whole path.",
@@ -488,7 +514,8 @@
         "tone": "question",
         "move": "AI connects intent, change history and current configuration; people verify the match.",
         "sa": "I can inspect the combined change against the original intent.",
-        "sec": "I get the change evidence alongside the old assumption."
+        "sec": "I get the change evidence alongside the old assumption.",
+        "shift_step": 1
       },
       {
         "title": "An assumption no longer fits.",
@@ -512,7 +539,8 @@
         "tone": "warning",
         "move": "The finding returns to System Architect, PO and Security with supporting records.",
         "sa": "This is a design question, not just a changed setting.",
-        "sec": "The AI has raised a review question; it has not accepted this exposure."
+        "sec": "The AI has raised a review question; it has not accepted this exposure.",
+        "shift_step": 1
       },
       {
         "title": "Bring purpose and risk together.",
@@ -536,7 +564,8 @@
         "tone": "question",
         "move": "People discuss why the audience grew and who needs to receive what.",
         "sa": "I can discuss a targeted alternative with the PO.",
-        "sec": "I can focus the risk conversation on the changed condition."
+        "sec": "I can focus the risk conversation on the changed condition.",
+        "shift_step": 2
       },
       {
         "title": "Choose a bounded revision.",
@@ -560,7 +589,8 @@
         "tone": "",
         "move": "The revised behavior is checked; unresolved acceptance is a human decision.",
         "sa": "I have a concrete design change to examine.",
-        "sec": "Residual risk stays with the appropriate decision owner."
+        "sec": "Residual risk stays with the appropriate decision owner.",
+        "shift_step": 2
       },
       {
         "title": "Keep the reason with the change.",
@@ -584,8 +614,14 @@
         "tone": "",
         "move": "People confirm the record; significant concerns do not wait for a periodic review.",
         "sa": "Later changes can be compared with our revised premise.",
-        "sec": "The next review can start from current acceptance context."
+        "sec": "The next review can start from current acceptance context.",
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Review isolated requests",
+      "Compare the combined effect",
+      "Revisit risk acceptance"
     ]
   },
   {
@@ -628,7 +664,8 @@
         "timeline_ordered": false,
         "timeline_gaps": false,
         "timeline_durations": false,
-        "timeline_action": false
+        "timeline_action": false,
+        "shift_step": 0
       },
       {
         "title": "Choose one case.",
@@ -643,7 +680,8 @@
         "timeline_ordered": false,
         "timeline_gaps": false,
         "timeline_durations": false,
-        "timeline_action": false
+        "timeline_action": false,
+        "shift_step": 0
       },
       {
         "title": "Put the records in order.",
@@ -658,7 +696,8 @@
         "timeline_ordered": true,
         "timeline_gaps": false,
         "timeline_durations": false,
-        "timeline_action": false
+        "timeline_action": false,
+        "shift_step": 1
       },
       {
         "title": "Keep the gap visible.",
@@ -673,7 +712,8 @@
         "timeline_ordered": true,
         "timeline_gaps": true,
         "timeline_durations": false,
-        "timeline_action": false
+        "timeline_action": false,
+        "shift_step": 1
       },
       {
         "title": "Four seconds is not the whole wait.",
@@ -688,7 +728,8 @@
         "timeline_ordered": true,
         "timeline_gaps": true,
         "timeline_durations": true,
-        "timeline_action": false
+        "timeline_action": false,
+        "shift_step": 1
       },
       {
         "title": "Recover, and choose the next check.",
@@ -703,7 +744,8 @@
         "timeline_ordered": true,
         "timeline_gaps": true,
         "timeline_durations": true,
-        "timeline_action": true
+        "timeline_action": true,
+        "shift_step": 2
       },
       {
         "title": "Return the gap to its owner.",
@@ -718,7 +760,8 @@
         "timeline_ordered": true,
         "timeline_gaps": true,
         "timeline_durations": true,
-        "timeline_action": true
+        "timeline_action": true,
+        "shift_step": 2
       }
     ],
     "visual": "incident-timeline",
@@ -748,6 +791,11 @@
         "Equipment handed over",
         "Field record"
       ]
+    ],
+    "shift": [
+      "Gather scattered records",
+      "Align one timeline",
+      "Choose the next check"
     ]
   },
   {
@@ -797,7 +845,8 @@
         "tone": "",
         "move": "Comparing the overall outcome with protected conditions requires connected evidence; the headline alone is insufficient.",
         "po": "The feature is a means to a change in the work.",
-        "bo": "I want to judge value alongside the conditions we must protect."
+        "bo": "I want to judge value alongside the conditions we must protect.",
+        "shift_step": 0
       },
       {
         "title": "The headline looks promising.",
@@ -821,7 +870,8 @@
         "tone": "",
         "move": "Illustrative figures show the decision pattern; no actual trial is reported.",
         "po": "This is a useful signal, not yet the whole decision.",
-        "bo": "A favorable overall figure invites a closer look before expansion."
+        "bo": "A favorable overall figure invites a closer look before expansion.",
+        "shift_step": 1
       },
       {
         "title": "Now look at the protected group.",
@@ -845,7 +895,8 @@
         "tone": "warning",
         "move": "AI compares the headline with a consequential subgroup, rather than hiding it in the aggregate.",
         "po": "The next inquiry is where the waiting moved.",
-        "bo": "The protected condition matters even when the overall median improves."
+        "bo": "The protected condition matters even when the overall median improves.",
+        "shift_step": 1
       },
       {
         "title": "A difference is not a cause.",
@@ -869,7 +920,8 @@
         "tone": "question",
         "move": "People examine the comparison and its limits before drawing causal conclusions.",
         "po": "I need field context before choosing the next change.",
-        "bo": "I need a defensible explanation, not a confident story from a chart."
+        "bo": "I need a defensible explanation, not a confident story from a chart.",
+        "shift_step": 1
       },
       {
         "title": "Propose a pause in expansion.",
@@ -893,7 +945,8 @@
         "tone": "",
         "move": "The PO proposes; the person with rollout authority decides under local arrangements.",
         "po": "I can bring a concrete concern and learning plan.",
-        "bo": "I can weigh a bounded next step against the risk of scaling now."
+        "bo": "I can weigh a bounded next step against the risk of scaling now.",
+        "shift_step": 2
       },
       {
         "title": "Choose learning over momentum.",
@@ -917,7 +970,8 @@
         "tone": "",
         "move": "The fictional decision is to hold wider rollout while the team investigates; organizations set their own authority and conditions.",
         "po": "I can redirect discovery toward an unresolved outcome.",
-        "bo": "I can sponsor useful learning instead of treating delivery as completion."
+        "bo": "I can sponsor useful learning instead of treating delivery as completion.",
+        "shift_step": 2
       },
       {
         "title": "Return to the work.",
@@ -941,8 +995,14 @@
         "tone": "",
         "move": "AI supports synthesis; people verify the picture and decide what to do next.",
         "po": "The result feeds the next discovery conversation.",
-        "bo": "The next investment decision remains tied to actual work outcomes."
+        "bo": "The next investment decision remains tied to actual work outcomes.",
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "See only the headline",
+      "Compare affected groups",
+      "Decide whether to expand"
     ]
   },
   {
@@ -993,7 +1053,8 @@
         "tone": "",
         "move": "The PO needs context across records and people before deciding what to change.",
         "po": "I need to understand the work before proposing a change.",
-        "va": "I need a concrete question around which to bring people together."
+        "va": "I need a concrete question around which to bring people together.",
+        "shift_step": 0
       },
       {
         "title": "AI connects the same equipment and time.",
@@ -1017,7 +1078,8 @@
         "tone": "question",
         "move": "AI matches equipment A across reservation, checkout and shift records. The question and goal stay fixed.",
         "po": "I can inspect a connected picture rather than separate lists.",
-        "va": "I can prepare shared context before asking people for their time."
+        "va": "I can prepare shared context before asking people for their time.",
+        "shift_step": 1
       },
       {
         "title": "No reservation. But someone collected it.",
@@ -1041,7 +1103,8 @@
         "tone": "question",
         "move": "A fictional checkout has no matching reservation. This is an evidence gap, not a known cause.",
         "po": "I have a question to investigate, not a cause to assume.",
-        "va": "The gap tells me which experience may be absent from the discussion."
+        "va": "The gap tells me which experience may be absent from the discussion.",
+        "shift_step": 1
       },
       {
         "title": "“Who could explain this?”",
@@ -1065,7 +1128,8 @@
         "tone": "question",
         "move": "Using recorded ownership and shift information, AI suggests the register owner and night-shift staff as people who may know more.",
         "po": "I can choose whose evidence could change the proposal.",
-        "va": "I can move from finding contacts to preparing a useful conversation."
+        "va": "I can move from finding contacts to preparing a useful conversation.",
+        "shift_step": 1
       },
       {
         "title": "Ask for evidence. Invite lived experience.",
@@ -1089,7 +1153,8 @@
         "tone": "",
         "move": "The PO frames the evidence question; the Change Agent helps convene the register owner and night shift. This role split is an illustrative adaptation.",
         "po": "I can ask a focused question about the work.",
-        "va": "I can help the right people meet with a shared question."
+        "va": "I can help the right people meet with a shared question.",
+        "shift_step": 2
       },
       {
         "title": "“We reserve equipment by phone.”",
@@ -1113,7 +1178,8 @@
         "tone": "",
         "move": "A fictional night-shift representative explains an unrecorded telephone reservation practice. The register owner reports no matching reservation entry.",
         "po": "The improvement must account for the phone path.",
-        "va": "Making room for this voice changes what the group can see."
+        "va": "Making room for this voice changes what the group can see.",
+        "shift_step": 2
       },
       {
         "title": "Now the work looks different.",
@@ -1137,8 +1203,14 @@
         "tone": "question",
         "move": "The PO and staff add the phone-reservation path to their picture of the work. No reservation entry now means check first, rather than assume available. AI helps update the shared working material.",
         "po": "I can revise the proposal around the actual handover.",
-        "va": "I can help the group agree what to examine or try next."
+        "va": "I can help the group agree what to examine or try next.",
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Search for missing voices",
+      "Link records to people",
+      "Bring the night shift in"
     ]
   },
   {
@@ -1189,7 +1261,8 @@
         "tone": "",
         "move": "In this scene, a shared working example helps people surface assumptions that a verbal proposal can leave implicit.",
         "po": "I have an idea to make concrete.",
-        "field": "I need to see what ready will mean in my work."
+        "field": "I need to see what ready will mean in my work.",
+        "shift_step": 0
       },
       {
         "title": "AI turns the idea into a prototype.",
@@ -1213,7 +1286,8 @@
         "tone": "question",
         "move": "AI helps the developer create a small prototype for the group to try.",
         "po": "The group can react to behavior instead of interpreting a document.",
-        "field": "I can try the flow without turning my work into a specification."
+        "field": "I can try the flow without turning my work into a specification.",
+        "shift_step": 1
       },
       {
         "title": "A click makes the idea concrete.",
@@ -1237,7 +1311,8 @@
         "tone": "",
         "move": "The first prototype sends a notification as soon as inspection is complete.",
         "po": "The assumed rule becomes visible.",
-        "field": "I can spot where this differs from the real shift."
+        "field": "I can spot where this differs from the real shift.",
+        "shift_step": 1
       },
       {
         "title": "“Wait. We reserved that.”",
@@ -1261,7 +1336,8 @@
         "tone": "",
         "move": "Night-shift staff reveal that inspected equipment may already be reserved by phone.",
         "po": "A concrete exception changes what we should build.",
-        "field": "I can point to the moment that would fail in my work."
+        "field": "I can point to the moment that would fail in my work.",
+        "shift_step": 2
       },
       {
         "title": "People agree. AI revises.",
@@ -1285,7 +1361,8 @@
         "tone": "question",
         "move": "The PO and staff agree to hold the notification until a person confirms availability.",
         "po": "I can see our decision reflected while the group is together.",
-        "field": "My explanation becomes a behavior I can check immediately."
+        "field": "My explanation becomes a behavior I can check immediately.",
+        "shift_step": 2
       },
       {
         "title": "Try the revised flow.",
@@ -1309,7 +1386,8 @@
         "tone": "",
         "move": "A staff member confirms no reservation. The prototype can now enable the notification.",
         "po": "We can test the changed handover, not just the screen.",
-        "field": "I can confirm who needs to act before the notification."
+        "field": "I can confirm who needs to act before the notification.",
+        "shift_step": 2
       },
       {
         "title": "Now the notification can go.",
@@ -1333,7 +1411,8 @@
         "tone": "",
         "move": "After confirmation, the simulated notification is sent. The group agrees on the behavior.",
         "po": "We have a shared example to agree on.",
-        "field": "I can say whether this works rather than approve abstract wording."
+        "field": "I can say whether this works rather than approve abstract wording.",
+        "shift_step": 2
       },
       {
         "title": "AI records it. People check it.",
@@ -1357,7 +1436,8 @@
         "tone": "question",
         "move": "AI drafts the agreed behavior and acceptance example. People check the record, which survives even if the prototype is discarded.",
         "po": "The agreement can survive the prototype.",
-        "field": "The exception I raised remains visible for implementation."
+        "field": "The exception I raised remains visible for implementation.",
+        "shift_step": 2
       },
       {
         "title": "What would change in your organization?",
@@ -1381,8 +1461,14 @@
         "tone": "",
         "move": "Consider who participates, who agrees, what is retained and which handover must change.",
         "po": "A prototype agreement is a starting point for delivery and acceptance.",
-        "field": "I can check that the implementation still respects the work."
+        "field": "I can check that the implementation still respects the work.",
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Imagine the same feature",
+      "Try a working example",
+      "Agree on exceptions"
     ]
   },
   {
@@ -1435,7 +1521,8 @@
           50,
           15,
           5
-        ]
+        ],
+        "shift_step": 0
       },
       {
         "title": "AI revisits the ideas you left behind.",
@@ -1463,7 +1550,8 @@
           50,
           15,
           5
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "The pool grows. The two slots do not.",
@@ -1491,7 +1579,8 @@
           100,
           50,
           30
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "Try more before asking real users.",
@@ -1519,7 +1608,8 @@
           100,
           50,
           30
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "AI personas narrow the field.",
@@ -1547,7 +1637,8 @@
           100,
           50,
           30
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "Fifteen candidates. Only two slots.",
@@ -1575,7 +1666,8 @@
           100,
           50,
           30
-        ]
+        ],
+        "shift_step": 2
       },
       {
         "title": "Aim for a stronger shortlist.",
@@ -1603,7 +1695,8 @@
           100,
           50,
           30
-        ]
+        ],
+        "shift_step": 2
       }
     ],
     "icons": [
@@ -1624,6 +1717,11 @@
         "title": "Revise the persona. Test it again.",
         "text": "People use the discrepancy to propose a new persona hypothesis; AI helps draft it. Preserve the old prediction and test the revision on a later case."
       }
+    ],
+    "shift": [
+      "Explore a narrow pool",
+      "Screen more ideas",
+      "Choose two human tests"
     ]
   },
   {
@@ -1671,7 +1769,8 @@
         "active": 0,
         "tone": "",
         "move": "People need to examine the reasoning across commitments, not just whether each part sounds plausible.",
-        "po": "I need a reasoned path from this plan to the outcome."
+        "po": "I need a reasoned path from this plan to the outcome.",
+        "shift_step": 0
       },
       {
         "title": "Does the means serve the purpose?",
@@ -1694,7 +1793,8 @@
         "active": 1,
         "tone": "question",
         "move": "AI questions the reasoning linking notification speed to usable handover, alongside consistency across value, scope, data and operations.",
-        "po": "I can examine the goal–means connection before treating delivery as success."
+        "po": "I can examine the goal–means connection before treating delivery as success.",
+        "shift_step": 1
       },
       {
         "title": "“No register changes”—but new records?",
@@ -1717,7 +1817,8 @@
         "active": 2,
         "tone": "question",
         "move": "AI highlights a scope contradiction: no register changes versus recording phone holds in the first release. Resolving it requires a human decision.",
-        "po": "I can bring an explicit contradiction to the people who decide."
+        "po": "I can bring an explicit contradiction to the people who decide.",
+        "shift_step": 1
       },
       {
         "title": "Notify first. Check too late?",
@@ -1740,7 +1841,8 @@
         "active": 0,
         "tone": "question",
         "move": "AI links the emergency-access goal with notification before checking, raising the possibility of a conflicting allocation.",
-        "po": "A plausible feature may undermine the condition we promised to protect."
+        "po": "A plausible feature may undermine the condition we promised to protect.",
+        "shift_step": 1
       },
       {
         "title": "Two findings. Back to the people.",
@@ -1763,7 +1865,8 @@
         "active": 1,
         "tone": "",
         "move": "AI leaves the contradiction and concern visible and stops at the findings. The next step belongs to the people responsible for the plan.",
-        "po": "AI prepares the challenge; it does not certify the plan or decide for us."
+        "po": "AI prepares the challenge; it does not certify the plan or decide for us.",
+        "shift_step": 2
       },
       {
         "title": "“Include the record. Check before notifying.”",
@@ -1786,7 +1889,8 @@
         "active": 2,
         "tone": "",
         "move": "In this fictional case, the PO and operations lead discuss including reservation recording and checking before notification, then propose one-shift testing.",
-        "po": "We can change the means while staying focused on the purpose."
+        "po": "We can change the means while staying focused on the purpose.",
+        "shift_step": 2
       },
       {
         "title": "A smaller trial. A clearer plan.",
@@ -1809,8 +1913,14 @@
         "active": 0,
         "tone": "",
         "move": "The revised proposed plan includes recording phone holds before availability, checking before notifying and a one-shift trial. Waiting and conflicts will be observed; obstruction of emergency access pauses the trial.",
-        "po": "The reasoning now leads to something we can examine in the work."
+        "po": "The reasoning now leads to something we can examine in the work.",
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Review plans in pieces",
+      "Challenge the reasoning",
+      "Choose a bounded trial"
     ]
   },
   {
@@ -1861,7 +1971,8 @@
         "tone": "",
         "plat": "Routine explanation competes with improving the platform.",
         "dev": "I need a usable starting point, not a list of services.",
-        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional.",
+        "shift_step": 0
       },
       {
         "title": "Ask with the working conditions.",
@@ -1885,7 +1996,8 @@
         "tone": "",
         "plat": "Maintained guidance can answer recurring questions in context.",
         "dev": "I can ask about the task and constraints I actually have.",
-        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional.",
+        "shift_step": 0
       },
       {
         "title": "A path, an example and a reason.",
@@ -1909,7 +2021,8 @@
         "tone": "question",
         "plat": "The explanation can reach teams without a separate conversation each time.",
         "dev": "I can understand why the path fits, not merely copy it.",
-        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional.",
+        "shift_step": 1
       },
       {
         "title": "Try the path. Keep business judgment local.",
@@ -1933,7 +2046,8 @@
         "tone": "",
         "plat": "Shared delivery capability does not absorb each product’s business rules.",
         "dev": "I can try the integration while keeping our decision in the product.",
-        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional.",
+        "shift_step": 1
       },
       {
         "title": "A condition the guidance cannot answer.",
@@ -1957,7 +2071,8 @@
         "tone": "question",
         "plat": "I receive a focused question with what was already tried.",
         "dev": "I can reach a person without restarting the explanation.",
-        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional.",
+        "shift_step": 1
       },
       {
         "title": "Decide what should become common.",
@@ -1981,7 +2096,8 @@
         "tone": "",
         "plat": "I can concentrate on a shared capability gap and its boundaries.",
         "dev": "I get help with the difficult condition rather than repeat the basic setup.",
-        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional.",
+        "shift_step": 2
       },
       {
         "title": "Improve the path for the next team.",
@@ -2005,13 +2121,19 @@
         "tone": "",
         "plat": "Unresolved questions can become evidence for platform improvement.",
         "dev": "Future teams can use a clearer path; today’s exception stays explicit.",
-        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional."
+        "move": "People verify the guidance and choose the next action. The specific correction gap is fictional.",
+        "shift_step": 2
       }
     ],
     "icons": [
       "route",
       "graph",
       "question"
+    ],
+    "shift": [
+      "Repeat setup advice",
+      "Guide routine setup",
+      "Improve the shared path"
     ]
   },
   {
@@ -2111,7 +2233,8 @@
         "chain": false,
         "safeguards": false,
         "residual": false,
-        "catalog_panel": null
+        "catalog_panel": null,
+        "shift_step": 0
       },
       {
         "title": "Consult the attack-case catalog.",
@@ -2141,7 +2264,8 @@
           "Replay / session misuse / MITM",
           "Inspect prerequisites and reference sources",
           "Find matching API and transport boundaries"
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "Match the conditions to this design.",
@@ -2171,7 +2295,8 @@
           "Replay: reusable authenticated request",
           "Retryable API shown; freshness check undocumented",
           "Relevant candidate → inspect freshness and duplicate handling"
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "Expand through matched review questions.",
@@ -2201,7 +2326,8 @@
           "MITM: attacker can interpose; peer trust fails",
           "Peer-validation configuration not supplied",
           "Unresolved → request configuration and test evidence"
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "Connect one attack path to its consequence.",
@@ -2231,7 +2357,8 @@
           "Session misuse: credential remains usable",
           "Review session protection + allocation permissions",
           "Possible path → examine business consequence"
-        ]
+        ],
+        "shift_step": 1
       },
       {
         "title": "Check the architecture, not just the labels.",
@@ -2260,7 +2387,8 @@
           "Return to the selected catalog cases",
           "People inspect configuration and applicability",
           "Retain source, finding and evidence gap together"
-        ]
+        ],
+        "shift_step": 2
       },
       {
         "title": "Put safeguards at the right boundaries.",
@@ -2289,7 +2417,8 @@
           "Use countermeasures with their conditions",
           "Place safeguards at the relevant boundaries",
           "People choose and verify the design changes"
-        ]
+        ],
+        "shift_step": 2
       },
       {
         "title": "Verify the controls. Keep open risks visible.",
@@ -2318,8 +2447,14 @@
           "Preserve references and review outcomes",
           "Some conditions and controls still need evidence",
           "Update reviewed knowledge after human confirmation"
-        ]
+        ],
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Rely on recall",
+      "Match cases to design",
+      "Judge risk and safeguards"
     ]
   },
   {
@@ -2395,7 +2530,8 @@
         "assembly": false,
         "gap": false,
         "local_work": false,
-        "show_components": false
+        "show_components": false,
+        "shift_step": 0
       },
       {
         "title": "AI finds candidate pieces.",
@@ -2417,7 +2553,8 @@
         "assembly": false,
         "gap": false,
         "local_work": false,
-        "show_components": true
+        "show_components": true,
+        "shift_step": 1
       },
       {
         "title": "Bring the conditions with the pieces.",
@@ -2439,7 +2576,8 @@
         "assembly": false,
         "gap": false,
         "local_work": false,
-        "show_components": true
+        "show_components": true,
+        "shift_step": 1
       },
       {
         "title": "A familiar template does not fit.",
@@ -2461,7 +2599,8 @@
         "assembly": false,
         "gap": true,
         "local_work": false,
-        "show_components": true
+        "show_components": true,
+        "shift_step": 2
       },
       {
         "title": "Assemble a possible design.",
@@ -2483,7 +2622,8 @@
         "assembly": true,
         "gap": true,
         "local_work": false,
-        "show_components": true
+        "show_components": true,
+        "shift_step": 2
       },
       {
         "title": "Make the missing piece visible.",
@@ -2505,7 +2645,8 @@
         "assembly": true,
         "gap": true,
         "local_work": true,
-        "show_components": true
+        "show_components": true,
+        "shift_step": 2
       },
       {
         "title": "Test the combination, not just the parts.",
@@ -2527,8 +2668,14 @@
         "assembly": true,
         "gap": true,
         "local_work": true,
-        "show_components": true
+        "show_components": true,
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Hunt for existing services",
+      "Find owners and conditions",
+      "Decide what to build"
     ]
   },
   {
@@ -2636,7 +2783,8 @@
           "Recorded",
           "Recorded"
         ],
-        "contacts": false
+        "contacts": false,
+        "shift_step": 0
       },
       {
         "title": "Trace the direct consumers.",
@@ -2664,7 +2812,8 @@
           "Recorded",
           "Recorded"
         ],
-        "contacts": false
+        "contacts": false,
+        "shift_step": 1
       },
       {
         "title": "Follow the next connections.",
@@ -2692,7 +2841,8 @@
           "Candidate",
           "Candidate"
         ],
-        "contacts": false
+        "contacts": false,
+        "shift_step": 1
       },
       {
         "title": "Use evidence to narrow the scope.",
@@ -2720,7 +2870,8 @@
           "Checked",
           "Candidate"
         ],
-        "contacts": false
+        "contacts": false,
+        "shift_step": 2
       },
       {
         "title": "Turn the remaining paths into conversations.",
@@ -2748,7 +2899,8 @@
           "Checked",
           "Candidate"
         ],
-        "contacts": true
+        "contacts": true,
+        "shift_step": 2
       },
       {
         "title": "Agree what to verify.",
@@ -2776,7 +2928,8 @@
           "Checked",
           "Unknown"
         ],
-        "contacts": true
+        "contacts": true,
+        "shift_step": 2
       },
       {
         "title": "A clearer change plan, not automatic approval.",
@@ -2804,8 +2957,14 @@
           "Checked",
           "Unknown"
         ],
-        "contacts": true
+        "contacts": true,
+        "shift_step": 2
       }
+    ],
+    "shift": [
+      "Inspect one local change",
+      "Trace downstream effects",
+      "Agree checks with owners"
     ]
   }
 ]

@@ -252,3 +252,9 @@ The [author requested the missing PO story](../01_working/raw-notes/RN-20261214-
 The [author selection](../01_working/raw-notes/RN-20261214-161346-constraints-change-and-human-focus.md) adds EXPL-06 and AI-08–09. Overview now introduces deeper examination becoming part of everyday work. The [role-change registry](../04_representation/roles/changes.json) provides distinct constraint, possible change and next human focus for all ten roles; the catalog generator places it inside Working with AI. Nine interaction openings were strengthened while four existing openings already carried a concrete constraint. No frames or roles were added, and all 94 main frames remain.
 
 Role wording is editorial synthesis of the reviewed [benefit inventory](../02_analysis/observations/OBS-20261213-231349-ai-interaction-benefit-inventory.md) and the selected explanatory direction. The framing does not assert measured time savings, that all organizations share the baseline, or that AI removes the need for knowledge maintenance, human testing and judgment. Role-flow stories remain focused on responsibilities and handoffs.
+
+## 14 December 2026 · Discovery playback detail (WAI-03-04)
+
+The [Discovery story](../04_representation/discovery/README.md) shows two changes. Across frames, AI broadens exploration from 50 → 15 → 5 to 100 → 50 → 30. Within each frame, the [nested funnel](../01_working/raw-notes/RN-20261214-175143-discovery-nested-funnel.md) shows Ideas → Research → Experiments as successive subsets. Count bulbs to read volume. Tier widths show sequence only.
+
+From frame five, [persona screening](../01_working/raw-notes/RN-20261214-174723-discovery-dim-set-aside-ideas.md) leaves 15 of the 30 experiment bulbs colored and dims the other 15 in place. Show two human test slots separately. All counts are fictional. The optional branch explores one rejected idea.
