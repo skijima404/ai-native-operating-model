@@ -4,6 +4,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## By capture date
 
+- 2026-12-14 · [After preserving the existing exploration in a PR, the author requested seeing how bottle…](RN-20261214-173835-visual-work-shifts.md)
 - 2026-12-14 · [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
 - 2026-12-14 · [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
 - 2026-12-14 · [The author worried that the exploration felt like familiar good practice. The agreed expl…](RN-20261214-161346-constraints-change-and-human-focus.md)
@@ -569,6 +570,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## representation
 
+- [After preserving the existing exploration in a PR, the author requested seeing how bottle…](RN-20261214-173835-visual-work-shifts.md)
 - [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
 - [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
 - [The author worried that the exploration felt like familiar good practice. The agreed expl…](RN-20261214-161346-constraints-change-and-human-focus.md)
@@ -638,6 +640,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## roles
 
+- [After preserving the existing exploration in a PR, the author requested seeing how bottle…](RN-20261214-173835-visual-work-shifts.md)
 - [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
 - [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
 - [The author worried that the exploration felt like familiar good practice. The agreed expl…](RN-20261214-161346-constraints-change-and-human-focus.md)

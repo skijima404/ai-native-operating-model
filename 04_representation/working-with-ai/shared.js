@@ -14,6 +14,11 @@ const dots = data.frames.map((frame, i) => {
 function show(index) {
   current = Math.max(0, Math.min(data.frames.length - 1, index));
   const f = data.frames[current];
+  data.shift.forEach((_,i)=>{
+    const part=$('shift-'+i);
+    if(i===f.shift_step) part.setAttribute('aria-current','step');
+    else part.removeAttribute('aria-current');
+  });
   $('frame-title').textContent = f.title;
   $('counter').textContent = `${current + 1} / ${data.frames.length}`;
   $('speaker').textContent = f.speaker;
@@ -72,7 +77,14 @@ function show(index) {
     $('dependency-summary').textContent=data.graph_nodes.map((node,i)=>node[0]+': '+f.dependency_statuses[i]).join(' · ');
   }
   if (f.funnel) {
-    $('funnel').innerHTML = f.funnel.map((count,i) => '<div class="funnel-row"><strong>'+['Ideas','Researched','Experiments'][i]+': '+count+'</strong><div class="bulbs" aria-hidden="true">'+Array.from({length:count},()=>'<svg viewBox="0 0 20 30"><path d="M5 20C5 15 1 15 1 9a9 9 0 0118 0c0 6-4 6-4 11ZM6 23h8v3H6Z"/></svg>').join('')+'</div></div>').join('') + '<div class="slots"><span class="slot">Human test 1</span><span class="slot">Human test 2</span></div>';
+    const bulb='<svg aria-hidden="true" viewBox="0 0 20 30"><path d="M5 20C5 15 1 15 1 9a9 9 0 0118 0c0 6-4 6-4 11ZM6 23h8v3H6Z"/></svg>';
+    const rows=f.funnel.map((count,i)=>{
+      const symbols=Array.from({length:count},(_,j)=>j<[50,15,5][i]?bulb:'<span class="added">'+bulb+'</span>').join('');
+      return '<div class="funnel-row"><strong>'+['Ideas','Researched','Experiments'][i]+' · '+count+'</strong><div class="bulbs">'+symbols+'</div></div>';
+    });
+    if(current>=4) rows.push('<div class="screened"><span>15 shortlisted</span><span>15 set aside</span></div>');
+    const slots=[1,2].map(i=>'<span class="slot">'+(current===data.frames.length-1?bulb:'')+'Human test '+i+'</span>');
+    $('funnel').innerHTML=rows.join('')+'<div class="slots">'+slots.join('')+'</div>';
   }
   $('previous').disabled = current === 0;
   $('next').disabled = current === data.frames.length - 1;

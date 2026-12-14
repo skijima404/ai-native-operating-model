@@ -5,3 +5,22 @@
 .side-frames:has(article[hidden]){grid-template-columns:1fr}
 
 .view-grid.triple{grid-template-columns:repeat(3,minmax(0,1fr))}@media(max-width:800px){.view-grid.triple{grid-template-columns:1fr}}
+
+.shift-track{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:16px 0}
+.shift-part{position:relative;display:flex;align-items:center;gap:10px;border:1px solid #cbded2;background:#fafcfb;padding:10px;border-radius:14px;color:#526e5e}
+.shift-part:not(:last-child):after{content:'→';position:absolute;right:-21px;color:#658877}
+.shift-part svg{width:33px;flex:none}
+.shift-part small,.shift-part strong{display:block;line-height:1.25}
+.shift-part small{font-size:11px;text-transform:uppercase;letter-spacing:.06em;margin-bottom:4px}
+.shift-part strong{font-size:15px}
+.shift-part[aria-current]{background:#dceee4;color:#165d47;box-shadow:inset 0 -3px currentColor}
+.shift-part:first-child[aria-current]{background:#fff0e7;color:#954629}
+.shift-part:nth-child(2)[aria-current]{background:#e6efff;color:#234b9d}
+.explain{margin:12px 0;padding:12px 0}
+.explain summary{color:#165d47;font-weight:650}
+.explain .move{margin:6px 0 12px;padding:6px 0;border:0}
+.explain .source-caption{text-align:left}
+@media(max-width:650px){.shift-track{gap:12px}.shift-part{display:block;text-align:center;padding:8px 3px}.shift-part svg{width:23px}.shift-part strong{font-size:12px}.shift-part small{font-size:9px}.shift-part:not(:last-child):after{right:-13px;top:42%}}
+@media(prefers-reduced-motion:no-preference){.shift-part{transition:background .3s,color .3s}.object.active svg{animation:lift .35s ease-out}@keyframes lift{from{transform:translateY(5px) scale(.85)}to{transform:none}}}
+
+.funnel .bulbs svg{display:block;fill:#548d78}.funnel .added svg,.slot svg{fill:#2863dc}.slot svg{width:15px;height:21px}.slots .slot{display:flex;align-items:center;gap:6px;min-height:44px}.screened{display:grid;grid-template-columns:1fr 1fr;text-align:center;font-size:13px;font-weight:600}.screened span{padding:5px;background:#dceee4}.screened span+span{background:#edf0ef;color:#526e5e}

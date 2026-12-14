@@ -427,3 +427,7 @@ The author requested making the model's intended change clearer beyond familiar 
 ## 14 December 2026 · Follow one change integrated
 
 The [lifecycle story](../../04_representation/one-change-prototype/index.html) now opens from Overview. FLOW-01–03 cover navigation, handoffs, learning paths and shared styling. It retains its original URL. The story is separate from the ten role and thirteen interaction entries.
+
+## 14 December 2026 · visual interaction comparison
+
+The [interaction revision](../../04_representation/working-with-ai/README.md) adds visible changes in human focus and optional frame explanations to the thirteen interactions. The baseline is preserved in PR #2. This is a comparison draft pending visual and reader review.
