@@ -4,6 +4,9 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## By capture date
 
+- 2026-12-14 · [Publish the current exploration to Sites. The first deployment on 14 December 2026 was ve…](RN-20261214-183826-sites-private-preview.md)
+- 2026-12-14 · [The author clarified that graying out bulbs was meant to show selection through Ideas, Re…](RN-20261214-175143-discovery-nested-funnel.md)
+- 2026-12-14 · [The author requested visibly graying out ideas set aside during Discovery. Keep the exper…](RN-20261214-174723-discovery-dim-set-aside-ideas.md)
 - 2026-12-14 · [After preserving the existing exploration in a PR, the author requested seeing how bottle…](RN-20261214-173835-visual-work-shifts.md)
 - 2026-12-14 · [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
 - 2026-12-14 · [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
@@ -276,6 +279,8 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## discovery
 
+- [The author clarified that graying out bulbs was meant to show selection through Ideas, Re…](RN-20261214-175143-discovery-nested-funnel.md)
+- [The author requested visibly graying out ideas set aside during Discovery. Keep the exper…](RN-20261214-174723-discovery-dim-set-aside-ideas.md)
 - [The author further clarified candidate 7: 「AIを仕事上に取り込むと言ったときに、そのAIツールは多分見たことも聞いたこともないものなん…](RN-20261213-231348-unfamiliar-ai-tool-prototype-clarification.md)
 - [The author refined AI interaction candidate 7, conversational prototype generation and re…](RN-20261213-231128-prototype-makes-unfamiliar-change-concrete.md)
 - [The author refined AI interaction candidate 6, plan/value-hypothesis stress testing. Orig…](RN-20261213-230751-plan-reasoning-validity-benefit.md)
@@ -570,6 +575,9 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## representation
 
+- [Publish the current exploration to Sites. The first deployment on 14 December 2026 was ve…](RN-20261214-183826-sites-private-preview.md)
+- [The author clarified that graying out bulbs was meant to show selection through Ideas, Re…](RN-20261214-175143-discovery-nested-funnel.md)
+- [The author requested visibly graying out ideas set aside during Discovery. Keep the exper…](RN-20261214-174723-discovery-dim-set-aside-ideas.md)
 - [After preserving the existing exploration in a PR, the author requested seeing how bottle…](RN-20261214-173835-visual-work-shifts.md)
 - [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
 - [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)

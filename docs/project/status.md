@@ -431,3 +431,9 @@ The [lifecycle story](../../04_representation/one-change-prototype/index.html) n
 ## 14 December 2026 · visual interaction comparison
 
 The [interaction revision](../../04_representation/working-with-ai/README.md) adds visible changes in human focus and optional frame explanations to the thirteen interactions. The baseline is preserved in PR #2. This is a comparison draft pending visual and reader review.
+
+## 14 December 2026 · first private Sites deployment
+
+The [owner-only release](../../01_working/raw-notes/RN-20261214-183826-sites-private-preview.md) includes the [Discovery funnel](../../04_representation/discovery/README.md). The author found the sequence clearer. Independent reader review remains open. Can readers distinguish broader exploration, persona screening and the human decision about what to test?
+
+The deployed copy is a snapshot. For a refresh, package production pages and assets from 04_representation, preserve relative paths and check linked repository material. The first package rendered linked notes and specifications as HTML references. Review those references and access settings before widening the audience.
