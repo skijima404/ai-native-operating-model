@@ -441,3 +441,7 @@ The deployed copy is a snapshot. For a refresh, package production pages and ass
 ## 14 December 2026 · public exploration
 
 The repository and [Site](https://ai-native-sdlc-exploration.icypretzel128.chatgpt.site/) are now public. The [reuse and feedback decision](../../01_working/raw-notes/RN-20261214-184347-exploration-feedback.md) invites voluntary field reports through GitHub Discussions. Keep confidential details out of public examples.
+
+## 15 December 2026 · human agency after delegation
+
+[Can we still explain and change the work?](../../02_analysis/observations/OBS-20261215-190023-human-agency.md) records three candidate principles from the discussion. A possible next scene revisits a decision after a rule changes. Can the receiving team challenge the original interpretation and trace the correction into practice? The accepted delegation principle and published presentation remain unchanged.

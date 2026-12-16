@@ -4,6 +4,22 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## By capture date
 
+- 2026-12-15 · [「ワープロ以前は綺麗な字を書くことがすごく大事だったりね。」](RN-20261215-192627-handwriting-before-word-processors.md)
+- 2026-12-15 · [「消えるツールや業務があってAdjustしないといけないところ、それによって人の仕事が変わるところも同じですね。」](RN-20261215-192527-changing-tools-and-work.md)
+- 2026-12-15 · [「DXもまさにそうなんです。やってみて、ボトルネックが移動するから今度はそれを叩く。AXで言われていることですが、別にDXもそうでしたよ？」](RN-20261215-192328-dx-moving-bottlenecks.md)
+- 2026-12-15 · [「やり方や利用可能な技術、あるいは外部と一緒に新しい方式に移行する方法がわからないだけで。」](RN-20261215-192233-shared-transition.md)
+- 2026-12-15 · [「AXはDXと同等のスキルと人材が必要になるでしょう。」](RN-20261215-192233-dx-experience-and-ax.md)
+- 2026-12-15 · [「便利なものによって、変革が抵抗もなく受け入れられていく様は本当に異質ですね。そこが同じ。」](RN-20261215-192232-convenience-and-adoption.md)
+- 2026-12-15 · [「AIはさー、パーソナルコンピュータに匹敵する変革だと思うんですよ。だからそれを参考にしているところはだいぶありそう」](RN-20261215-191816-personal-computing-parallel.md)
+- 2026-12-15 · [「私は組織をリードする人が一番賢い人でなくても大丈夫と思ってるんです。」 Leadership means choosing a future worth pursuing. G…](RN-20261215-190023-vision-and-agency.md)
+- 2026-12-15 · [Before introducing AI, agree whether speed, quality or freeing people for other work matt…](RN-20261215-190023-value-before-speed.md)
+- 2026-12-15 · [In a recalled Pomodoro timer PoC, an analog clock described the look but left out the rea…](RN-20261215-190023-timer-intent.md)
+- 2026-12-15 · [Kai Chen and OpenAI, (Preserving human understanding in the age of superintelligence)(htt…](RN-20261215-190023-preserving-human-understanding.md)
+- 2026-12-15 · [「IT側は業務がどうやってるか知らないし、業務側はシステムの内部がどう処理されているか知らない」 A recollection of earlier business autom…](RN-20261215-190023-knowledge-debt.md)
+- 2026-12-15 · [The receiving role expects particular work from the preceding role, including when AI doe…](RN-20261215-190023-handover-expectations.md)
+- 2026-12-15 · [Development work can be harder to see in metrics than operations. Pair numbers with a sho…](RN-20261215-190023-development-feedback-note.md)
+- 2026-12-15 · [Distinguish intentional architecture from emergent design. Consider human architect appro…](RN-20261215-190023-architecture-doors.md)
+- 2026-12-15 · [「私は責任を取ることとは常に説明可能でいられることだと思ってるんです。」 Even if AI interprets a rule better, people must sti…](RN-20261215-190022-continuous-accountability.md)
 - 2026-12-14 · [Invite readers to adapt the exploration and voluntarily share what worked, what did not a…](RN-20261214-184347-exploration-feedback.md)
 - 2026-12-14 · [Publish the current exploration to Sites. The first deployment on 14 December 2026 was ve…](RN-20261214-183826-sites-private-preview.md)
 - 2026-12-14 · [The author clarified that graying out bulbs was meant to show selection through Ideas, Re…](RN-20261214-175143-discovery-nested-funnel.md)
@@ -186,6 +202,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## architecture
 
+- [Distinguish intentional architecture from emergent design. Consider human architect appro…](RN-20261215-190023-architecture-doors.md)
 - [The author selected a cross-layer Skills & review workflows band below the enabling-asset…](RN-20261214-000928-skills-band-and-separate-failure-models.md)
 - [The author selected a What makes this possible page linked from Overview. Show enabling a…](RN-20261214-000332-enabling-assets-map-and-repository-example.md)
 - [The author selected a change-impact picture story: impact candidates spread through a dep…](RN-20261213-235759-change-impact-dependency-story.md)
@@ -241,6 +258,17 @@ One entry per thought. Dates show when each record was added, including imports.
 - [Assign a PO and an improvement team to a Value Stream](RN-20261213-141351-value-stream-assigned-improvement-team.md)
 - [What does AI amplify?](RN-20261213-134404-ai-amplification.md)
 
+## business-value
+
+- [「DXもまさにそうなんです。やってみて、ボトルネックが移動するから今度はそれを叩く。AXで言われていることですが、別にDXもそうでしたよ？」](RN-20261215-192328-dx-moving-bottlenecks.md)
+- [Before introducing AI, agree whether speed, quality or freeing people for other work matt…](RN-20261215-190023-value-before-speed.md)
+
+## collaboration
+
+- [「やり方や利用可能な技術、あるいは外部と一緒に新しい方式に移行する方法がわからないだけで。」](RN-20261215-192233-shared-transition.md)
+- [「AXはDXと同等のスキルと人材が必要になるでしょう。」](RN-20261215-192233-dx-experience-and-ax.md)
+- [The receiving role expects particular work from the preceding role, including when AI doe…](RN-20261215-190023-handover-expectations.md)
+
 ## context-engineering
 
 - [Recover overlooked ideas and filter experiments before scarce human tests](RN-20261213-143746-repository-to-human-test-flow.md)
@@ -249,6 +277,8 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## delegation
 
+- [「私は組織をリードする人が一番賢い人でなくても大丈夫と思ってるんです。」 Leadership means choosing a future worth pursuing. G…](RN-20261215-190023-vision-and-agency.md)
+- [Distinguish intentional architecture from emergent design. Consider human architect appro…](RN-20261215-190023-architecture-doors.md)
 - [Golden Paths act as one kind of guardrail for AI](RN-20261213-160232-golden-path-as-ai-guardrail.md)
 - [Do not make EA capacity depend primarily on competing for scarce people](RN-20261213-153010-ea-scarcity-and-delegation-rationale.md)
 - [AI-EA handles routine guidance while human EA focuses on intent and high risk](RN-20261213-152911-ai-ea-routine-guidance-human-focus.md)
@@ -277,6 +307,11 @@ One entry per thought. Dates show when each record was added, including imports.
 - [Distinguish the decisions that stop different kinds of progress](RN-20261213-163623-development-distinct-stop-conditions.md)
 - [Plan incident reconstruction evidence before implementation](RN-20261213-163623-development-design-investigation-evidence.md)
 - [Combine reproducible CI checks with AI review findings](RN-20261213-163623-development-ci-evidence-and-ai-review.md)
+
+## development
+
+- [In a recalled Pomodoro timer PoC, an analog clock described the look but left out the rea…](RN-20261215-190023-timer-intent.md)
+- [Development work can be harder to see in metrics than operations. Pair numbers with a sho…](RN-20261215-190023-development-feedback-note.md)
 
 ## discovery
 
@@ -338,8 +373,14 @@ One entry per thought. Dates show when each record was added, including imports.
 - [Connect release decisions, interventions and outcomes](RN-20261213-140220-release-decisions-and-outcomes.md)
 - [At what level should a rule apply?](RN-20261213-134404-scope-of-standards.md)
 
+## handover
+
+- [The receiving role expects particular work from the preceding role, including when AI doe…](RN-20261215-190023-handover-expectations.md)
+
 ## intent
 
+- [「私は組織をリードする人が一番賢い人でなくても大丈夫と思ってるんです。」 Leadership means choosing a future worth pursuing. G…](RN-20261215-190023-vision-and-agency.md)
+- [In a recalled Pomodoro timer PoC, an analog clock described the look but left out the rea…](RN-20261215-190023-timer-intent.md)
 - [The author requested implementing the remaining PO Your role in the flow picture story: 「…](RN-20261214-002527-po-role-flow-picture-story.md)
 - [After reviewing the twenty AI-interaction candidates and role-specific intended benefits,…](RN-20261213-231349-ai-benefit-inventory-review.md)
 - [The author accepted the proposed refinement of AI interaction candidate 6 with 「ではそれで！」. …](RN-20261213-231128-reasoning-challenge-wording-selection.md)
@@ -387,6 +428,11 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## judgment
 
+- [「消えるツールや業務があってAdjustしないといけないところ、それによって人の仕事が変わるところも同じですね。」](RN-20261215-192527-changing-tools-and-work.md)
+- [「私は組織をリードする人が一番賢い人でなくても大丈夫と思ってるんです。」 Leadership means choosing a future worth pursuing. G…](RN-20261215-190023-vision-and-agency.md)
+- [Kai Chen and OpenAI, (Preserving human understanding in the age of superintelligence)(htt…](RN-20261215-190023-preserving-human-understanding.md)
+- [「IT側は業務がどうやってるか知らないし、業務側はシステムの内部がどう処理されているか知らない」 A recollection of earlier business autom…](RN-20261215-190023-knowledge-debt.md)
+- [「私は責任を取ることとは常に説明可能でいられることだと思ってるんです。」 Even if AI interprets a rule better, people must sti…](RN-20261215-190022-continuous-accountability.md)
 - [The author requested a Stress Testing-style scene: 「AIが計画の矛盾や懸念を見つけて、人が話し合って次の一手を決めるシーンも作…](RN-20261213-195825-stress-testing-prototype.md)
 - [EA capability develops through review practice](RN-20261213-182214-ea-capability-through-review-practice.md)
 - [Expert development under routine AI delegation](RN-20261213-181624-expert-development-under-ai-delegation.md)
@@ -444,6 +490,16 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## learning
 
+- [「ワープロ以前は綺麗な字を書くことがすごく大事だったりね。」](RN-20261215-192627-handwriting-before-word-processors.md)
+- [「消えるツールや業務があってAdjustしないといけないところ、それによって人の仕事が変わるところも同じですね。」](RN-20261215-192527-changing-tools-and-work.md)
+- [「DXもまさにそうなんです。やってみて、ボトルネックが移動するから今度はそれを叩く。AXで言われていることですが、別にDXもそうでしたよ？」](RN-20261215-192328-dx-moving-bottlenecks.md)
+- [「AXはDXと同等のスキルと人材が必要になるでしょう。」](RN-20261215-192233-dx-experience-and-ax.md)
+- [「便利なものによって、変革が抵抗もなく受け入れられていく様は本当に異質ですね。そこが同じ。」](RN-20261215-192232-convenience-and-adoption.md)
+- [「AIはさー、パーソナルコンピュータに匹敵する変革だと思うんですよ。だからそれを参考にしているところはだいぶありそう」](RN-20261215-191816-personal-computing-parallel.md)
+- [Before introducing AI, agree whether speed, quality or freeing people for other work matt…](RN-20261215-190023-value-before-speed.md)
+- [Kai Chen and OpenAI, (Preserving human understanding in the age of superintelligence)(htt…](RN-20261215-190023-preserving-human-understanding.md)
+- [「IT側は業務がどうやってるか知らないし、業務側はシステムの内部がどう処理されているか知らない」 A recollection of earlier business autom…](RN-20261215-190023-knowledge-debt.md)
+- [Development work can be harder to see in metrics than operations. Pair numbers with a sho…](RN-20261215-190023-development-feedback-note.md)
 - [The author selected the standalone Follow one change prototype for integration with the e…](RN-20261214-170103-integrate-follow-one-change.md)
 - [The author requested a standalone prototype to visualize one improvement moving through t…](RN-20261214-165618-standalone-one-change-prototype.md)
 - [The author selected three more shared Working with AI picture stories: WAI-12 intent and …](RN-20261213-233108-shared-drift-incident-outcome-stories.md)
@@ -514,6 +570,16 @@ One entry per thought. Dates show when each record was added, including imports.
 ## memory
 
 - [Can a new agent work from the repository alone?](RN-20261213-134404-memory-and-handoff.md)
+
+## operating-model
+
+- [「ワープロ以前は綺麗な字を書くことがすごく大事だったりね。」](RN-20261215-192627-handwriting-before-word-processors.md)
+- [「消えるツールや業務があってAdjustしないといけないところ、それによって人の仕事が変わるところも同じですね。」](RN-20261215-192527-changing-tools-and-work.md)
+- [「DXもまさにそうなんです。やってみて、ボトルネックが移動するから今度はそれを叩く。AXで言われていることですが、別にDXもそうでしたよ？」](RN-20261215-192328-dx-moving-bottlenecks.md)
+- [「やり方や利用可能な技術、あるいは外部と一緒に新しい方式に移行する方法がわからないだけで。」](RN-20261215-192233-shared-transition.md)
+- [「AXはDXと同等のスキルと人材が必要になるでしょう。」](RN-20261215-192233-dx-experience-and-ax.md)
+- [「便利なものによって、変革が抵抗もなく受け入れられていく様は本当に異質ですね。そこが同じ。」](RN-20261215-192232-convenience-and-adoption.md)
+- [「AIはさー、パーソナルコンピュータに匹敵する変革だと思うんですよ。だからそれを参考にしているところはだいぶありそう」](RN-20261215-191816-personal-computing-parallel.md)
 
 ## operations
 
@@ -764,6 +830,7 @@ One entry per thought. Dates show when each record was added, including imports.
 
 ## traceability
 
+- [「私は責任を取ることとは常に説明可能でいられることだと思ってるんです。」 Even if AI interprets a rule better, people must sti…](RN-20261215-190022-continuous-accountability.md)
 - [Intent Driven Development traceability reference](RN-20261213-174516-intent-driven-development-traceability-reference.md)
 - [Express agreement and readiness in machine-readable form](RN-20261213-164713-machine-readable-agreement-and-readiness.md)
 - [Hand over business behavior and measurement requirements](RN-20261213-142434-po-po-development-handoff.md)
