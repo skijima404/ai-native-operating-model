@@ -34,3 +34,10 @@ The [AI-interaction benefit inventory](observations/OBS-20261213-231349-ai-inter
 ## Further discussion
 
 [Can we still explain and change the work?](observations/OBS-20261215-190023-human-agency.md) connects leadership, continuing accountability and human agency to the original six cross-domain analyses. The three principles remain candidates.
+
+## Extractions from the December 16 review
+
+- [Review procedures, reference knowledge and target context serve distinct roles](observations/OBS-20261216-134124-review-procedure-knowledge-and-context.md)
+- [Following moving constraints is part of the reported DX practice](observations/OBS-20261216-134124-dx-practice-of-following-moving-constraints.md)
+
+These proposed Observations extract a recorded Assistant composition and reported DX practice. The author reviewed both without concerns. Neither establishes operational effectiveness.
