@@ -445,3 +445,15 @@ The repository and [Site](https://ai-native-sdlc-exploration.icypretzel128.chatg
 ## 15 December 2026 · human agency after delegation
 
 [Can we still explain and change the work?](../../02_analysis/observations/OBS-20261215-190023-human-agency.md) records three candidate principles from the discussion. A possible next scene revisits a decision after a rule changes. Can the receiving team challenge the original interpretation and trace the correction into practice? The accepted delegation principle and published presentation remain unchanged.
+
+## 16 December 2026 · latest promotion review
+
+The [latest assessment](promotion-review-2026-12-16.md) compares the post-milestone material with current Analysis and presentation selections. Remote main and the current checkout have identical content. Recommended next candidates are two bounded Observations: review procedure/reference knowledge/context composition, and the reported DX practice of following moving constraints. Shared transition is an optional later Hypothesis. Human-agency themes are already covered; no Analysis is created or promoted, and local-process and SDD deferrals remain in force.
+
+## 16 December 2026 · two Observation drafts created
+
+Created the two requested [Observation drafts](../../02_analysis/README.md#extractions-from-the-december-16-review): review procedure/reference knowledge/target context composition, and the reported DX practice of following moving constraints. Sources and limits are explicit. Existing proposed records and untested hypothesis results are unchanged; shared transition remains an optional Raw-level question.
+
+## 16 December 2026 · two Observations reviewed and proposed
+
+The author reviewed both December 16 Observations without concerns and requested a status change and PR. Changed both from draft to proposed. This records review of the account, not validation of effects or Artifact adoption. Source limits and existing untested hypotheses remain unchanged.
